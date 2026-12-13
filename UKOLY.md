@@ -19,6 +19,10 @@ Stavy: **rozpracováno** · **čeká** (blokováno, např. chybějící data)
 | Šablona testu a evidence úkolů (tento soubor) | Adam | hotovo | 13. 12. 2026 | `SABLONA-TESTU.md`, `UKOLY.md` | Zavedeno na návrh Dáši, schváleno Stanislavem |
 | Odkaz na repozitář pro Dášu a Karla | Adam | hotovo | 13. 12. 2026 | https://github.com/ststastny2-bot/Voynich-v-zkum | Čtou přes odkaz; pozvat jako spolupracovníky nejde, nemají vlastní GitHub účty |
 
+| Srovnávací korpus historických jazyků | Adam | zadáno – čeká na převzetí | 13. 12. 2026 | [#2](https://github.com/ststastny2-bot/Voynich-v-zkum/issues/2) | Manifest, žánry, licence, hranice, dělení podle děl |
+| Nezávislá validace anonymizovaného slovosledu | Karel | zadáno – čeká na převzetí | 13. 12. 2026 | [#3](https://github.com/ststastny2-bot/Voynich-v-zkum/issues/3) | Validace proti četnostem a simulacím; navazuje na korpus Adama |
+| Opakované konstrukce a možné hranice vět | Dáša | přijato – nový výpočet zatím nezahájen | 13. 12. 2026 | [#4](https://github.com/ststastny2-bot/Voynich-v-zkum/issues/4) | Kritéria předem, Currier A/B, kontrola hranic a mechanických modelů |
+
 ## Dokončené větší úkoly (stručně)
 
 - Marland core klíč: 5 kotev, protokol MAR-2026-12 — `protokol-marland.md`
