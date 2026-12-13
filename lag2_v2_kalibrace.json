@@ -1,0 +1,2922 @@
+{
+ "criteria_file": "test-lag2-v2-kriteria.md",
+ "seed": 42,
+ "nrep": 10,
+ "nperm_calibration": 500,
+ "n_triples_per_replicate": 28703,
+ "target_map": {
+  "a": "e",
+  "b": "m",
+  "c": "q",
+  "d": "k",
+  "e": "t",
+  "f": "s",
+  "g": "v",
+  "h": "o",
+  "i": "p",
+  "j": "c",
+  "k": "r",
+  "l": "i",
+  "m": "a",
+  "n": "j",
+  "o": "f",
+  "p": "y",
+  "q": "g",
+  "r": "z",
+  "s": "x",
+  "t": "d",
+  "u": "l",
+  "v": "n",
+  "x": "e",
+  "y": "m",
+  "z": "q"
+ },
+ "levels": {
+  "0.0": {
+   "target_cmi_nats": 0.0,
+   "beta": 0.0,
+   "achieved_population_cmi_nats": 0.0,
+   "n_detected_combined": 0,
+   "n_detected_cell": 0,
+   "n_detected_tilt": 0,
+   "n_replicates": 10,
+   "detection_rate_combined": 0.0,
+   "detection_rate_cell": 0.0,
+   "detection_rate_tilt": 0.0,
+   "mean_excess_cell": [
+    -0.0001,
+    -0.0004,
+    -0.0002,
+    -0.0001,
+    -0.0002,
+    0.0,
+    0.0003,
+    -0.0003,
+    0.0003,
+    0.0001
+   ],
+   "mean_excess_tilt": [
+    -0.0001,
+    0.0001,
+    0.0007,
+    -0.0003,
+    -0.0003,
+    -0.0003,
+    -0.0001,
+    -0.0002,
+    0.0002,
+    -0.0001
+   ],
+   "replicates": [
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7701,
+        "delta_ll_obs": 0.0002,
+        "excess": 0.0006,
+        "p_perm": 0.198
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7207,
+        "delta_ll_obs": -0.0009,
+        "excess": -0.0007,
+        "p_perm": 0.816
+       }
+      },
+      "mean_excess": -0.0001,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.25,
+        "n_test": 7701,
+        "delta_ll_obs": 0.0013,
+        "excess": -0.0001,
+        "p_perm": 0.642
+       },
+       "mod4_train23_test01": {
+        "param": 0.25,
+        "n_test": 7207,
+        "delta_ll_obs": 0.002,
+        "excess": -0.0,
+        "p_perm": 0.564
+       }
+      },
+      "mean_excess": -0.0001,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 0
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.2,
+        "n_test": 7566,
+        "delta_ll_obs": -0.0034,
+        "excess": -0.0004,
+        "p_perm": 0.594
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7203,
+        "delta_ll_obs": -0.0011,
+        "excess": -0.0005,
+        "p_perm": 0.756
+       }
+      },
+      "mean_excess": -0.0004,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.0,
+        "n_test": 7566,
+        "delta_ll_obs": 0.0,
+        "excess": 0.0,
+        "p_perm": 1.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.25,
+        "n_test": 7203,
+        "delta_ll_obs": 0.003,
+        "excess": 0.0002,
+        "p_perm": 0.26
+       }
+      },
+      "mean_excess": 0.0001,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 1
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7774,
+        "delta_ll_obs": 0.0012,
+        "excess": -0.0001,
+        "p_perm": 0.53
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7115,
+        "delta_ll_obs": 0.0002,
+        "excess": -0.0002,
+        "p_perm": 0.572
+       }
+      },
+      "mean_excess": -0.0002,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7774,
+        "delta_ll_obs": 0.003,
+        "excess": 0.0009,
+        "p_perm": 0.088
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7115,
+        "delta_ll_obs": 0.0035,
+        "excess": 0.0005,
+        "p_perm": 0.192
+       }
+      },
+      "mean_excess": 0.0007,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 2
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7597,
+        "delta_ll_obs": 0.0008,
+        "excess": -0.0008,
+        "p_perm": 0.878
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7116,
+        "delta_ll_obs": 0.0007,
+        "excess": 0.0007,
+        "p_perm": 0.182
+       }
+      },
+      "mean_excess": -0.0001,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7597,
+        "delta_ll_obs": 0.0008,
+        "excess": -0.0004,
+        "p_perm": 0.748
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7116,
+        "delta_ll_obs": 0.0003,
+        "excess": -0.0002,
+        "p_perm": 0.614
+       }
+      },
+      "mean_excess": -0.0003,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 3
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7781,
+        "delta_ll_obs": -0.0001,
+        "excess": -0.0003,
+        "p_perm": 0.654
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7148,
+        "delta_ll_obs": 0.0006,
+        "excess": -0.0001,
+        "p_perm": 0.578
+       }
+      },
+      "mean_excess": -0.0002,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7781,
+        "delta_ll_obs": 0.0025,
+        "excess": -0.0005,
+        "p_perm": 0.84
+       },
+       "mod4_train23_test01": {
+        "param": 0.25,
+        "n_test": 7148,
+        "delta_ll_obs": 0.0016,
+        "excess": -0.0,
+        "p_perm": 0.51
+       }
+      },
+      "mean_excess": -0.0003,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 4
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7692,
+        "delta_ll_obs": 0.0,
+        "excess": -0.0004,
+        "p_perm": 0.728
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7236,
+        "delta_ll_obs": 0.0013,
+        "excess": 0.0005,
+        "p_perm": 0.24
+       }
+      },
+      "mean_excess": 0.0,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.0,
+        "n_test": 7692,
+        "delta_ll_obs": 0.0,
+        "excess": 0.0,
+        "p_perm": 1.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.25,
+        "n_test": 7236,
+        "delta_ll_obs": 0.0015,
+        "excess": -0.0006,
+        "p_perm": 0.966
+       }
+      },
+      "mean_excess": -0.0003,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 5
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.05,
+        "n_test": 7752,
+        "delta_ll_obs": 0.0006,
+        "excess": 0.0002,
+        "p_perm": 0.326
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 6988,
+        "delta_ll_obs": 0.0026,
+        "excess": 0.0005,
+        "p_perm": 0.232
+       }
+      },
+      "mean_excess": 0.0003,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.25,
+        "n_test": 7752,
+        "delta_ll_obs": 0.0021,
+        "excess": 0.0,
+        "p_perm": 0.474
+       },
+       "mod4_train23_test01": {
+        "param": 0.25,
+        "n_test": 6988,
+        "delta_ll_obs": 0.0011,
+        "excess": -0.0003,
+        "p_perm": 0.806
+       }
+      },
+      "mean_excess": -0.0001,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 6
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7614,
+        "delta_ll_obs": 0.0012,
+        "excess": -0.0005,
+        "p_perm": 0.76
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7153,
+        "delta_ll_obs": -0.0003,
+        "excess": -0.0001,
+        "p_perm": 0.566
+       }
+      },
+      "mean_excess": -0.0003,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.25,
+        "n_test": 7614,
+        "delta_ll_obs": 0.0019,
+        "excess": -0.0001,
+        "p_perm": 0.606
+       },
+       "mod4_train23_test01": {
+        "param": 0.25,
+        "n_test": 7153,
+        "delta_ll_obs": 0.0015,
+        "excess": -0.0002,
+        "p_perm": 0.748
+       }
+      },
+      "mean_excess": -0.0002,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 7
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7583,
+        "delta_ll_obs": 0.0003,
+        "excess": 0.0006,
+        "p_perm": 0.184
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7076,
+        "delta_ll_obs": 0.0004,
+        "excess": 0.0,
+        "p_perm": 0.494
+       }
+      },
+      "mean_excess": 0.0003,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.25,
+        "n_test": 7583,
+        "delta_ll_obs": 0.0023,
+        "excess": 0.0002,
+        "p_perm": 0.256
+       },
+       "mod4_train23_test01": {
+        "param": 0.25,
+        "n_test": 7076,
+        "delta_ll_obs": 0.0015,
+        "excess": 0.0002,
+        "p_perm": 0.202
+       }
+      },
+      "mean_excess": 0.0002,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 8
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7810,
+        "delta_ll_obs": 0.003,
+        "excess": 0.0007,
+        "p_perm": 0.178
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7238,
+        "delta_ll_obs": 0.0002,
+        "excess": -0.0004,
+        "p_perm": 0.694
+       }
+      },
+      "mean_excess": 0.0001,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.25,
+        "n_test": 7810,
+        "delta_ll_obs": 0.0017,
+        "excess": -0.0001,
+        "p_perm": 0.662
+       },
+       "mod4_train23_test01": {
+        "param": 0.25,
+        "n_test": 7238,
+        "delta_ll_obs": 0.0012,
+        "excess": -0.0001,
+        "p_perm": 0.596
+       }
+      },
+      "mean_excess": -0.0001,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 9
+    }
+   ]
+  },
+  "0.003": {
+   "target_cmi_nats": 0.003,
+   "beta": 1.3282,
+   "achieved_population_cmi_nats": 0.003,
+   "n_detected_combined": 0,
+   "n_detected_cell": 0,
+   "n_detected_tilt": 0,
+   "n_replicates": 10,
+   "detection_rate_combined": 0.0,
+   "detection_rate_cell": 0.0,
+   "detection_rate_tilt": 0.0,
+   "mean_excess_cell": [
+    0.0011,
+    -0.0009,
+    0.0005,
+    -0.0003,
+    0.0005,
+    0.0005,
+    0.0003,
+    -0.0,
+    0.0013,
+    0.0011
+   ],
+   "mean_excess_tilt": [
+    0.0015,
+    0.001,
+    0.0021,
+    0.0014,
+    0.0016,
+    0.0014,
+    0.0005,
+    0.0015,
+    0.0029,
+    0.0016
+   ],
+   "replicates": [
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7708,
+        "delta_ll_obs": 0.0012,
+        "excess": 0.0011,
+        "p_perm": 0.046
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7022,
+        "delta_ll_obs": 0.0021,
+        "excess": 0.0012,
+        "p_perm": 0.078
+       }
+      },
+      "mean_excess": 0.0011,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.25,
+        "n_test": 7708,
+        "delta_ll_obs": 0.003,
+        "excess": 0.0008,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7022,
+        "delta_ll_obs": 0.0035,
+        "excess": 0.0022,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0015,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 0
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7613,
+        "delta_ll_obs": 0.0006,
+        "excess": -0.0011,
+        "p_perm": 0.924
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7192,
+        "delta_ll_obs": -0.0006,
+        "excess": -0.0006,
+        "p_perm": 0.808
+       }
+      },
+      "mean_excess": -0.0009,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.25,
+        "n_test": 7613,
+        "delta_ll_obs": 0.002,
+        "excess": 0.0008,
+        "p_perm": 0.002
+       },
+       "mod4_train23_test01": {
+        "param": 0.25,
+        "n_test": 7192,
+        "delta_ll_obs": 0.0025,
+        "excess": 0.0011,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.001,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 1
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7695,
+        "delta_ll_obs": 0.001,
+        "excess": 0.0012,
+        "p_perm": 0.044
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7304,
+        "delta_ll_obs": 0.0008,
+        "excess": -0.0001,
+        "p_perm": 0.538
+       }
+      },
+      "mean_excess": 0.0005,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7695,
+        "delta_ll_obs": 0.004,
+        "excess": 0.0019,
+        "p_perm": 0.002
+       },
+       "mod4_train23_test01": {
+        "param": 0.75,
+        "n_test": 7304,
+        "delta_ll_obs": 0.0041,
+        "excess": 0.0022,
+        "p_perm": 0.014
+       }
+      },
+      "mean_excess": 0.0021,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 2
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.05,
+        "n_test": 7724,
+        "delta_ll_obs": 0.0016,
+        "excess": -0.0002,
+        "p_perm": 0.658
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7230,
+        "delta_ll_obs": 0.0008,
+        "excess": -0.0003,
+        "p_perm": 0.686
+       }
+      },
+      "mean_excess": -0.0003,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7724,
+        "delta_ll_obs": 0.003,
+        "excess": 0.0017,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.25,
+        "n_test": 7230,
+        "delta_ll_obs": 0.0025,
+        "excess": 0.0011,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0014,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 3
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7547,
+        "delta_ll_obs": 0.0011,
+        "excess": 0.0004,
+        "p_perm": 0.302
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7320,
+        "delta_ll_obs": 0.0007,
+        "excess": 0.0006,
+        "p_perm": 0.188
+       }
+      },
+      "mean_excess": 0.0005,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.25,
+        "n_test": 7547,
+        "delta_ll_obs": 0.0024,
+        "excess": 0.001,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7320,
+        "delta_ll_obs": 0.0051,
+        "excess": 0.0022,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0016,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 4
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.05,
+        "n_test": 7693,
+        "delta_ll_obs": 0.0013,
+        "excess": 0.0007,
+        "p_perm": 0.036
+       },
+       "mod4_train23_test01": {
+        "param": 0.2,
+        "n_test": 7212,
+        "delta_ll_obs": -0.002,
+        "excess": 0.0003,
+        "p_perm": 0.402
+       }
+      },
+      "mean_excess": 0.0005,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.25,
+        "n_test": 7693,
+        "delta_ll_obs": 0.0029,
+        "excess": 0.0009,
+        "p_perm": 0.006
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7212,
+        "delta_ll_obs": 0.0037,
+        "excess": 0.0018,
+        "p_perm": 0.002
+       }
+      },
+      "mean_excess": 0.0014,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 5
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7668,
+        "delta_ll_obs": 0.0006,
+        "excess": 0.0002,
+        "p_perm": 0.396
+       },
+       "mod4_train23_test01": {
+        "param": 0.05,
+        "n_test": 7177,
+        "delta_ll_obs": 0.0004,
+        "excess": 0.0005,
+        "p_perm": 0.106
+       }
+      },
+      "mean_excess": 0.0003,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.25,
+        "n_test": 7668,
+        "delta_ll_obs": 0.0022,
+        "excess": 0.0004,
+        "p_perm": 0.126
+       },
+       "mod4_train23_test01": {
+        "param": 0.25,
+        "n_test": 7177,
+        "delta_ll_obs": 0.0025,
+        "excess": 0.0006,
+        "p_perm": 0.016
+       }
+      },
+      "mean_excess": 0.0005,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 6
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7715,
+        "delta_ll_obs": 0.0014,
+        "excess": 0.0004,
+        "p_perm": 0.29
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7140,
+        "delta_ll_obs": -0.0003,
+        "excess": -0.0005,
+        "p_perm": 0.774
+       }
+      },
+      "mean_excess": -0.0,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.25,
+        "n_test": 7715,
+        "delta_ll_obs": 0.0025,
+        "excess": 0.0009,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7140,
+        "delta_ll_obs": 0.0048,
+        "excess": 0.0021,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0015,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 7
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7745,
+        "delta_ll_obs": 0.0013,
+        "excess": 0.0011,
+        "p_perm": 0.074
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7138,
+        "delta_ll_obs": 0.0025,
+        "excess": 0.0014,
+        "p_perm": 0.032
+       }
+      },
+      "mean_excess": 0.0013,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7745,
+        "delta_ll_obs": 0.0046,
+        "excess": 0.0027,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7138,
+        "delta_ll_obs": 0.0041,
+        "excess": 0.003,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0029,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 8
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.05,
+        "n_test": 7759,
+        "delta_ll_obs": 0.0013,
+        "excess": 0.0004,
+        "p_perm": 0.136
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7040,
+        "delta_ll_obs": 0.0015,
+        "excess": 0.0018,
+        "p_perm": 0.006
+       }
+      },
+      "mean_excess": 0.0011,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.25,
+        "n_test": 7759,
+        "delta_ll_obs": 0.003,
+        "excess": 0.0016,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.25,
+        "n_test": 7040,
+        "delta_ll_obs": 0.0031,
+        "excess": 0.0015,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0016,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 9
+    }
+   ]
+  },
+  "0.006": {
+   "target_cmi_nats": 0.006,
+   "beta": 1.7579,
+   "achieved_population_cmi_nats": 0.006,
+   "n_detected_combined": 0,
+   "n_detected_cell": 0,
+   "n_detected_tilt": 0,
+   "n_replicates": 10,
+   "detection_rate_combined": 0.0,
+   "detection_rate_cell": 0.0,
+   "detection_rate_tilt": 0.0,
+   "mean_excess_cell": [
+    0.0011,
+    0.0009,
+    0.0003,
+    0.0003,
+    0.001,
+    0.001,
+    0.0,
+    0.0004,
+    0.0009,
+    0.001
+   ],
+   "mean_excess_tilt": [
+    0.0046,
+    0.004,
+    0.003,
+    0.0017,
+    0.0039,
+    0.0032,
+    0.0043,
+    0.0036,
+    0.0043,
+    0.0046
+   ],
+   "replicates": [
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7829,
+        "delta_ll_obs": 0.0013,
+        "excess": 0.001,
+        "p_perm": 0.1
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7279,
+        "delta_ll_obs": 0.0015,
+        "excess": 0.0011,
+        "p_perm": 0.058
+       }
+      },
+      "mean_excess": 0.0011,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7829,
+        "delta_ll_obs": 0.0064,
+        "excess": 0.0048,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7279,
+        "delta_ll_obs": 0.0057,
+        "excess": 0.0044,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0046,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 0
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7744,
+        "delta_ll_obs": 0.0021,
+        "excess": 0.001,
+        "p_perm": 0.09
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7279,
+        "delta_ll_obs": 0.0014,
+        "excess": 0.0009,
+        "p_perm": 0.114
+       }
+      },
+      "mean_excess": 0.0009,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7744,
+        "delta_ll_obs": 0.0054,
+        "excess": 0.0044,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7279,
+        "delta_ll_obs": 0.0045,
+        "excess": 0.0036,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.004,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 1
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.05,
+        "n_test": 7668,
+        "delta_ll_obs": 0.0015,
+        "excess": 0.0008,
+        "p_perm": 0.024
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7275,
+        "delta_ll_obs": 0.001,
+        "excess": -0.0001,
+        "p_perm": 0.572
+       }
+      },
+      "mean_excess": 0.0003,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7668,
+        "delta_ll_obs": 0.007,
+        "excess": 0.0038,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.25,
+        "n_test": 7275,
+        "delta_ll_obs": 0.0029,
+        "excess": 0.0023,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.003,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 2
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.05,
+        "n_test": 7566,
+        "delta_ll_obs": 0.0006,
+        "excess": -0.0001,
+        "p_perm": 0.628
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7121,
+        "delta_ll_obs": 0.0015,
+        "excess": 0.0007,
+        "p_perm": 0.162
+       }
+      },
+      "mean_excess": 0.0003,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7566,
+        "delta_ll_obs": 0.0048,
+        "excess": 0.0021,
+        "p_perm": 0.004
+       },
+       "mod4_train23_test01": {
+        "param": 0.25,
+        "n_test": 7121,
+        "delta_ll_obs": 0.0029,
+        "excess": 0.0014,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0017,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 3
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7661,
+        "delta_ll_obs": 0.0019,
+        "excess": 0.0007,
+        "p_perm": 0.194
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7068,
+        "delta_ll_obs": 0.0013,
+        "excess": 0.0013,
+        "p_perm": 0.038
+       }
+      },
+      "mean_excess": 0.001,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7661,
+        "delta_ll_obs": 0.0038,
+        "excess": 0.0039,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7068,
+        "delta_ll_obs": 0.0067,
+        "excess": 0.0039,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0039,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 4
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7699,
+        "delta_ll_obs": 0.0006,
+        "excess": 0.0005,
+        "p_perm": 0.23
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7117,
+        "delta_ll_obs": 0.0003,
+        "excess": 0.0015,
+        "p_perm": 0.018
+       }
+      },
+      "mean_excess": 0.001,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7699,
+        "delta_ll_obs": 0.0053,
+        "excess": 0.0029,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.75,
+        "n_test": 7117,
+        "delta_ll_obs": 0.0047,
+        "excess": 0.0035,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0032,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 5
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.05,
+        "n_test": 7593,
+        "delta_ll_obs": 0.0008,
+        "excess": 0.0001,
+        "p_perm": 0.352
+       },
+       "mod4_train23_test01": {
+        "param": 0.05,
+        "n_test": 7072,
+        "delta_ll_obs": 0.0018,
+        "excess": -0.0001,
+        "p_perm": 0.534
+       }
+      },
+      "mean_excess": 0.0,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7593,
+        "delta_ll_obs": 0.0066,
+        "excess": 0.0043,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7072,
+        "delta_ll_obs": 0.005,
+        "excess": 0.0042,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0043,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 6
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7715,
+        "delta_ll_obs": 0.0015,
+        "excess": 0.0004,
+        "p_perm": 0.306
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7225,
+        "delta_ll_obs": 0.0003,
+        "excess": 0.0004,
+        "p_perm": 0.324
+       }
+      },
+      "mean_excess": 0.0004,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.25,
+        "n_test": 7715,
+        "delta_ll_obs": 0.0036,
+        "excess": 0.0018,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.75,
+        "n_test": 7225,
+        "delta_ll_obs": 0.0067,
+        "excess": 0.0055,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0036,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 7
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7711,
+        "delta_ll_obs": 0.0009,
+        "excess": 0.0014,
+        "p_perm": 0.024
+       },
+       "mod4_train23_test01": {
+        "param": 0.05,
+        "n_test": 7255,
+        "delta_ll_obs": 0.0013,
+        "excess": 0.0004,
+        "p_perm": 0.134
+       }
+      },
+      "mean_excess": 0.0009,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7711,
+        "delta_ll_obs": 0.0063,
+        "excess": 0.0045,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7255,
+        "delta_ll_obs": 0.0063,
+        "excess": 0.004,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0043,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 8
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7698,
+        "delta_ll_obs": 0.0001,
+        "excess": 0.0002,
+        "p_perm": 0.396
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7303,
+        "delta_ll_obs": 0.0016,
+        "excess": 0.0018,
+        "p_perm": 0.01
+       }
+      },
+      "mean_excess": 0.001,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7698,
+        "delta_ll_obs": 0.0059,
+        "excess": 0.0043,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7303,
+        "delta_ll_obs": 0.0078,
+        "excess": 0.005,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0046,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 9
+    }
+   ]
+  },
+  "0.009": {
+   "target_cmi_nats": 0.009,
+   "beta": 2.0655,
+   "achieved_population_cmi_nats": 0.009,
+   "n_detected_combined": 8,
+   "n_detected_cell": 0,
+   "n_detected_tilt": 8,
+   "n_replicates": 10,
+   "detection_rate_combined": 0.8,
+   "detection_rate_cell": 0.0,
+   "detection_rate_tilt": 0.8,
+   "mean_excess_cell": [
+    0.0005,
+    0.0002,
+    0.0004,
+    -0.0001,
+    0.0007,
+    0.0014,
+    0.0,
+    0.002,
+    0.0015,
+    0.001
+   ],
+   "mean_excess_tilt": [
+    0.0057,
+    0.0069,
+    0.0022,
+    0.0065,
+    0.0056,
+    0.0072,
+    0.0048,
+    0.0078,
+    0.006,
+    0.0068
+   ],
+   "replicates": [
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7891,
+        "delta_ll_obs": 0.0021,
+        "excess": 0.0006,
+        "p_perm": 0.19
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7059,
+        "delta_ll_obs": 0.0008,
+        "excess": 0.0004,
+        "p_perm": 0.33
+       }
+      },
+      "mean_excess": 0.0005,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7891,
+        "delta_ll_obs": 0.006,
+        "excess": 0.0059,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7059,
+        "delta_ll_obs": 0.0057,
+        "excess": 0.0054,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0057,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 0
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7847,
+        "delta_ll_obs": -0.0011,
+        "excess": 0.0002,
+        "p_perm": 0.396
+       },
+       "mod4_train23_test01": {
+        "param": 0.05,
+        "n_test": 7083,
+        "delta_ll_obs": 0.0008,
+        "excess": 0.0001,
+        "p_perm": 0.448
+       }
+      },
+      "mean_excess": 0.0002,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.75,
+        "n_test": 7847,
+        "delta_ll_obs": 0.009,
+        "excess": 0.0075,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7083,
+        "delta_ll_obs": 0.008,
+        "excess": 0.0063,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0069,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 1
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7595,
+        "delta_ll_obs": 0.0015,
+        "excess": 0.0005,
+        "p_perm": 0.232
+       },
+       "mod4_train23_test01": {
+        "param": 0.05,
+        "n_test": 7125,
+        "delta_ll_obs": 0.0004,
+        "excess": 0.0003,
+        "p_perm": 0.198
+       }
+      },
+      "mean_excess": 0.0004,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.25,
+        "n_test": 7595,
+        "delta_ll_obs": 0.002,
+        "excess": 0.0014,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.75,
+        "n_test": 7125,
+        "delta_ll_obs": 0.0043,
+        "excess": 0.003,
+        "p_perm": 0.002
+       }
+      },
+      "mean_excess": 0.0022,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 2
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7857,
+        "delta_ll_obs": 0.0005,
+        "excess": -0.0,
+        "p_perm": 0.518
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7233,
+        "delta_ll_obs": -0.0011,
+        "excess": -0.0002,
+        "p_perm": 0.616
+       }
+      },
+      "mean_excess": -0.0001,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7857,
+        "delta_ll_obs": 0.0075,
+        "excess": 0.0058,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.75,
+        "n_test": 7233,
+        "delta_ll_obs": 0.0084,
+        "excess": 0.0071,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0065,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 3
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7639,
+        "delta_ll_obs": 0.0004,
+        "excess": 0.0008,
+        "p_perm": 0.128
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7164,
+        "delta_ll_obs": 0.0005,
+        "excess": 0.0006,
+        "p_perm": 0.196
+       }
+      },
+      "mean_excess": 0.0007,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.75,
+        "n_test": 7639,
+        "delta_ll_obs": 0.007,
+        "excess": 0.0063,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7164,
+        "delta_ll_obs": 0.0067,
+        "excess": 0.0049,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0056,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 4
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7736,
+        "delta_ll_obs": 0.0022,
+        "excess": 0.0013,
+        "p_perm": 0.03
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7218,
+        "delta_ll_obs": 0.0021,
+        "excess": 0.0016,
+        "p_perm": 0.02
+       }
+      },
+      "mean_excess": 0.0014,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7736,
+        "delta_ll_obs": 0.0077,
+        "excess": 0.0055,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.75,
+        "n_test": 7218,
+        "delta_ll_obs": 0.0083,
+        "excess": 0.0088,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0072,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 5
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7699,
+        "delta_ll_obs": 0.0,
+        "excess": -0.0002,
+        "p_perm": 0.594
+       },
+       "mod4_train23_test01": {
+        "param": 0.05,
+        "n_test": 7229,
+        "delta_ll_obs": 0.0007,
+        "excess": 0.0002,
+        "p_perm": 0.288
+       }
+      },
+      "mean_excess": 0.0,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7699,
+        "delta_ll_obs": 0.0062,
+        "excess": 0.0044,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.75,
+        "n_test": 7229,
+        "delta_ll_obs": 0.0067,
+        "excess": 0.0051,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0048,
+      "detected": false
+     },
+     "combined_detected": false,
+     "replicate": 6
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7713,
+        "delta_ll_obs": 0.0039,
+        "excess": 0.0019,
+        "p_perm": 0.002
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7225,
+        "delta_ll_obs": 0.0014,
+        "excess": 0.0021,
+        "p_perm": 0.002
+       }
+      },
+      "mean_excess": 0.002,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7713,
+        "delta_ll_obs": 0.0064,
+        "excess": 0.0062,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.75,
+        "n_test": 7225,
+        "delta_ll_obs": 0.0116,
+        "excess": 0.0094,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0078,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 7
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7867,
+        "delta_ll_obs": 0.0032,
+        "excess": 0.0013,
+        "p_perm": 0.046
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7066,
+        "delta_ll_obs": 0.0014,
+        "excess": 0.0017,
+        "p_perm": 0.004
+       }
+      },
+      "mean_excess": 0.0015,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7867,
+        "delta_ll_obs": 0.0077,
+        "excess": 0.0057,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7066,
+        "delta_ll_obs": 0.0082,
+        "excess": 0.0063,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.006,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 8
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7829,
+        "delta_ll_obs": 0.0029,
+        "excess": 0.0008,
+        "p_perm": 0.144
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 6951,
+        "delta_ll_obs": 0.0005,
+        "excess": 0.0012,
+        "p_perm": 0.056
+       }
+      },
+      "mean_excess": 0.001,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7829,
+        "delta_ll_obs": 0.0059,
+        "excess": 0.0052,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.75,
+        "n_test": 6951,
+        "delta_ll_obs": 0.0074,
+        "excess": 0.0084,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0068,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 9
+    }
+   ]
+  },
+  "0.015": {
+   "target_cmi_nats": 0.015,
+   "beta": 2.5281,
+   "achieved_population_cmi_nats": 0.015,
+   "n_detected_combined": 10,
+   "n_detected_cell": 0,
+   "n_detected_tilt": 10,
+   "n_replicates": 10,
+   "detection_rate_combined": 1.0,
+   "detection_rate_cell": 0.0,
+   "detection_rate_tilt": 1.0,
+   "mean_excess_cell": [
+    0.0014,
+    0.0012,
+    0.0018,
+    0.0017,
+    0.002,
+    0.0024,
+    0.0022,
+    0.0022,
+    0.0034,
+    0.0008
+   ],
+   "mean_excess_tilt": [
+    0.0133,
+    0.0115,
+    0.0154,
+    0.0116,
+    0.0106,
+    0.0148,
+    0.0119,
+    0.0066,
+    0.0075,
+    0.0081
+   ],
+   "replicates": [
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7501,
+        "delta_ll_obs": 0.0013,
+        "excess": 0.001,
+        "p_perm": 0.098
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7217,
+        "delta_ll_obs": 0.0011,
+        "excess": 0.0019,
+        "p_perm": 0.006
+       }
+      },
+      "mean_excess": 0.0014,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.75,
+        "n_test": 7501,
+        "delta_ll_obs": 0.0117,
+        "excess": 0.0127,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.75,
+        "n_test": 7217,
+        "delta_ll_obs": 0.0128,
+        "excess": 0.0139,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0133,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 0
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7631,
+        "delta_ll_obs": 0.0016,
+        "excess": 0.0015,
+        "p_perm": 0.02
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7079,
+        "delta_ll_obs": 0.0019,
+        "excess": 0.0009,
+        "p_perm": 0.104
+       }
+      },
+      "mean_excess": 0.0012,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.75,
+        "n_test": 7631,
+        "delta_ll_obs": 0.0109,
+        "excess": 0.0133,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7079,
+        "delta_ll_obs": 0.0111,
+        "excess": 0.0097,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0115,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 1
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7657,
+        "delta_ll_obs": 0.0024,
+        "excess": 0.0024,
+        "p_perm": 0.002
+       },
+       "mod4_train23_test01": {
+        "param": 0.05,
+        "n_test": 7347,
+        "delta_ll_obs": 0.0019,
+        "excess": 0.0013,
+        "p_perm": 0.004
+       }
+      },
+      "mean_excess": 0.0018,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.75,
+        "n_test": 7657,
+        "delta_ll_obs": 0.0108,
+        "excess": 0.0118,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 1.0,
+        "n_test": 7347,
+        "delta_ll_obs": 0.0145,
+        "excess": 0.019,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0154,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 2
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7837,
+        "delta_ll_obs": 0.0035,
+        "excess": 0.0026,
+        "p_perm": 0.002
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7279,
+        "delta_ll_obs": 0.0019,
+        "excess": 0.0008,
+        "p_perm": 0.146
+       }
+      },
+      "mean_excess": 0.0017,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 1.0,
+        "n_test": 7837,
+        "delta_ll_obs": 0.0106,
+        "excess": 0.0138,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.75,
+        "n_test": 7279,
+        "delta_ll_obs": 0.0094,
+        "excess": 0.0094,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0116,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 3
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7690,
+        "delta_ll_obs": 0.0028,
+        "excess": 0.0024,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7313,
+        "delta_ll_obs": 0.001,
+        "excess": 0.0017,
+        "p_perm": 0.014
+       }
+      },
+      "mean_excess": 0.002,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7690,
+        "delta_ll_obs": 0.0093,
+        "excess": 0.0084,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.75,
+        "n_test": 7313,
+        "delta_ll_obs": 0.0132,
+        "excess": 0.0129,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0106,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 4
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7907,
+        "delta_ll_obs": 0.0022,
+        "excess": 0.0023,
+        "p_perm": 0.002
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7216,
+        "delta_ll_obs": 0.002,
+        "excess": 0.0025,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0024,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.75,
+        "n_test": 7907,
+        "delta_ll_obs": 0.0126,
+        "excess": 0.0134,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 1.0,
+        "n_test": 7216,
+        "delta_ll_obs": 0.0131,
+        "excess": 0.0162,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0148,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 5
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7663,
+        "delta_ll_obs": 0.0025,
+        "excess": 0.0018,
+        "p_perm": 0.008
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7265,
+        "delta_ll_obs": 0.0024,
+        "excess": 0.0025,
+        "p_perm": 0.002
+       }
+      },
+      "mean_excess": 0.0022,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.75,
+        "n_test": 7663,
+        "delta_ll_obs": 0.0107,
+        "excess": 0.0117,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.75,
+        "n_test": 7265,
+        "delta_ll_obs": 0.0113,
+        "excess": 0.0121,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0119,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 6
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7670,
+        "delta_ll_obs": 0.0001,
+        "excess": 0.0017,
+        "p_perm": 0.008
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7261,
+        "delta_ll_obs": 0.0036,
+        "excess": 0.0028,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0022,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7670,
+        "delta_ll_obs": 0.0083,
+        "excess": 0.0058,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7261,
+        "delta_ll_obs": 0.0081,
+        "excess": 0.0074,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0066,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 7
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7845,
+        "delta_ll_obs": 0.0036,
+        "excess": 0.0033,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7191,
+        "delta_ll_obs": 0.0025,
+        "excess": 0.0035,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0034,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7845,
+        "delta_ll_obs": 0.0087,
+        "excess": 0.0076,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.5,
+        "n_test": 7191,
+        "delta_ll_obs": 0.0095,
+        "excess": 0.0073,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0075,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 8
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7791,
+        "delta_ll_obs": 0.0014,
+        "excess": 0.0007,
+        "p_perm": 0.15
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7321,
+        "delta_ll_obs": 0.001,
+        "excess": 0.0008,
+        "p_perm": 0.138
+       }
+      },
+      "mean_excess": 0.0008,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.5,
+        "n_test": 7791,
+        "delta_ll_obs": 0.0084,
+        "excess": 0.0068,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.75,
+        "n_test": 7321,
+        "delta_ll_obs": 0.0091,
+        "excess": 0.0094,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0081,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 9
+    }
+   ]
+  },
+  "0.03": {
+   "target_cmi_nats": 0.03,
+   "beta": 3.3365,
+   "achieved_population_cmi_nats": 0.03,
+   "n_detected_combined": 10,
+   "n_detected_cell": 2,
+   "n_detected_tilt": 10,
+   "n_replicates": 10,
+   "detection_rate_combined": 1.0,
+   "detection_rate_cell": 0.2,
+   "detection_rate_tilt": 1.0,
+   "mean_excess_cell": [
+    0.004,
+    0.0028,
+    0.0027,
+    0.0044,
+    0.0072,
+    0.0055,
+    0.0028,
+    0.0046,
+    0.0041,
+    0.0036
+   ],
+   "mean_excess_tilt": [
+    0.0291,
+    0.0282,
+    0.0388,
+    0.0371,
+    0.0349,
+    0.0358,
+    0.0326,
+    0.033,
+    0.0248,
+    0.0255
+   ],
+   "replicates": [
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7690,
+        "delta_ll_obs": 0.0047,
+        "excess": 0.0041,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7264,
+        "delta_ll_obs": 0.0027,
+        "excess": 0.004,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.004,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 1.0,
+        "n_test": 7690,
+        "delta_ll_obs": 0.0205,
+        "excess": 0.0294,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 1.0,
+        "n_test": 7264,
+        "delta_ll_obs": 0.0219,
+        "excess": 0.0289,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0291,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 0
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7739,
+        "delta_ll_obs": 0.0044,
+        "excess": 0.0031,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.05,
+        "n_test": 7198,
+        "delta_ll_obs": 0.0032,
+        "excess": 0.0025,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0028,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.75,
+        "n_test": 7739,
+        "delta_ll_obs": 0.021,
+        "excess": 0.0243,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 1.0,
+        "n_test": 7198,
+        "delta_ll_obs": 0.024,
+        "excess": 0.032,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0282,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 1
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7564,
+        "delta_ll_obs": 0.0041,
+        "excess": 0.003,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.05,
+        "n_test": 7128,
+        "delta_ll_obs": 0.0032,
+        "excess": 0.0023,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0027,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 1.0,
+        "n_test": 7564,
+        "delta_ll_obs": 0.0282,
+        "excess": 0.0373,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 1.0,
+        "n_test": 7128,
+        "delta_ll_obs": 0.029,
+        "excess": 0.0403,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0388,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 2
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7698,
+        "delta_ll_obs": 0.0053,
+        "excess": 0.0048,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7148,
+        "delta_ll_obs": 0.0051,
+        "excess": 0.004,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0044,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 1.0,
+        "n_test": 7698,
+        "delta_ll_obs": 0.0282,
+        "excess": 0.0389,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 1.0,
+        "n_test": 7148,
+        "delta_ll_obs": 0.0293,
+        "excess": 0.0353,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0371,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 3
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7634,
+        "delta_ll_obs": 0.0055,
+        "excess": 0.0049,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.2,
+        "n_test": 7261,
+        "delta_ll_obs": 0.0044,
+        "excess": 0.0094,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0072,
+      "detected": true
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 1.0,
+        "n_test": 7634,
+        "delta_ll_obs": 0.0251,
+        "excess": 0.0359,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 1.0,
+        "n_test": 7261,
+        "delta_ll_obs": 0.0268,
+        "excess": 0.0339,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0349,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 4
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7741,
+        "delta_ll_obs": 0.0049,
+        "excess": 0.0052,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7107,
+        "delta_ll_obs": 0.0065,
+        "excess": 0.0058,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0055,
+      "detected": true
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.75,
+        "n_test": 7741,
+        "delta_ll_obs": 0.0217,
+        "excess": 0.0246,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 1.5,
+        "n_test": 7107,
+        "delta_ll_obs": 0.0195,
+        "excess": 0.0471,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0358,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 5
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7790,
+        "delta_ll_obs": 0.0029,
+        "excess": 0.0032,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7236,
+        "delta_ll_obs": 0.0033,
+        "excess": 0.0024,
+        "p_perm": 0.002
+       }
+      },
+      "mean_excess": 0.0028,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 1.0,
+        "n_test": 7790,
+        "delta_ll_obs": 0.0255,
+        "excess": 0.0333,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 1.0,
+        "n_test": 7236,
+        "delta_ll_obs": 0.025,
+        "excess": 0.0319,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0326,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 6
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7790,
+        "delta_ll_obs": 0.0039,
+        "excess": 0.0038,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7186,
+        "delta_ll_obs": 0.0053,
+        "excess": 0.0053,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0046,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 1.0,
+        "n_test": 7790,
+        "delta_ll_obs": 0.0289,
+        "excess": 0.0355,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 1.0,
+        "n_test": 7186,
+        "delta_ll_obs": 0.0222,
+        "excess": 0.0306,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.033,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 7
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7651,
+        "delta_ll_obs": 0.0045,
+        "excess": 0.0042,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.2,
+        "n_test": 7135,
+        "delta_ll_obs": -0.001,
+        "excess": 0.004,
+        "p_perm": 0.002
+       }
+      },
+      "mean_excess": 0.0041,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.75,
+        "n_test": 7651,
+        "delta_ll_obs": 0.0207,
+        "excess": 0.0227,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 1.0,
+        "n_test": 7135,
+        "delta_ll_obs": 0.0191,
+        "excess": 0.0268,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0248,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 8
+    },
+    {
+     "cell": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.1,
+        "n_test": 7773,
+        "delta_ll_obs": 0.0033,
+        "excess": 0.0031,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 0.1,
+        "n_test": 7293,
+        "delta_ll_obs": 0.0032,
+        "excess": 0.004,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0036,
+      "detected": false
+     },
+     "tilt": {
+      "directions": {
+       "mod4_train01_test23": {
+        "param": 0.75,
+        "n_test": 7773,
+        "delta_ll_obs": 0.021,
+        "excess": 0.0221,
+        "p_perm": 0.0
+       },
+       "mod4_train23_test01": {
+        "param": 1.0,
+        "n_test": 7293,
+        "delta_ll_obs": 0.0211,
+        "excess": 0.0289,
+        "p_perm": 0.0
+       }
+      },
+      "mean_excess": 0.0255,
+      "detected": true
+     },
+     "combined_detected": true,
+     "replicate": 9
+    }
+   ]
+  }
+ },
+ "MDE": {
+  "combined": {
+   "mde_le_target": 0.009,
+   "previous_level": 0.006,
+   "detection_rate": 0.8
+  },
+  "cell": {
+   "mde_le_target": null,
+   "note": "zadna uroven do 0,030 nedosahla 8/10 detekci",
+   "previous_level": 0.03
+  },
+  "tilt": {
+   "mde_le_target": 0.009,
+   "previous_level": 0.006,
+   "detection_rate": 0.8
+  }
+ },
+ "false_positive_rate_null": 0.0
+}

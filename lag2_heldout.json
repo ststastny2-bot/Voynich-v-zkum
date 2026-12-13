@@ -1,0 +1,511 @@
+{
+ "criteria_file": "test-lag2-heldout-kriteria.md",
+ "seed": 42,
+ "nperm": 200,
+ "alpha": 0.1,
+ "split": "folio-number parity, both directions",
+ "reference_lag2_excess": {
+  "ZL3b": 0.0093,
+  "IT2a": 0.0089,
+  "threshold_L2": 0.01,
+  "section_stratified": {
+   "ZL3b": 0.006,
+   "IT2a": 0.0064
+  }
+ },
+ "ZL3b": {
+  "transcription": "ZL3b",
+  "n_lines": 5451,
+  "n_triples_all": 28703,
+  "n_pages_with_L": 196,
+  "n_pages_unlabelled": 30,
+  "directions": {
+   "even_train_odd_test": {
+    "label": "even_train_odd_test",
+    "train_folios_parity": "even",
+    "n_train_folios": 50,
+    "n_test_folios": 52,
+    "n_train_triples": 14946,
+    "n_test_triples_all": 13757,
+    "n_test_triples_eligible": 7140,
+    "n_distinct_mid_eligible": 124,
+    "n_backoff_triples": 209,
+    "backoff_share": 0.0293,
+    "loglik_per_triple_M0": -2.037,
+    "loglik_per_triple_M1": -2.2561,
+    "delta_ll_per_triple": -0.2191,
+    "folio_se": 0.0166,
+    "delta_ll_95ci": [
+     -0.2516,
+     -0.1865
+    ],
+    "perm_null": {
+     "perm_mean": -0.2341,
+     "perm_sd": 0.0087,
+     "perm_max": -0.2065,
+     "nperm": 200
+    },
+    "argmax_acc": {
+     "n": 7140,
+     "acc_M0": 0.2924,
+     "acc_M1": 0.2675
+    },
+    "delta_by_section": {
+     "Astronomická": {
+      "delta_ll_per_triple": -0.2203,
+      "n_test_triples": 279
+     },
+     "Biologická": {
+      "delta_ll_per_triple": -0.1766,
+      "n_test_triples": 1587
+     },
+     "Farmaceutická": {
+      "delta_ll_per_triple": -0.2964,
+      "n_test_triples": 812
+     },
+     "Herbal": {
+      "delta_ll_per_triple": -0.2502,
+      "n_test_triples": 1913
+     },
+     "Kosmologická": {
+      "delta_ll_per_triple": -0.2279,
+      "n_test_triples": 184
+     },
+     "Recepty": {
+      "delta_ll_per_triple": -0.195,
+      "n_test_triples": 2365
+     }
+    },
+    "delta_by_currier_L": {
+     "?": {
+      "delta_ll_per_triple": -0.1799,
+      "n_test_triples": 363
+     },
+     "A": {
+      "delta_ll_per_triple": -0.289,
+      "n_test_triples": 1874
+     },
+     "B": {
+      "delta_ll_per_triple": -0.1952,
+      "n_test_triples": 4903
+     }
+    },
+    "delta_by_section_x_L": {
+     "('Astronomická', '?')": {
+      "delta_ll_per_triple": -0.2203,
+      "n_test_triples": 279
+     },
+     "('Biologická', 'B')": {
+      "delta_ll_per_triple": -0.1766,
+      "n_test_triples": 1587
+     },
+     "('Farmaceutická', 'A')": {
+      "delta_ll_per_triple": -0.3182,
+      "n_test_triples": 660
+     },
+     "('Farmaceutická', 'B')": {
+      "delta_ll_per_triple": -0.202,
+      "n_test_triples": 152
+     },
+     "('Herbal', '?')": {
+      "delta_ll_per_triple": -0.0458,
+      "n_test_triples": 84
+     },
+     "('Herbal', 'A')": {
+      "delta_ll_per_triple": -0.2731,
+      "n_test_triples": 1214
+     },
+     "('Herbal', 'B')": {
+      "delta_ll_per_triple": -0.2331,
+      "n_test_triples": 615
+     },
+     "('Kosmologická', 'B')": {
+      "delta_ll_per_triple": -0.2279,
+      "n_test_triples": 184
+     },
+     "('Recepty', 'B')": {
+      "delta_ll_per_triple": -0.195,
+      "n_test_triples": 2365
+     }
+    }
+   },
+   "odd_train_even_test": {
+    "label": "odd_train_even_test",
+    "train_folios_parity": "odd",
+    "n_train_folios": 52,
+    "n_test_folios": 50,
+    "n_train_triples": 13757,
+    "n_test_triples_all": 14946,
+    "n_test_triples_eligible": 7471,
+    "n_distinct_mid_eligible": 113,
+    "n_backoff_triples": 210,
+    "backoff_share": 0.0281,
+    "loglik_per_triple_M0": -2.062,
+    "loglik_per_triple_M1": -2.2837,
+    "delta_ll_per_triple": -0.2217,
+    "folio_se": 0.0146,
+    "delta_ll_95ci": [
+     -0.2504,
+     -0.193
+    ],
+    "perm_null": {
+     "perm_mean": -0.2386,
+     "perm_sd": 0.0084,
+     "perm_max": -0.2149,
+     "nperm": 200
+    },
+    "argmax_acc": {
+     "n": 7471,
+     "acc_M0": 0.2933,
+     "acc_M1": 0.2637
+    },
+    "delta_by_section": {
+     "Astronomická": {
+      "delta_ll_per_triple": -0.2733,
+      "n_test_triples": 498
+     },
+     "Biologická": {
+      "delta_ll_per_triple": -0.1554,
+      "n_test_triples": 1793
+     },
+     "Farmaceutická": {
+      "delta_ll_per_triple": -0.2892,
+      "n_test_triples": 496
+     },
+     "Herbal": {
+      "delta_ll_per_triple": -0.2437,
+      "n_test_triples": 2079
+     },
+     "Kosmologická": {
+      "delta_ll_per_triple": -0.2276,
+      "n_test_triples": 519
+     },
+     "Recepty": {
+      "delta_ll_per_triple": -0.2269,
+      "n_test_triples": 2086
+     }
+    },
+    "delta_by_currier_L": {
+     "?": {
+      "delta_ll_per_triple": -0.2733,
+      "n_test_triples": 498
+     },
+     "A": {
+      "delta_ll_per_triple": -0.2607,
+      "n_test_triples": 1882
+     },
+     "B": {
+      "delta_ll_per_triple": -0.2022,
+      "n_test_triples": 5091
+     }
+    },
+    "delta_by_section_x_L": {
+     "('Astronomická', '?')": {
+      "delta_ll_per_triple": -0.2733,
+      "n_test_triples": 498
+     },
+     "('Biologická', 'B')": {
+      "delta_ll_per_triple": -0.1554,
+      "n_test_triples": 1793
+     },
+     "('Farmaceutická', 'A')": {
+      "delta_ll_per_triple": -0.3071,
+      "n_test_triples": 438
+     },
+     "('Farmaceutická', 'B')": {
+      "delta_ll_per_triple": -0.154,
+      "n_test_triples": 58
+     },
+     "('Herbal', 'A')": {
+      "delta_ll_per_triple": -0.2466,
+      "n_test_triples": 1444
+     },
+     "('Herbal', 'B')": {
+      "delta_ll_per_triple": -0.2372,
+      "n_test_triples": 635
+     },
+     "('Kosmologická', 'B')": {
+      "delta_ll_per_triple": -0.2276,
+      "n_test_triples": 519
+     },
+     "('Recepty', 'B')": {
+      "delta_ll_per_triple": -0.2269,
+      "n_test_triples": 2086
+     }
+    }
+   }
+  },
+  "mean_delta_ll_both_directions": -0.2204
+ },
+ "IT2a": {
+  "transcription": "IT2a",
+  "n_lines": 5440,
+  "n_triples_all": 28177,
+  "n_pages_with_L": 196,
+  "n_pages_unlabelled": 29,
+  "directions": {
+   "even_train_odd_test": {
+    "label": "even_train_odd_test",
+    "train_folios_parity": "even",
+    "n_train_folios": 50,
+    "n_test_folios": 52,
+    "n_train_triples": 14651,
+    "n_test_triples_all": 13526,
+    "n_test_triples_eligible": 6813,
+    "n_distinct_mid_eligible": 123,
+    "n_backoff_triples": 201,
+    "backoff_share": 0.0295,
+    "loglik_per_triple_M0": -2.0377,
+    "loglik_per_triple_M1": -2.2456,
+    "delta_ll_per_triple": -0.2079,
+    "folio_se": 0.0153,
+    "delta_ll_95ci": [
+     -0.2378,
+     -0.178
+    ],
+    "perm_null": {
+     "perm_mean": -0.2207,
+     "perm_sd": 0.0082,
+     "perm_max": -0.2004,
+     "nperm": 200
+    },
+    "argmax_acc": {
+     "n": 6813,
+     "acc_M0": 0.2946,
+     "acc_M1": 0.2743
+    },
+    "delta_by_section": {
+     "Astronomická": {
+      "delta_ll_per_triple": -0.2227,
+      "n_test_triples": 244
+     },
+     "Biologická": {
+      "delta_ll_per_triple": -0.1743,
+      "n_test_triples": 1594
+     },
+     "Farmaceutická": {
+      "delta_ll_per_triple": -0.2545,
+      "n_test_triples": 799
+     },
+     "Herbal": {
+      "delta_ll_per_triple": -0.2448,
+      "n_test_triples": 1794
+     },
+     "Kosmologická": {
+      "delta_ll_per_triple": -0.1741,
+      "n_test_triples": 168
+     },
+     "Recepty": {
+      "delta_ll_per_triple": -0.1862,
+      "n_test_triples": 2214
+     }
+    },
+    "delta_by_currier_L": {
+     "?": {
+      "delta_ll_per_triple": -0.1803,
+      "n_test_triples": 306
+     },
+     "A": {
+      "delta_ll_per_triple": -0.27,
+      "n_test_triples": 1792
+     },
+     "B": {
+      "delta_ll_per_triple": -0.1861,
+      "n_test_triples": 4715
+     }
+    },
+    "delta_by_section_x_L": {
+     "('Astronomická', '?')": {
+      "delta_ll_per_triple": -0.2227,
+      "n_test_triples": 244
+     },
+     "('Biologická', 'B')": {
+      "delta_ll_per_triple": -0.1743,
+      "n_test_triples": 1594
+     },
+     "('Farmaceutická', 'A')": {
+      "delta_ll_per_triple": -0.2701,
+      "n_test_triples": 643
+     },
+     "('Farmaceutická', 'B')": {
+      "delta_ll_per_triple": -0.1902,
+      "n_test_triples": 156
+     },
+     "('Herbal', '?')": {
+      "delta_ll_per_triple": -0.0132,
+      "n_test_triples": 62
+     },
+     "('Herbal', 'A')": {
+      "delta_ll_per_triple": -0.2699,
+      "n_test_triples": 1149
+     },
+     "('Herbal', 'B')": {
+      "delta_ll_per_triple": -0.2199,
+      "n_test_triples": 583
+     },
+     "('Kosmologická', 'B')": {
+      "delta_ll_per_triple": -0.1741,
+      "n_test_triples": 168
+     },
+     "('Recepty', 'B')": {
+      "delta_ll_per_triple": -0.1862,
+      "n_test_triples": 2214
+     }
+    }
+   },
+   "odd_train_even_test": {
+    "label": "odd_train_even_test",
+    "train_folios_parity": "odd",
+    "n_train_folios": 52,
+    "n_test_folios": 50,
+    "n_train_triples": 13526,
+    "n_test_triples_all": 14651,
+    "n_test_triples_eligible": 7144,
+    "n_distinct_mid_eligible": 115,
+    "n_backoff_triples": 197,
+    "backoff_share": 0.0276,
+    "loglik_per_triple_M0": -2.0494,
+    "loglik_per_triple_M1": -2.2871,
+    "delta_ll_per_triple": -0.2377,
+    "folio_se": 0.0152,
+    "delta_ll_95ci": [
+     -0.2674,
+     -0.208
+    ],
+    "perm_null": {
+     "perm_mean": -0.2464,
+     "perm_sd": 0.0084,
+     "perm_max": -0.2275,
+     "nperm": 200
+    },
+    "argmax_acc": {
+     "n": 7144,
+     "acc_M0": 0.2934,
+     "acc_M1": 0.2661
+    },
+    "delta_by_section": {
+     "Astronomická": {
+      "delta_ll_per_triple": -0.3383,
+      "n_test_triples": 463
+     },
+     "Biologická": {
+      "delta_ll_per_triple": -0.1589,
+      "n_test_triples": 1734
+     },
+     "Farmaceutická": {
+      "delta_ll_per_triple": -0.3338,
+      "n_test_triples": 506
+     },
+     "Herbal": {
+      "delta_ll_per_triple": -0.2669,
+      "n_test_triples": 1992
+     },
+     "Kosmologická": {
+      "delta_ll_per_triple": -0.223,
+      "n_test_triples": 475
+     },
+     "Recepty": {
+      "delta_ll_per_triple": -0.2327,
+      "n_test_triples": 1974
+     }
+    },
+    "delta_by_currier_L": {
+     "?": {
+      "delta_ll_per_triple": -0.3383,
+      "n_test_triples": 463
+     },
+     "A": {
+      "delta_ll_per_triple": -0.3018,
+      "n_test_triples": 1837
+     },
+     "B": {
+      "delta_ll_per_triple": -0.2038,
+      "n_test_triples": 4844
+     }
+    },
+    "delta_by_section_x_L": {
+     "('Astronomická', '?')": {
+      "delta_ll_per_triple": -0.3383,
+      "n_test_triples": 463
+     },
+     "('Biologická', 'B')": {
+      "delta_ll_per_triple": -0.1589,
+      "n_test_triples": 1734
+     },
+     "('Farmaceutická', 'A')": {
+      "delta_ll_per_triple": -0.3591,
+      "n_test_triples": 437
+     },
+     "('Farmaceutická', 'B')": {
+      "delta_ll_per_triple": -0.1733,
+      "n_test_triples": 69
+     },
+     "('Herbal', 'A')": {
+      "delta_ll_per_triple": -0.2839,
+      "n_test_triples": 1400
+     },
+     "('Herbal', 'B')": {
+      "delta_ll_per_triple": -0.2268,
+      "n_test_triples": 592
+     },
+     "('Kosmologická', 'B')": {
+      "delta_ll_per_triple": -0.223,
+      "n_test_triples": 475
+     },
+     "('Recepty', 'B')": {
+      "delta_ll_per_triple": -0.2327,
+      "n_test_triples": 1974
+     }
+    }
+   }
+  },
+  "mean_delta_ll_both_directions": -0.2228
+ },
+ "G1lr_control": {
+  "runs": [
+   {
+    "seed": 0,
+    "delta_by_direction": [
+     -0.2524,
+     -0.2632
+    ],
+    "mean_delta_ll": -0.2578
+   },
+   {
+    "seed": 1,
+    "delta_by_direction": [
+     -0.2522,
+     -0.2564
+    ],
+    "mean_delta_ll": -0.2543
+   },
+   {
+    "seed": 2,
+    "delta_by_direction": [
+     -0.2424,
+     -0.2543
+    ],
+    "mean_delta_ll": -0.2484
+   },
+   {
+    "seed": 3,
+    "delta_by_direction": [
+     -0.2502,
+     -0.2619
+    ],
+    "mean_delta_ll": -0.256
+   },
+   {
+    "seed": 4,
+    "delta_by_direction": [
+     -0.2479,
+     -0.2677
+    ],
+    "mean_delta_ll": -0.2578
+   }
+  ],
+  "mean_min": -0.2578,
+  "mean_max": -0.2484,
+  "mean_of_means": -0.2549
+ }
+}

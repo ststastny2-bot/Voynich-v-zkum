@@ -1,0 +1,20 @@
+{
+ "ZL3b": {
+  "n": 17847,
+  "cmi_nats": 0.3989,
+  "perm_mean": 0.3929,
+  "perm_max": 0.4002,
+  "excess_nats": 0.006,
+  "p_perm": 0.02,
+  "n_strata": 1145
+ },
+ "IT2a": {
+  "n": 17094,
+  "cmi_nats": 0.3927,
+  "perm_mean": 0.3863,
+  "perm_max": 0.3945,
+  "excess_nats": 0.0064,
+  "p_perm": 0.015,
+  "n_strata": 1137
+ }
+}

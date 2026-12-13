@@ -1,0 +1,552 @@
+{
+ "criteria_file": "test-lag2-kriteria.md",
+ "seed": 42,
+ "nperm": 200,
+ "ZL3b": {
+  "label": "ZL3b",
+  "n_triples": 28703,
+  "lag1_mi": {
+   "n": 33081,
+   "cmi_nats": 0.1315,
+   "perm_mean": 0.005,
+   "perm_max": 0.0058,
+   "excess_nats": 0.1266,
+   "p_perm": 0.0,
+   "n_strata": 1
+  },
+  "lag2_mi_uncond": {
+   "n": 28703,
+   "cmi_nats": 0.0145,
+   "perm_mean": 0.0056,
+   "perm_max": 0.0066,
+   "excess_nats": 0.0089,
+   "p_perm": 0.0,
+   "n_strata": 1
+  },
+  "L1_cmi_given_mid_boundary": {
+   "n": 28703,
+   "cmi_nats": 0.1265,
+   "perm_mean": 0.114,
+   "perm_max": 0.118,
+   "excess_nats": 0.0126,
+   "p_perm": 0.0,
+   "n_strata": 224
+  },
+  "L2_cmi_given_mid_word_freq20": {
+   "n": 17847,
+   "cmi_nats": 0.2564,
+   "perm_mean": 0.2471,
+   "perm_max": 0.2547,
+   "excess_nats": 0.0093,
+   "p_perm": 0.0,
+   "n_strata": 227
+  },
+  "L2_n_distinct_mid_words": 227
+ },
+ "G1lr_simulations": [
+  {
+   "label": "G1lr_seed0",
+   "n_triples": 28703,
+   "lag1_mi": {
+    "n": 33081,
+    "cmi_nats": 0.1097,
+    "perm_mean": 0.005,
+    "perm_max": 0.006,
+    "excess_nats": 0.1046,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "lag2_mi_uncond": {
+    "n": 28703,
+    "cmi_nats": 0.0099,
+    "perm_mean": 0.0057,
+    "perm_max": 0.0073,
+    "excess_nats": 0.0042,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "L1_cmi_given_mid_boundary": {
+    "n": 28703,
+    "cmi_nats": 0.1324,
+    "perm_mean": 0.1209,
+    "perm_max": 0.1242,
+    "excess_nats": 0.0115,
+    "p_perm": 0.0,
+    "n_strata": 217
+   },
+   "L2_cmi_given_mid_word_freq20": {
+    "n": 16908,
+    "cmi_nats": 0.2461,
+    "perm_mean": 0.2476,
+    "perm_max": 0.2554,
+    "excess_nats": -0.0015,
+    "p_perm": 0.73,
+    "n_strata": 221
+   },
+   "L2_n_distinct_mid_words": 221
+  },
+  {
+   "label": "G1lr_seed1",
+   "n_triples": 28703,
+   "lag1_mi": {
+    "n": 33081,
+    "cmi_nats": 0.1063,
+    "perm_mean": 0.0052,
+    "perm_max": 0.0065,
+    "excess_nats": 0.1011,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "lag2_mi_uncond": {
+    "n": 28703,
+    "cmi_nats": 0.0108,
+    "perm_mean": 0.0059,
+    "perm_max": 0.0069,
+    "excess_nats": 0.0049,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "L1_cmi_given_mid_boundary": {
+    "n": 28703,
+    "cmi_nats": 0.133,
+    "perm_mean": 0.1215,
+    "perm_max": 0.1265,
+    "excess_nats": 0.0115,
+    "p_perm": 0.0,
+    "n_strata": 214
+   },
+   "L2_cmi_given_mid_word_freq20": {
+    "n": 16958,
+    "cmi_nats": 0.2519,
+    "perm_mean": 0.2529,
+    "perm_max": 0.2608,
+    "excess_nats": -0.001,
+    "p_perm": 0.58,
+    "n_strata": 226
+   },
+   "L2_n_distinct_mid_words": 226
+  },
+  {
+   "label": "G1lr_seed2",
+   "n_triples": 28703,
+   "lag1_mi": {
+    "n": 33081,
+    "cmi_nats": 0.1112,
+    "perm_mean": 0.0049,
+    "perm_max": 0.0057,
+    "excess_nats": 0.1063,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "lag2_mi_uncond": {
+    "n": 28703,
+    "cmi_nats": 0.0093,
+    "perm_mean": 0.0055,
+    "perm_max": 0.0065,
+    "excess_nats": 0.0038,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "L1_cmi_given_mid_boundary": {
+    "n": 28703,
+    "cmi_nats": 0.1338,
+    "perm_mean": 0.1211,
+    "perm_max": 0.1251,
+    "excess_nats": 0.0127,
+    "p_perm": 0.0,
+    "n_strata": 216
+   },
+   "L2_cmi_given_mid_word_freq20": {
+    "n": 17165,
+    "cmi_nats": 0.2443,
+    "perm_mean": 0.246,
+    "perm_max": 0.2537,
+    "excess_nats": -0.0016,
+    "p_perm": 0.715,
+    "n_strata": 229
+   },
+   "L2_n_distinct_mid_words": 229
+  },
+  {
+   "label": "G1lr_seed3",
+   "n_triples": 28703,
+   "lag1_mi": {
+    "n": 33081,
+    "cmi_nats": 0.113,
+    "perm_mean": 0.0051,
+    "perm_max": 0.006,
+    "excess_nats": 0.108,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "lag2_mi_uncond": {
+    "n": 28703,
+    "cmi_nats": 0.0114,
+    "perm_mean": 0.0057,
+    "perm_max": 0.0071,
+    "excess_nats": 0.0057,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "L1_cmi_given_mid_boundary": {
+    "n": 28703,
+    "cmi_nats": 0.1313,
+    "perm_mean": 0.1183,
+    "perm_max": 0.1222,
+    "excess_nats": 0.0129,
+    "p_perm": 0.0,
+    "n_strata": 203
+   },
+   "L2_cmi_given_mid_word_freq20": {
+    "n": 17248,
+    "cmi_nats": 0.2469,
+    "perm_mean": 0.2479,
+    "perm_max": 0.2544,
+    "excess_nats": -0.0011,
+    "p_perm": 0.695,
+    "n_strata": 237
+   },
+   "L2_n_distinct_mid_words": 237
+  },
+  {
+   "label": "G1lr_seed4",
+   "n_triples": 28703,
+   "lag1_mi": {
+    "n": 33081,
+    "cmi_nats": 0.1134,
+    "perm_mean": 0.0051,
+    "perm_max": 0.0059,
+    "excess_nats": 0.1083,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "lag2_mi_uncond": {
+    "n": 28703,
+    "cmi_nats": 0.0111,
+    "perm_mean": 0.0058,
+    "perm_max": 0.0068,
+    "excess_nats": 0.0054,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "L1_cmi_given_mid_boundary": {
+    "n": 28703,
+    "cmi_nats": 0.1359,
+    "perm_mean": 0.1231,
+    "perm_max": 0.1271,
+    "excess_nats": 0.0128,
+    "p_perm": 0.0,
+    "n_strata": 221
+   },
+   "L2_cmi_given_mid_word_freq20": {
+    "n": 16877,
+    "cmi_nats": 0.2458,
+    "perm_mean": 0.2468,
+    "perm_max": 0.2564,
+    "excess_nats": -0.001,
+    "p_perm": 0.645,
+    "n_strata": 223
+   },
+   "L2_n_distinct_mid_words": 223
+  },
+  {
+   "label": "G1lr_seed5",
+   "n_triples": 28703,
+   "lag1_mi": {
+    "n": 33081,
+    "cmi_nats": 0.1161,
+    "perm_mean": 0.0051,
+    "perm_max": 0.006,
+    "excess_nats": 0.111,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "lag2_mi_uncond": {
+    "n": 28703,
+    "cmi_nats": 0.0125,
+    "perm_mean": 0.0058,
+    "perm_max": 0.0069,
+    "excess_nats": 0.0067,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "L1_cmi_given_mid_boundary": {
+    "n": 28703,
+    "cmi_nats": 0.1351,
+    "perm_mean": 0.1201,
+    "perm_max": 0.124,
+    "excess_nats": 0.015,
+    "p_perm": 0.0,
+    "n_strata": 216
+   },
+   "L2_cmi_given_mid_word_freq20": {
+    "n": 17148,
+    "cmi_nats": 0.2531,
+    "perm_mean": 0.2498,
+    "perm_max": 0.2569,
+    "excess_nats": 0.0033,
+    "p_perm": 0.13,
+    "n_strata": 233
+   },
+   "L2_n_distinct_mid_words": 233
+  },
+  {
+   "label": "G1lr_seed6",
+   "n_triples": 28703,
+   "lag1_mi": {
+    "n": 33081,
+    "cmi_nats": 0.1144,
+    "perm_mean": 0.0053,
+    "perm_max": 0.0063,
+    "excess_nats": 0.1091,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "lag2_mi_uncond": {
+    "n": 28703,
+    "cmi_nats": 0.0126,
+    "perm_mean": 0.0061,
+    "perm_max": 0.0072,
+    "excess_nats": 0.0065,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "L1_cmi_given_mid_boundary": {
+    "n": 28703,
+    "cmi_nats": 0.1363,
+    "perm_mean": 0.1227,
+    "perm_max": 0.127,
+    "excess_nats": 0.0136,
+    "p_perm": 0.0,
+    "n_strata": 213
+   },
+   "L2_cmi_given_mid_word_freq20": {
+    "n": 17179,
+    "cmi_nats": 0.2506,
+    "perm_mean": 0.2505,
+    "perm_max": 0.2572,
+    "excess_nats": 0.0001,
+    "p_perm": 0.465,
+    "n_strata": 228
+   },
+   "L2_n_distinct_mid_words": 228
+  },
+  {
+   "label": "G1lr_seed7",
+   "n_triples": 28703,
+   "lag1_mi": {
+    "n": 33081,
+    "cmi_nats": 0.1129,
+    "perm_mean": 0.0051,
+    "perm_max": 0.0062,
+    "excess_nats": 0.1078,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "lag2_mi_uncond": {
+    "n": 28703,
+    "cmi_nats": 0.01,
+    "perm_mean": 0.0058,
+    "perm_max": 0.0069,
+    "excess_nats": 0.0042,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "L1_cmi_given_mid_boundary": {
+    "n": 28703,
+    "cmi_nats": 0.131,
+    "perm_mean": 0.1192,
+    "perm_max": 0.1236,
+    "excess_nats": 0.0118,
+    "p_perm": 0.0,
+    "n_strata": 214
+   },
+   "L2_cmi_given_mid_word_freq20": {
+    "n": 17219,
+    "cmi_nats": 0.2451,
+    "perm_mean": 0.2481,
+    "perm_max": 0.255,
+    "excess_nats": -0.0029,
+    "p_perm": 0.855,
+    "n_strata": 236
+   },
+   "L2_n_distinct_mid_words": 236
+  },
+  {
+   "label": "G1lr_seed8",
+   "n_triples": 28703,
+   "lag1_mi": {
+    "n": 33081,
+    "cmi_nats": 0.1137,
+    "perm_mean": 0.0053,
+    "perm_max": 0.0061,
+    "excess_nats": 0.1085,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "lag2_mi_uncond": {
+    "n": 28703,
+    "cmi_nats": 0.0107,
+    "perm_mean": 0.006,
+    "perm_max": 0.0071,
+    "excess_nats": 0.0047,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "L1_cmi_given_mid_boundary": {
+    "n": 28703,
+    "cmi_nats": 0.1319,
+    "perm_mean": 0.1201,
+    "perm_max": 0.1236,
+    "excess_nats": 0.0117,
+    "p_perm": 0.0,
+    "n_strata": 216
+   },
+   "L2_cmi_given_mid_word_freq20": {
+    "n": 17183,
+    "cmi_nats": 0.2478,
+    "perm_mean": 0.2496,
+    "perm_max": 0.2579,
+    "excess_nats": -0.0019,
+    "p_perm": 0.755,
+    "n_strata": 236
+   },
+   "L2_n_distinct_mid_words": 236
+  },
+  {
+   "label": "G1lr_seed9",
+   "n_triples": 28703,
+   "lag1_mi": {
+    "n": 33081,
+    "cmi_nats": 0.1149,
+    "perm_mean": 0.0052,
+    "perm_max": 0.0062,
+    "excess_nats": 0.1098,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "lag2_mi_uncond": {
+    "n": 28703,
+    "cmi_nats": 0.0099,
+    "perm_mean": 0.0059,
+    "perm_max": 0.0072,
+    "excess_nats": 0.004,
+    "p_perm": 0.0,
+    "n_strata": 1
+   },
+   "L1_cmi_given_mid_boundary": {
+    "n": 28703,
+    "cmi_nats": 0.1362,
+    "perm_mean": 0.1212,
+    "perm_max": 0.1252,
+    "excess_nats": 0.015,
+    "p_perm": 0.0,
+    "n_strata": 206
+   },
+   "L2_cmi_given_mid_word_freq20": {
+    "n": 16855,
+    "cmi_nats": 0.2495,
+    "perm_mean": 0.2451,
+    "perm_max": 0.255,
+    "excess_nats": 0.0043,
+    "p_perm": 0.055,
+    "n_strata": 224
+   },
+   "L2_n_distinct_mid_words": 224
+  }
+ ],
+ "G1lr_summary": {
+  "lag2_mi_uncond": {
+   "excess_mean": 0.005,
+   "excess_min": 0.0038,
+   "excess_max": 0.0067,
+   "values": [
+    0.0042,
+    0.0049,
+    0.0038,
+    0.0057,
+    0.0054,
+    0.0067,
+    0.0065,
+    0.0042,
+    0.0047,
+    0.004
+   ]
+  },
+  "L1_cmi_given_mid_boundary": {
+   "excess_mean": 0.0129,
+   "excess_min": 0.0115,
+   "excess_max": 0.015,
+   "values": [
+    0.0115,
+    0.0115,
+    0.0127,
+    0.0129,
+    0.0128,
+    0.015,
+    0.0136,
+    0.0118,
+    0.0117,
+    0.015
+   ]
+  },
+  "L2_cmi_given_mid_word_freq20": {
+   "excess_mean": -0.0003,
+   "excess_min": -0.0029,
+   "excess_max": 0.0043,
+   "values": [
+    -0.0015,
+    -0.001,
+    -0.0016,
+    -0.0011,
+    -0.001,
+    0.0033,
+    0.0001,
+    -0.0029,
+    -0.0019,
+    0.0043
+   ]
+  }
+ },
+ "IT2a": {
+  "label": "IT2a",
+  "n_triples": 28177,
+  "lag1_mi": {
+   "n": 32566,
+   "cmi_nats": 0.1236,
+   "perm_mean": 0.0044,
+   "perm_max": 0.0055,
+   "excess_nats": 0.1193,
+   "p_perm": 0.0,
+   "n_strata": 1
+  },
+  "lag2_mi_uncond": {
+   "n": 28177,
+   "cmi_nats": 0.0136,
+   "perm_mean": 0.0049,
+   "perm_max": 0.006,
+   "excess_nats": 0.0086,
+   "p_perm": 0.0,
+   "n_strata": 1
+  },
+  "L1_cmi_given_mid_boundary": {
+   "n": 28177,
+   "cmi_nats": 0.1144,
+   "perm_mean": 0.1041,
+   "perm_max": 0.1085,
+   "excess_nats": 0.0102,
+   "p_perm": 0.0,
+   "n_strata": 202
+  },
+  "L2_cmi_given_mid_word_freq20": {
+   "n": 17094,
+   "cmi_nats": 0.253,
+   "perm_mean": 0.2441,
+   "perm_max": 0.25,
+   "excess_nats": 0.0089,
+   "p_perm": 0.0,
+   "n_strata": 224
+  },
+  "L2_n_distinct_mid_words": 224
+ }
+}

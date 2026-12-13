@@ -1,0 +1,2468 @@
+{
+ "method": "Stejná metodika jako test_zkratky_historicke.py (zarovnání) a test_srovnani_voynich_cgm38.py (metrika: MI, permutační baseline uvnitř folia, 200 permutací, seed 42; held-out alpha 0,1). Páry uvnitř řádku, pokud není uvedeno jinak.",
+ "corpora": {
+  "F120": {
+   "meta": {
+    "shelfmark": "Stadtbibliothek Schaffhausen, Cod. Gen. 26",
+    "work": "Ulmer Wundarznei",
+    "author": "Magnus Bengger (Bl. 179v)",
+    "date": "4. čtvrtina 15. století",
+    "place": "—",
+    "language": "němčina (schwäbisch, západní hornoněmčina)",
+    "genre": "lékařství: Wundarznei / receptář (salby, rány, zlomeniny)",
+    "medium": "rukopis, próza",
+    "edition": "Jürgen Martin, Die Ulmer Wundarznei, Würzburg 1991",
+    "dipl_pdf": "https://www.linguistics.rub.de/ref/pub/texts/F120_dipl.pdf",
+    "anno_pdf": "https://www.linguistics.rub.de/ref/pub/texts/F120_anno.pdf",
+    "header_claim": "18 564 WF, Blattangabe neuvedena",
+    "ref": "https://handschriftencensus.de/17998"
+   },
+   "folios_actual": "050r,01 až 059v,15",
+   "n_folios": 20,
+   "n_lines": 390,
+   "n_dipl_whitespace_tokens": 21976,
+   "n_anno_whitespace_tokens": 22019,
+   "n_units_aligned": 18977,
+   "n_pairs_within_line": 18589,
+   "n_pairs_cross_line": 387,
+   "joined_across_line": {
+    "marked": 303,
+    "unmarked_fragment": 8
+   },
+   "lines_ending_split_marked": 305,
+   "align_diag": {
+    "lines": 390,
+    "lines_tokdiff_0": 76,
+    "lines_tokdiff_1_2": 202,
+    "lines_tokdiff_gt2": 112,
+    "max_tokdiff": 99,
+    "mean_abs_tokdiff": 2.5615384615384613
+   },
+   "abbrev_density": {
+    "units_with_abbrev_mark_narrow": 2918,
+    "pct": 0.15376508404911207,
+    "units_with_diphthong_mark": 1101,
+    "pct_diph": 0.058017600252937764,
+    "mark_counts": {
+     "sup_other": 497,
+     "macron_comb": 1296,
+     "sup_s": 687,
+     "per_sign": 246,
+     "macron_vowel": 624,
+     "us_sign": 3
+    }
+   },
+   "position_abbrev_density": {
+    "first": {
+     "n": 389,
+     "abbr_n": 59,
+     "abbr_pct": 0.15167095115681234
+    },
+    "last": {
+     "n": 389,
+     "abbr_n": 139,
+     "abbr_pct": 0.35732647814910024
+    },
+    "middle": {
+     "n": 18200,
+     "abbr_n": 2721,
+     "abbr_pct": 0.1495054945054945
+    }
+   },
+   "most_common_abbrev_units": [
+    {
+     "dipl": "itm̄",
+     "anno": "item",
+     "n": 80
+    },
+    {
+     "dipl": "Dan̄",
+     "anno": "Dan",
+     "n": 75
+    },
+    {
+     "dipl": "wan̄",
+     "anno": "wan",
+     "n": 43
+    },
+    {
+     "dipl": "o͗ch",
+     "anno": "och",
+     "n": 36
+    },
+    {
+     "dipl": "den̄",
+     "anno": "den",
+     "n": 33
+    },
+    {
+     "dipl": "odˢ",
+     "anno": "oder",
+     "n": 32
+    },
+    {
+     "dipl": "vn̄",
+     "anno": "vnd",
+     "n": 31
+    },
+    {
+     "dipl": "aínē",
+     "anno": "ainen",
+     "n": 30
+    },
+    {
+     "dipl": "mā",
+     "anno": "man",
+     "n": 30
+    },
+    {
+     "dipl": "buluˢ",
+     "anno": "bulur",
+     "n": 25
+    },
+    {
+     "dipl": "dan̄",
+     "anno": "dan",
+     "n": 24
+    },
+    {
+     "dipl": "Den̄",
+     "anno": "Den",
+     "n": 24
+    },
+    {
+     "dipl": "ougn̄",
+     "anno": "ougen",
+     "n": 24
+    },
+    {
+     "dipl": "komꝑt",
+     "anno": "kompert",
+     "n": 21
+    },
+    {
+     "dipl": "Da͗",
+     "anno": "Da",
+     "n": 20
+    }
+   ],
+   "mi_end_start_dipl": {
+    "mi_nats": 0.12384788917349501,
+    "n": 18589,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.017238404747409165,
+    "perm_sd": 0.0008565711328724093,
+    "perm_max": 0.019814482754109734,
+    "perm_p95": 0.018648116453889464,
+    "ratio_vs_perm": 7.18441706110356
+   },
+   "top_prev_dipl": [
+    "vnd",
+    "es",
+    "aín",
+    "Das",
+    "ſo",
+    "iſt",
+    "Vnd",
+    "das",
+    "die",
+    "den"
+   ],
+   "mi_end_start_dipl_no_top10prev": {
+    "mi_nats": 0.12599543678611738,
+    "n": 14891,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.02153226873082331,
+    "perm_sd": 0.0011230399489645432,
+    "perm_max": 0.02437410979951632,
+    "perm_p95": 0.02339486404022883,
+    "ratio_vs_perm": 5.851470570110232
+   },
+   "n_formulaic_bigrams_ge20_dipl": 16,
+   "n_pairs_in_formulaic_bigrams": 436,
+   "mi_end_start_dipl_no_formulaic": {
+    "mi_nats": 0.11456064104899649,
+    "n": 18153,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.01758329165274319,
+    "perm_sd": 0.0009036585012124508,
+    "perm_max": 0.02030201512892912,
+    "perm_p95": 0.019107754034186394,
+    "ratio_vs_perm": 6.515312565558437
+   },
+   "mi_end_start_dipl_no_top10_no_formulaic": {
+    "mi_nats": 0.1191517443066392,
+    "n": 14697,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.021666688438039258,
+    "perm_sd": 0.0011103845277081414,
+    "perm_max": 0.0251999712979177,
+    "perm_p95": 0.023535806840236675,
+    "ratio_vs_perm": 5.499305749809449
+   },
+   "mi_abbrflag_start_dipl": {
+    "mi_nats": 0.007941638433064955,
+    "perm_mean": 0.0007055462140761526,
+    "perm_sd": 0.00020654787131335663,
+    "ratio_vs_perm": 11.256014524100019,
+    "tvd_abbr_vs_full": 0.1405783504593842,
+    "n_abbr": 2779,
+    "n_full": 15810
+   },
+   "mi_end_start_dipl_prev_abbr": {
+    "mi_nats": 0.17770497576087324,
+    "n": 2779,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.085096938398366,
+    "perm_sd": 0.004526359314050646,
+    "perm_max": 0.09650466836166817,
+    "perm_p95": 0.09300681323029113,
+    "ratio_vs_perm": 2.0882652079558888
+   },
+   "mi_end_start_dipl_prev_full": {
+    "mi_nats": 0.13994410780895022,
+    "n": 15810,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.01997970979270331,
+    "perm_sd": 0.0011030392133389428,
+    "perm_max": 0.022679691581299878,
+    "perm_p95": 0.021821894643201778,
+    "ratio_vs_perm": 7.004311336897321
+   },
+   "heldout_dipl": {
+    "folios_sorted": [
+     "050r",
+     "050v",
+     "051r",
+     "051v",
+     "052r",
+     "052v",
+     "053r",
+     "053v",
+     "054r",
+     "054v",
+     "055r",
+     "055v",
+     "056r",
+     "056v",
+     "057r",
+     "057v",
+     "058r",
+     "058v",
+     "059r",
+     "059v"
+    ],
+    "n_folios": 20,
+    "alpha": 0.1,
+    "splits": {
+     "first_half_train": {
+      "train_folios": [
+       "050r",
+       "050v",
+       "051r",
+       "051v",
+       "052r",
+       "052v",
+       "053r",
+       "053v",
+       "054r",
+       "054v"
+      ],
+      "test_folios": [
+       "055r",
+       "055v",
+       "056r",
+       "056v",
+       "057r",
+       "057v",
+       "058r",
+       "058v",
+       "059r",
+       "059v"
+      ],
+      "n_train": 9073,
+      "n_test": 9516,
+      "dll_per_pair": 0.013092408919265663
+     },
+     "second_half_train": {
+      "train_folios": [
+       "055r",
+       "055v",
+       "056r",
+       "056v",
+       "057r",
+       "057v",
+       "058r",
+       "058v",
+       "059r",
+       "059v"
+      ],
+      "test_folios": [
+       "050r",
+       "050v",
+       "051r",
+       "051v",
+       "052r",
+       "052v",
+       "053r",
+       "053v",
+       "054r",
+       "054v"
+      ],
+      "n_train": 9516,
+      "n_test": 9073,
+      "dll_per_pair": 0.05395519455800009
+     }
+    },
+    "mean_dll_per_pair": 0.033523801738632876
+   },
+   "mi_end_start_anno": {
+    "mi_nats": 0.12521895247432813,
+    "n": 18589,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.017120944955972175,
+    "perm_sd": 0.0008877300109098015,
+    "perm_max": 0.019516660844283995,
+    "perm_p95": 0.01874166157139265,
+    "ratio_vs_perm": 7.313787457195749
+   },
+   "mi_end_start_anno_no_top10prev": {
+    "mi_nats": 0.1286154011725497,
+    "n": 14891,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.02144368514948929,
+    "perm_sd": 0.001087283040472221,
+    "perm_max": 0.02425266989372101,
+    "perm_p95": 0.023104732994467372,
+    "ratio_vs_perm": 5.997821749197471
+   },
+   "mi_end_start_anno_no_formulaic": {
+    "mi_nats": 0.11692418544143071,
+    "n": 18153,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.017496894031797845,
+    "perm_sd": 0.0009402182235888248,
+    "perm_max": 0.02017730275251531,
+    "perm_p95": 0.019075550704256476,
+    "ratio_vs_perm": 6.6825680734500335
+   },
+   "mi_end_start_anno_no_top10_no_formulaic": {
+    "mi_nats": 0.12289927344636448,
+    "n": 14697,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.021652551024372513,
+    "perm_sd": 0.0011665196615123633,
+    "perm_max": 0.024990795971505563,
+    "perm_p95": 0.02345193436978771,
+    "ratio_vs_perm": 5.6759720047779485
+   },
+   "mi_abbrflag_start_anno": {
+    "mi_nats": 0.007919363188229249,
+    "perm_mean": 0.0007034288410823369,
+    "perm_sd": 0.00019720441534272517,
+    "ratio_vs_perm": 11.258229298707814,
+    "tvd_abbr_vs_full": 0.13992191822694788,
+    "n_abbr": 2779,
+    "n_full": 15810
+   },
+   "mi_end_start_anno_prev_abbr": {
+    "mi_nats": 0.16689665174959845,
+    "n": 2779,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.07932019822375835,
+    "perm_sd": 0.004363478411670332,
+    "perm_max": 0.09258782275458877,
+    "perm_p95": 0.08641471132156614,
+    "ratio_vs_perm": 2.1040876786362945
+   },
+   "mi_end_start_anno_prev_full": {
+    "mi_nats": 0.13808466818475137,
+    "n": 15810,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.020156981884632705,
+    "perm_sd": 0.0010349389316242094,
+    "perm_max": 0.022822139528868995,
+    "perm_p95": 0.021930164325114937,
+    "ratio_vs_perm": 6.850463475884972
+   },
+   "heldout_anno": {
+    "folios_sorted": [
+     "050r",
+     "050v",
+     "051r",
+     "051v",
+     "052r",
+     "052v",
+     "053r",
+     "053v",
+     "054r",
+     "054v",
+     "055r",
+     "055v",
+     "056r",
+     "056v",
+     "057r",
+     "057v",
+     "058r",
+     "058v",
+     "059r",
+     "059v"
+    ],
+    "n_folios": 20,
+    "alpha": 0.1,
+    "splits": {
+     "first_half_train": {
+      "train_folios": [
+       "050r",
+       "050v",
+       "051r",
+       "051v",
+       "052r",
+       "052v",
+       "053r",
+       "053v",
+       "054r",
+       "054v"
+      ],
+      "test_folios": [
+       "055r",
+       "055v",
+       "056r",
+       "056v",
+       "057r",
+       "057v",
+       "058r",
+       "058v",
+       "059r",
+       "059v"
+      ],
+      "n_train": 9073,
+      "n_test": 9516,
+      "dll_per_pair": 0.017496000958575914
+     },
+     "second_half_train": {
+      "train_folios": [
+       "055r",
+       "055v",
+       "056r",
+       "056v",
+       "057r",
+       "057v",
+       "058r",
+       "058v",
+       "059r",
+       "059v"
+      ],
+      "test_folios": [
+       "050r",
+       "050v",
+       "051r",
+       "051v",
+       "052r",
+       "052v",
+       "053r",
+       "053v",
+       "054r",
+       "054v"
+      ],
+      "n_train": 9516,
+      "n_test": 9073,
+      "dll_per_pair": 0.055807568727868725
+     }
+    },
+    "mean_dll_per_pair": 0.03665178484322232
+   },
+   "mi_end_start_cross_line_dipl": {
+    "mi_nats": 0.461566109466247,
+    "n": 387,
+    "n_x": 21,
+    "n_y": 24,
+    "perm_mean": 0.42224320736366516,
+    "perm_sd": 0.02409726700669335,
+    "perm_max": 0.47820717588894524,
+    "perm_p95": 0.464903066568643,
+    "ratio_vs_perm": 1.0931285605471308
+   },
+   "mi_end_start_cross_line_anno": {
+    "mi_nats": 0.46387215468716075,
+    "n": 387,
+    "n_x": 21,
+    "n_y": 24,
+    "perm_mean": 0.40304732868127036,
+    "perm_sd": 0.02392530949951275,
+    "perm_max": 0.463548781170148,
+    "perm_p95": 0.44749387698158033,
+    "ratio_vs_perm": 1.1509123660610852
+   }
+  },
+  "F008": {
+   "meta": {
+    "shelfmark": "Bayerische Staatsbibliothek, cgm 234",
+    "work": "Tafeln christlicher Weisheit",
+    "author": "neznámý",
+    "date": "c. 1448",
+    "place": "—",
+    "language": "němčina (severní bavorština, východní hornoněmčina)",
+    "genre": "katechismus (křesťanská nauka, ctnosti/neřesti) — kontrola, ne lékařství",
+    "medium": "rukopis, próza",
+    "edition": "Weidenhiller 1965 (výběr, S. 83-101)",
+    "dipl_pdf": "https://www.linguistics.rub.de/ref/pub/texts/F008_dipl.pdf",
+    "anno_pdf": "https://www.linguistics.rub.de/ref/pub/texts/F008_anno.pdf",
+    "header_claim": "22 811 WF, 124v-159v (komplett)",
+    "ref": "https://handschriftencensus.de/5992"
+   },
+   "folios_actual": "124va,01 až 130ra,23",
+   "n_folios": 23,
+   "n_lines": 851,
+   "n_dipl_whitespace_tokens": 23482,
+   "n_anno_whitespace_tokens": 23618,
+   "n_units_aligned": 22561,
+   "n_pairs_within_line": 21710,
+   "n_pairs_cross_line": 850,
+   "joined_across_line": {
+    "marked": 52,
+    "unmarked_fragment": 462
+   },
+   "lines_ending_split_marked": 52,
+   "align_diag": {
+    "lines": 851,
+    "lines_tokdiff_0": 742,
+    "lines_tokdiff_1_2": 101,
+    "lines_tokdiff_gt2": 8,
+    "max_tokdiff": 4,
+    "mean_abs_tokdiff": 0.1692126909518214
+   },
+   "abbrev_density": {
+    "units_with_abbrev_mark_narrow": 2187,
+    "pct": 0.09693719250033243,
+    "units_with_diphthong_mark": 3,
+    "pct_diph": 0.000132972829218563,
+    "mark_counts": {
+     "macron_comb": 1217,
+     "sup_s": 676,
+     "macron_vowel": 451,
+     "sup_other": 24,
+     "us_sign": 6
+    }
+   },
+   "position_abbrev_density": {
+    "first": {
+     "n": 851,
+     "abbr_n": 53,
+     "abbr_pct": 0.06227967097532315
+    },
+    "last": {
+     "n": 851,
+     "abbr_n": 71,
+     "abbr_pct": 0.08343125734430082
+    },
+    "middle": {
+     "n": 20859,
+     "abbr_n": 2063,
+     "abbr_pct": 0.09890215254806078
+    }
+   },
+   "most_common_abbrev_units": [
+    {
+     "dipl": "dˢ",
+     "anno": "der",
+     "n": 76
+    },
+    {
+     "dipl": "odˢ",
+     "anno": "oder",
+     "n": 68
+    },
+    {
+     "dipl": "vn̄",
+     "anno": "vnd",
+     "n": 65
+    },
+    {
+     "dipl": "gern̄",
+     "anno": "geren",
+     "n": 34
+    },
+    {
+     "dipl": "widˢ",
+     "anno": "wider",
+     "n": 32
+    },
+    {
+     "dipl": "wen̄",
+     "anno": "wen",
+     "n": 29
+    },
+    {
+     "dipl": "mā",
+     "anno": "man",
+     "n": 29
+    },
+    {
+     "dipl": "vō",
+     "anno": "von",
+     "n": 29
+    },
+    {
+     "dipl": "andrn̄",
+     "anno": "andren",
+     "n": 23
+    },
+    {
+     "dipl": "habn̄",
+     "anno": "haben",
+     "n": 19
+    },
+    {
+     "dipl": "werdn̄",
+     "anno": "werden",
+     "n": 17
+    },
+    {
+     "dipl": "wēn",
+     "anno": "wen",
+     "n": 14
+    },
+    {
+     "dipl": "ſundˢ",
+     "anno": "sunder",
+     "n": 13
+    },
+    {
+     "dipl": "wídˢ",
+     "anno": "wider",
+     "n": 13
+    },
+    {
+     "dipl": "lebn̄",
+     "anno": "leben",
+     "n": 13
+    }
+   ],
+   "mi_end_start_dipl": {
+    "mi_nats": 0.03884099667532381,
+    "n": 21710,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.013585039510243457,
+    "perm_sd": 0.0007440005978946103,
+    "perm_max": 0.015918395049942684,
+    "perm_p95": 0.014980197786980315,
+    "ratio_vs_perm": 2.8591007516788403
+   },
+   "top_prev_dipl": [
+    "vnd",
+    "Er",
+    "mít",
+    "der",
+    "nít",
+    "zu",
+    "an",
+    "das",
+    "den",
+    "du"
+   ],
+   "mi_end_start_dipl_no_top10prev": {
+    "mi_nats": 0.03968143663333161,
+    "n": 18582,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.015783968213026526,
+    "perm_sd": 0.0009310236340093413,
+    "perm_max": 0.018642831492776187,
+    "perm_p95": 0.017371188229375674,
+    "ratio_vs_perm": 2.5140342465073187
+   },
+   "n_formulaic_bigrams_ge20_dipl": 12,
+   "n_pairs_in_formulaic_bigrams": 348,
+   "mi_end_start_dipl_no_formulaic": {
+    "mi_nats": 0.03480330646890373,
+    "n": 21362,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.013776602882175753,
+    "perm_sd": 0.0008020332047781913,
+    "perm_max": 0.016260346604990785,
+    "perm_p95": 0.015130258835364388,
+    "ratio_vs_perm": 2.526261863433143
+   },
+   "mi_end_start_dipl_no_top10_no_formulaic": {
+    "mi_nats": 0.03565019141349326,
+    "n": 18348,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.01592200332481837,
+    "perm_sd": 0.00098139905040105,
+    "perm_max": 0.01905946688348726,
+    "perm_p95": 0.017402297170207262,
+    "ratio_vs_perm": 2.2390518759610885
+   },
+   "mi_abbrflag_start_dipl": {
+    "mi_nats": 0.0011809670068222337,
+    "perm_mean": 0.0005836709091264579,
+    "perm_sd": 0.00016865278467460357,
+    "ratio_vs_perm": 2.0233439569392107,
+    "tvd_abbr_vs_full": 0.06658856256486835,
+    "n_abbr": 2116,
+    "n_full": 19594
+   },
+   "mi_end_start_dipl_prev_abbr": {
+    "mi_nats": 0.12583709940648058,
+    "n": 2116,
+    "n_x": 21,
+    "n_y": 25,
+    "perm_mean": 0.09205902657912235,
+    "perm_sd": 0.00551736083577699,
+    "perm_max": 0.11250864485873727,
+    "perm_p95": 0.10148182516383698,
+    "ratio_vs_perm": 1.3669175536885223
+   },
+   "mi_end_start_dipl_prev_full": {
+    "mi_nats": 0.04254408096383526,
+    "n": 19594,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.015053907157887823,
+    "perm_sd": 0.0008320635627425756,
+    "perm_max": 0.0173387922530836,
+    "perm_p95": 0.0165266420502497,
+    "ratio_vs_perm": 2.8261155404790284
+   },
+   "heldout_dipl": {
+    "folios_sorted": [
+     "124va",
+     "124vb",
+     "125ra",
+     "125rc",
+     "125va",
+     "125vb",
+     "126ra",
+     "126rb",
+     "126va",
+     "126vb",
+     "127ra",
+     "127rb",
+     "127va",
+     "127vb",
+     "128ra",
+     "128rb",
+     "128va",
+     "128vb",
+     "129ra",
+     "129rb",
+     "129va",
+     "129vb",
+     "130ra"
+    ],
+    "n_folios": 23,
+    "alpha": 0.1,
+    "splits": {
+     "first_half_train": {
+      "train_folios": [
+       "124va",
+       "124vb",
+       "125ra",
+       "125rc",
+       "125va",
+       "125vb",
+       "126ra",
+       "126rb",
+       "126va",
+       "126vb",
+       "127ra"
+      ],
+      "test_folios": [
+       "127rb",
+       "127va",
+       "127vb",
+       "128ra",
+       "128rb",
+       "128va",
+       "128vb",
+       "129ra",
+       "129rb",
+       "129va",
+       "129vb",
+       "130ra"
+      ],
+      "n_train": 10586,
+      "n_test": 11124,
+      "dll_per_pair": -0.019662508896576145
+     },
+     "second_half_train": {
+      "train_folios": [
+       "127rb",
+       "127va",
+       "127vb",
+       "128ra",
+       "128rb",
+       "128va",
+       "128vb",
+       "129ra",
+       "129rb",
+       "129va",
+       "129vb",
+       "130ra"
+      ],
+      "test_folios": [
+       "124va",
+       "124vb",
+       "125ra",
+       "125rc",
+       "125va",
+       "125vb",
+       "126ra",
+       "126rb",
+       "126va",
+       "126vb",
+       "127ra"
+      ],
+      "n_train": 11124,
+      "n_test": 10586,
+      "dll_per_pair": -0.011760636931198316
+     }
+    },
+    "mean_dll_per_pair": -0.01571157291388723
+   },
+   "mi_end_start_anno": {
+    "mi_nats": 0.039636659409280996,
+    "n": 21710,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.013568118946027385,
+    "perm_sd": 0.0007254548377669006,
+    "perm_max": 0.01566393600906499,
+    "perm_p95": 0.01474675472894332,
+    "ratio_vs_perm": 2.921308367574875
+   },
+   "mi_end_start_anno_no_top10prev": {
+    "mi_nats": 0.04088152659130677,
+    "n": 18582,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.015721719171925646,
+    "perm_sd": 0.0008882900483927512,
+    "perm_max": 0.018520565085189546,
+    "perm_p95": 0.017132556063808715,
+    "ratio_vs_perm": 2.6003216406707685
+   },
+   "mi_end_start_anno_no_formulaic": {
+    "mi_nats": 0.03578859403844375,
+    "n": 21362,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.013754153579964972,
+    "perm_sd": 0.0008172558867623319,
+    "perm_max": 0.016225945408361954,
+    "perm_p95": 0.015053936817558206,
+    "ratio_vs_perm": 2.6020208245002667
+   },
+   "mi_end_start_anno_no_top10_no_formulaic": {
+    "mi_nats": 0.03691703619503173,
+    "n": 18348,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.01588126988594207,
+    "perm_sd": 0.0009275247845143804,
+    "perm_max": 0.018411355428468175,
+    "perm_p95": 0.017575802726194575,
+    "ratio_vs_perm": 2.3245645002047532
+   },
+   "mi_abbrflag_start_anno": {
+    "mi_nats": 0.001189740245529634,
+    "perm_mean": 0.0005820796876353232,
+    "perm_sd": 0.00016883885107361407,
+    "ratio_vs_perm": 2.0439473680363403,
+    "tvd_abbr_vs_full": 0.06653752653343015,
+    "n_abbr": 2116,
+    "n_full": 19594
+   },
+   "mi_end_start_anno_prev_abbr": {
+    "mi_nats": 0.07269698423035012,
+    "n": 2116,
+    "n_x": 15,
+    "n_y": 25,
+    "perm_mean": 0.05782579849105798,
+    "perm_sd": 0.004342854007670461,
+    "perm_max": 0.0694025183270053,
+    "perm_p95": 0.06449319136001935,
+    "ratio_vs_perm": 1.2571721641092735
+   },
+   "mi_end_start_anno_prev_full": {
+    "mi_nats": 0.042607969614071,
+    "n": 19594,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.015047720750249636,
+    "perm_sd": 0.000833810420421466,
+    "perm_max": 0.017384049730702216,
+    "perm_p95": 0.016485568399598634,
+    "ratio_vs_perm": 2.8315231470097655
+   },
+   "heldout_anno": {
+    "folios_sorted": [
+     "124va",
+     "124vb",
+     "125ra",
+     "125rc",
+     "125va",
+     "125vb",
+     "126ra",
+     "126rb",
+     "126va",
+     "126vb",
+     "127ra",
+     "127rb",
+     "127va",
+     "127vb",
+     "128ra",
+     "128rb",
+     "128va",
+     "128vb",
+     "129ra",
+     "129rb",
+     "129va",
+     "129vb",
+     "130ra"
+    ],
+    "n_folios": 23,
+    "alpha": 0.1,
+    "splits": {
+     "first_half_train": {
+      "train_folios": [
+       "124va",
+       "124vb",
+       "125ra",
+       "125rc",
+       "125va",
+       "125vb",
+       "126ra",
+       "126rb",
+       "126va",
+       "126vb",
+       "127ra"
+      ],
+      "test_folios": [
+       "127rb",
+       "127va",
+       "127vb",
+       "128ra",
+       "128rb",
+       "128va",
+       "128vb",
+       "129ra",
+       "129rb",
+       "129va",
+       "129vb",
+       "130ra"
+      ],
+      "n_train": 10586,
+      "n_test": 11124,
+      "dll_per_pair": -0.02180573437286415
+     },
+     "second_half_train": {
+      "train_folios": [
+       "127rb",
+       "127va",
+       "127vb",
+       "128ra",
+       "128rb",
+       "128va",
+       "128vb",
+       "129ra",
+       "129rb",
+       "129va",
+       "129vb",
+       "130ra"
+      ],
+      "test_folios": [
+       "124va",
+       "124vb",
+       "125ra",
+       "125rc",
+       "125va",
+       "125vb",
+       "126ra",
+       "126rb",
+       "126va",
+       "126vb",
+       "127ra"
+      ],
+      "n_train": 11124,
+      "n_test": 10586,
+      "dll_per_pair": -0.00873341801160109
+     }
+    },
+    "mean_dll_per_pair": -0.015269576192232619
+   },
+   "mi_end_start_cross_line_dipl": {
+    "mi_nats": 0.3798941889492489,
+    "n": 850,
+    "n_x": 23,
+    "n_y": 24,
+    "perm_mean": 0.2484100041571469,
+    "perm_sd": 0.01415242895682022,
+    "perm_max": 0.290056865986615,
+    "perm_p95": 0.27085926431217205,
+    "ratio_vs_perm": 1.529303098070574
+   },
+   "mi_end_start_cross_line_anno": {
+    "mi_nats": 0.37288707895830286,
+    "n": 850,
+    "n_x": 22,
+    "n_y": 24,
+    "perm_mean": 0.24350372142489227,
+    "perm_sd": 0.01356744757832851,
+    "perm_max": 0.28561951514257866,
+    "perm_p95": 0.2643096862824045,
+    "ratio_vs_perm": 1.5313403703906774
+   }
+  },
+  "F019": {
+   "meta": {
+    "shelfmark": "Österreichische Nationalbibliothek, CVP 2765 (Theol. 21)",
+    "work": "Rationale divinorum officiorum (něm. překlad Duranda)",
+    "author": "Guilelmus Durandus, překl. anonym (pro vévodu Albrechta III.)",
+    "date": "6. 4. 1384",
+    "place": "Vídeň",
+    "language": "němčina (střední bavorština, východní hornoněmčina)",
+    "genre": "liturgická příručka / církevní encyklopedie — kontrola 14. stol.",
+    "medium": "rukopis, próza",
+    "edition": "Buijssen 1966",
+    "dipl_pdf": "https://www.linguistics.rub.de/ref/pub/texts/F019_dipl.pdf",
+    "anno_pdf": "https://www.linguistics.rub.de/ref/pub/texts/F019_anno.pdf",
+    "header_claim": "cca 31 000 WF; bloky 002rb,25-011ra,01 (kniha 1); 163rb,34-172va,50 (kniha 6); 310ra,01-320ra,02 (kniha 8)",
+    "ref": "https://handschriftencensus.de/6503"
+   },
+   "folios_actual": "001ra,01 až 006vb,27",
+   "n_folios": 24,
+   "n_lines": 1177,
+   "n_dipl_whitespace_tokens": 35331,
+   "n_anno_whitespace_tokens": 34560,
+   "n_units_aligned": 32754,
+   "n_pairs_within_line": 31578,
+   "n_pairs_cross_line": 1174,
+   "joined_across_line": {
+    "marked": 772,
+    "unmarked_fragment": 208
+   },
+   "lines_ending_split_marked": 773,
+   "align_diag": {
+    "lines": 1177,
+    "lines_tokdiff_0": 595,
+    "lines_tokdiff_1_2": 473,
+    "lines_tokdiff_gt2": 109,
+    "max_tokdiff": 9,
+    "mean_abs_tokdiff": 0.8793542905692439
+   },
+   "abbrev_density": {
+    "units_with_abbrev_mark_narrow": 2436,
+    "pct": 0.07437259571350065,
+    "units_with_diphthong_mark": 896,
+    "pct_diph": 0.02735543750381633,
+    "mark_counts": {
+     "sup_other": 1029,
+     "macron_vowel": 891,
+     "macron_comb": 270,
+     "sup_s": 446,
+     "us_sign": 12,
+     "sup_a": 3,
+     "per_sign": 3
+    }
+   },
+   "position_abbrev_density": {
+    "first": {
+     "n": 1176,
+     "abbr_n": 49,
+     "abbr_pct": 0.041666666666666664
+    },
+    "last": {
+     "n": 1176,
+     "abbr_n": 193,
+     "abbr_pct": 0.1641156462585034
+    },
+    "middle": {
+     "n": 30404,
+     "abbr_n": 2196,
+     "abbr_pct": 0.07222733850809104
+    }
+   },
+   "most_common_abbrev_units": [
+    {
+     "dipl": "dˢ",
+     "anno": "der",
+     "n": 140
+    },
+    {
+     "dipl": "dı͗",
+     "anno": "di",
+     "n": 119
+    },
+    {
+     "dipl": "wı͗ rt",
+     "anno": "wirt",
+     "n": 114
+    },
+    {
+     "dipl": "wı͗ r",
+     "anno": "wir",
+     "n": 64
+    },
+    {
+     "dipl": "vn̄",
+     "anno": "vnd",
+     "n": 56
+    },
+    {
+     "dipl": "ı͗ r",
+     "anno": "ir",
+     "n": 32
+    },
+    {
+     "dipl": "dē",
+     "anno": "den",
+     "n": 28
+    },
+    {
+     "dipl": "odˢ",
+     "anno": "oder",
+     "n": 26
+    },
+    {
+     "dipl": "ı͗ n",
+     "anno": "in",
+     "n": 26
+    },
+    {
+     "dipl": "vō",
+     "anno": "von",
+     "n": 25
+    },
+    {
+     "dipl": "werdēt",
+     "anno": "werdent",
+     "n": 25
+    },
+    {
+     "dipl": "ī",
+     "anno": "in",
+     "n": 17
+    },
+    {
+     "dipl": "beczaichēt",
+     "anno": "beczaichent",
+     "n": 16
+    },
+    {
+     "dipl": "heiligē",
+     "anno": "heiligen",
+     "n": 14
+    },
+    {
+     "dipl": "ı͗ ſt",
+     "anno": "ist",
+     "n": 13
+    }
+   ],
+   "mi_end_start_dipl": {
+    "mi_nats": 0.047894605052896416,
+    "n": 31578,
+    "n_x": 27,
+    "n_y": 27,
+    "perm_mean": 0.009842464744890932,
+    "perm_sd": 0.0005310061834479786,
+    "perm_max": 0.011093644973680448,
+    "perm_p95": 0.010684640953371563,
+    "ratio_vs_perm": 4.866119035656973
+   },
+   "top_prev_dipl": [
+    "der",
+    "vnd",
+    "daz",
+    "die",
+    "in",
+    "iſt",
+    "dem",
+    "von",
+    "den",
+    "di"
+   ],
+   "mi_end_start_dipl_no_top10prev": {
+    "mi_nats": 0.037192566160033566,
+    "n": 23727,
+    "n_x": 27,
+    "n_y": 27,
+    "perm_mean": 0.013427679484420807,
+    "perm_sd": 0.0007520146520255693,
+    "perm_max": 0.01547084661431563,
+    "perm_p95": 0.014544501375732358,
+    "ratio_vs_perm": 2.7698431589155437
+   },
+   "n_formulaic_bigrams_ge20_dipl": 56,
+   "n_pairs_in_formulaic_bigrams": 2330,
+   "mi_end_start_dipl_no_formulaic": {
+    "mi_nats": 0.03630424522857877,
+    "n": 29248,
+    "n_x": 27,
+    "n_y": 27,
+    "perm_mean": 0.010810844236080173,
+    "perm_sd": 0.0006013436381417696,
+    "perm_max": 0.012655232052526381,
+    "perm_p95": 0.011877473477908964,
+    "ratio_vs_perm": 3.358132300844441
+   },
+   "mi_end_start_dipl_no_top10_no_formulaic": {
+    "mi_nats": 0.034986764126419684,
+    "n": 23184,
+    "n_x": 27,
+    "n_y": 27,
+    "perm_mean": 0.013708889993947123,
+    "perm_sd": 0.0006657525312113208,
+    "perm_max": 0.015608893502870685,
+    "perm_p95": 0.014832236211786264,
+    "ratio_vs_perm": 2.5521223193028297
+   },
+   "mi_abbrflag_start_dipl": {
+    "mi_nats": 0.001280547915320088,
+    "perm_mean": 0.0007164580964635275,
+    "perm_sd": 0.00016701719140310402,
+    "ratio_vs_perm": 1.787331208399955,
+    "tvd_abbr_vs_full": 0.0774219982991989,
+    "n_abbr": 2243,
+    "n_full": 29335
+   },
+   "mi_end_start_dipl_prev_abbr": {
+    "mi_nats": 0.158775792682726,
+    "n": 2243,
+    "n_x": 24,
+    "n_y": 25,
+    "perm_mean": 0.09161211320185945,
+    "perm_sd": 0.00580997020517553,
+    "perm_max": 0.1114990197802579,
+    "perm_p95": 0.1018508217692308,
+    "ratio_vs_perm": 1.7331309925454632
+   },
+   "mi_end_start_dipl_prev_full": {
+    "mi_nats": 0.05163162170833008,
+    "n": 29335,
+    "n_x": 27,
+    "n_y": 27,
+    "perm_mean": 0.01063787170768275,
+    "perm_sd": 0.0005386456838182626,
+    "perm_max": 0.011971096181518977,
+    "perm_p95": 0.011627590072512616,
+    "ratio_vs_perm": 4.853566871937489
+   },
+   "heldout_dipl": {
+    "folios_sorted": [
+     "001ra",
+     "001rb",
+     "001va",
+     "001vb",
+     "002ra",
+     "002rb",
+     "002va",
+     "002vb",
+     "003ra",
+     "003rb",
+     "003va",
+     "003vb",
+     "004ra",
+     "004rb",
+     "004va",
+     "004vb",
+     "005ra",
+     "005rb",
+     "005va",
+     "005vb",
+     "006ra",
+     "006rb",
+     "006va",
+     "006vb"
+    ],
+    "n_folios": 24,
+    "alpha": 0.1,
+    "splits": {
+     "first_half_train": {
+      "train_folios": [
+       "001ra",
+       "001rb",
+       "001va",
+       "001vb",
+       "002ra",
+       "002rb",
+       "002va",
+       "002vb",
+       "003ra",
+       "003rb",
+       "003va",
+       "003vb"
+      ],
+      "test_folios": [
+       "004ra",
+       "004rb",
+       "004va",
+       "004vb",
+       "005ra",
+       "005rb",
+       "005va",
+       "005vb",
+       "006ra",
+       "006rb",
+       "006va",
+       "006vb"
+      ],
+      "n_train": 15886,
+      "n_test": 15692,
+      "dll_per_pair": -0.008236902069135275
+     },
+     "second_half_train": {
+      "train_folios": [
+       "004ra",
+       "004rb",
+       "004va",
+       "004vb",
+       "005ra",
+       "005rb",
+       "005va",
+       "005vb",
+       "006ra",
+       "006rb",
+       "006va",
+       "006vb"
+      ],
+      "test_folios": [
+       "001ra",
+       "001rb",
+       "001va",
+       "001vb",
+       "002ra",
+       "002rb",
+       "002va",
+       "002vb",
+       "003ra",
+       "003rb",
+       "003va",
+       "003vb"
+      ],
+      "n_train": 15692,
+      "n_test": 15886,
+      "dll_per_pair": 0.00719402269503662
+     }
+    },
+    "mean_dll_per_pair": -0.0005214396870493274
+   },
+   "mi_end_start_anno": {
+    "mi_nats": 0.05026026409045755,
+    "n": 31578,
+    "n_x": 27,
+    "n_y": 27,
+    "perm_mean": 0.009536273920757994,
+    "perm_sd": 0.0005206714394220505,
+    "perm_max": 0.010793419564947483,
+    "perm_p95": 0.010307830092460382,
+    "ratio_vs_perm": 5.270429992688653
+   },
+   "mi_end_start_anno_no_top10prev": {
+    "mi_nats": 0.03828372623789883,
+    "n": 23727,
+    "n_x": 27,
+    "n_y": 27,
+    "perm_mean": 0.013005965236043204,
+    "perm_sd": 0.0007520688354582112,
+    "perm_max": 0.0149792499558906,
+    "perm_p95": 0.0143349802272196,
+    "ratio_vs_perm": 2.9435513276480094
+   },
+   "mi_end_start_anno_no_formulaic": {
+    "mi_nats": 0.03830526848449667,
+    "n": 29248,
+    "n_x": 27,
+    "n_y": 27,
+    "perm_mean": 0.01045405348619469,
+    "perm_sd": 0.0006154246828288085,
+    "perm_max": 0.012274375068485497,
+    "perm_p95": 0.011613184984979758,
+    "ratio_vs_perm": 3.6641546300754495
+   },
+   "mi_end_start_anno_no_top10_no_formulaic": {
+    "mi_nats": 0.036313270083248736,
+    "n": 23184,
+    "n_x": 27,
+    "n_y": 27,
+    "perm_mean": 0.01326680223638933,
+    "perm_sd": 0.0006505273810568092,
+    "perm_max": 0.015111527018497212,
+    "perm_p95": 0.01429410655341672,
+    "ratio_vs_perm": 2.7371531915690706
+   },
+   "mi_abbrflag_start_anno": {
+    "mi_nats": 0.0013295748907642317,
+    "perm_mean": 0.0006986750066827946,
+    "perm_sd": 0.00017251221891094855,
+    "ratio_vs_perm": 1.9029947801866511,
+    "tvd_abbr_vs_full": 0.07921670745666251,
+    "n_abbr": 2243,
+    "n_full": 29335
+   },
+   "mi_end_start_anno_prev_abbr": {
+    "mi_nats": 0.12834378251668613,
+    "n": 2243,
+    "n_x": 21,
+    "n_y": 25,
+    "perm_mean": 0.07689581158921821,
+    "perm_sd": 0.005175024776413439,
+    "perm_max": 0.10066515865643333,
+    "perm_p95": 0.08375475410024245,
+    "ratio_vs_perm": 1.6690607702056115
+   },
+   "mi_end_start_anno_prev_full": {
+    "mi_nats": 0.051753460711288404,
+    "n": 29335,
+    "n_x": 27,
+    "n_y": 27,
+    "perm_mean": 0.01031030681804769,
+    "perm_sd": 0.0005330131527743888,
+    "perm_max": 0.011657435084437307,
+    "perm_p95": 0.011294227109998336,
+    "ratio_vs_perm": 5.019584928422934
+   },
+   "heldout_anno": {
+    "folios_sorted": [
+     "001ra",
+     "001rb",
+     "001va",
+     "001vb",
+     "002ra",
+     "002rb",
+     "002va",
+     "002vb",
+     "003ra",
+     "003rb",
+     "003va",
+     "003vb",
+     "004ra",
+     "004rb",
+     "004va",
+     "004vb",
+     "005ra",
+     "005rb",
+     "005va",
+     "005vb",
+     "006ra",
+     "006rb",
+     "006va",
+     "006vb"
+    ],
+    "n_folios": 24,
+    "alpha": 0.1,
+    "splits": {
+     "first_half_train": {
+      "train_folios": [
+       "001ra",
+       "001rb",
+       "001va",
+       "001vb",
+       "002ra",
+       "002rb",
+       "002va",
+       "002vb",
+       "003ra",
+       "003rb",
+       "003va",
+       "003vb"
+      ],
+      "test_folios": [
+       "004ra",
+       "004rb",
+       "004va",
+       "004vb",
+       "005ra",
+       "005rb",
+       "005va",
+       "005vb",
+       "006ra",
+       "006rb",
+       "006va",
+       "006vb"
+      ],
+      "n_train": 15886,
+      "n_test": 15692,
+      "dll_per_pair": -0.004437636684556229
+     },
+     "second_half_train": {
+      "train_folios": [
+       "004ra",
+       "004rb",
+       "004va",
+       "004vb",
+       "005ra",
+       "005rb",
+       "005va",
+       "005vb",
+       "006ra",
+       "006rb",
+       "006va",
+       "006vb"
+      ],
+      "test_folios": [
+       "001ra",
+       "001rb",
+       "001va",
+       "001vb",
+       "002ra",
+       "002rb",
+       "002va",
+       "002vb",
+       "003ra",
+       "003rb",
+       "003va",
+       "003vb"
+      ],
+      "n_train": 15692,
+      "n_test": 15886,
+      "dll_per_pair": 0.010116787797570482
+     }
+    },
+    "mean_dll_per_pair": 0.0028395755565071264
+   },
+   "mi_end_start_cross_line_dipl": {
+    "mi_nats": 0.22002561387112649,
+    "n": 1174,
+    "n_x": 23,
+    "n_y": 25,
+    "perm_mean": 0.17439647409248737,
+    "perm_sd": 0.009706201775606008,
+    "perm_max": 0.1994255886053686,
+    "perm_p95": 0.1908007583936152,
+    "ratio_vs_perm": 1.2616402654702794
+   },
+   "mi_end_start_cross_line_anno": {
+    "mi_nats": 0.20579611157354744,
+    "n": 1174,
+    "n_x": 21,
+    "n_y": 25,
+    "perm_mean": 0.1661188428864494,
+    "perm_sd": 0.010013951599860819,
+    "perm_max": 0.1969138013642709,
+    "perm_p95": 0.18216481794465825,
+    "ratio_vs_perm": 1.2388486940895649
+   }
+  },
+  "F292": {
+   "meta": {
+    "shelfmark": "Universitäts- und Landesbibliothek Sachsen-Anhalt, Halle, 23 G, 38",
+    "work": "Wundarznei",
+    "author": "Heinrich von Pfalzpaint",
+    "date": "1495-1505",
+    "place": "—",
+    "language": "němčina (slezština, východní středoněmčina)",
+    "genre": "lékařství: Wundarznei / chirurgie — druhý lékařský text",
+    "medium": "rukopis, próza",
+    "edition": "Haeser/Middeldorpf 1868 eduje JINÝ text (Buch der Bündth-Ertznei, 1460), ne tento rukopis — párovou vrstvou je jen ReF modernizovaný Lesetext",
+    "dipl_pdf": "https://www.linguistics.rub.de/ref/pub/texts/F292_dipl.pdf",
+    "anno_pdf": "https://www.linguistics.rub.de/ref/pub/texts/F292_anno.pdf",
+    "header_claim": "25 536 WF, 011r,01-100r,05",
+    "ref": "https://handschriftencensus.de/4867"
+   },
+   "folios_actual": "011r,01 až 016r,12",
+   "n_folios": 11,
+   "n_lines": 342,
+   "n_dipl_whitespace_tokens": 25264,
+   "n_anno_whitespace_tokens": 28405,
+   "n_units_aligned": 24818,
+   "n_pairs_within_line": 24477,
+   "n_pairs_cross_line": 341,
+   "joined_across_line": {
+    "marked": 196,
+    "unmarked_fragment": 45
+   },
+   "lines_ending_split_marked": 197,
+   "align_diag": {
+    "lines": 342,
+    "lines_tokdiff_0": 7,
+    "lines_tokdiff_1_2": 59,
+    "lines_tokdiff_gt2": 276,
+    "max_tokdiff": 54,
+    "mean_abs_tokdiff": 9.18421052631579
+   },
+   "abbrev_density": {
+    "units_with_abbrev_mark_narrow": 2152,
+    "pct": 0.08671125795793376,
+    "units_with_diphthong_mark": 0,
+    "pct_diph": 0.0,
+    "mark_counts": {
+     "sup_other": 1908,
+     "macron_comb": 102,
+     "macron_vowel": 89,
+     "sup_s": 77
+    }
+   },
+   "position_abbrev_density": {
+    "first": {
+     "n": 342,
+     "abbr_n": 31,
+     "abbr_pct": 0.09064327485380116
+    },
+    "last": {
+     "n": 342,
+     "abbr_n": 47,
+     "abbr_pct": 0.13742690058479531
+    },
+    "middle": {
+     "n": 24134,
+     "abbr_n": 2074,
+     "abbr_pct": 0.08593685257313334
+    }
+   },
+   "most_common_abbrev_units": [
+    {
+     "dipl": "wu͗nden",
+     "anno": "wunden",
+     "n": 92
+    },
+    {
+     "dipl": "au͗ß",
+     "anno": "auß",
+     "n": 62
+    },
+    {
+     "dipl": "ſu͗nſt",
+     "anno": "sunst",
+     "n": 38
+    },
+    {
+     "dipl": "ku͗nſt",
+     "anno": "kunst",
+     "n": 31
+    },
+    {
+     "dipl": "mu͗ſtu",
+     "anno": "must u",
+     "n": 31
+    },
+    {
+     "dipl": "fu͗r",
+     "anno": "fur",
+     "n": 29
+    },
+    {
+     "dipl": "herau͗ß",
+     "anno": "herauß",
+     "n": 28
+    },
+    {
+     "dipl": "zuſam̄en",
+     "anno": "zusamen",
+     "n": 28
+    },
+    {
+     "dipl": "mu͗ß",
+     "anno": "muß",
+     "n": 27
+    },
+    {
+     "dipl": "thu͗",
+     "anno": "thu",
+     "n": 27
+    },
+    {
+     "dipl": "wu͗nden/",
+     "anno": "wunden /",
+     "n": 25
+    },
+    {
+     "dipl": "gew͗s",
+     "anno": "gews",
+     "n": 24
+    },
+    {
+     "dipl": "gnu͗g",
+     "anno": "gnug",
+     "n": 20
+    },
+    {
+     "dipl": "blu͗t",
+     "anno": "blut",
+     "n": 18
+    },
+    {
+     "dipl": "v͗mb",
+     "anno": "vmb",
+     "n": 18
+    }
+   ],
+   "mi_end_start_dipl": {
+    "mi_nats": 0.07500331671777409,
+    "n": 24477,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.011770932109899785,
+    "perm_sd": 0.0006160535797938271,
+    "perm_max": 0.0134944898114072,
+    "perm_p95": 0.01277480116505533,
+    "ratio_vs_perm": 6.371909719426005
+   },
+   "top_prev_dipl": [
+    "vnd",
+    "das",
+    "Jn",
+    "die",
+    "ſo",
+    "Jm",
+    "den",
+    "ein",
+    "oder",
+    "mit"
+   ],
+   "mi_end_start_dipl_no_top10prev": {
+    "mi_nats": 0.07143296743735111,
+    "n": 18618,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.015212897927974112,
+    "perm_sd": 0.0008512941228212647,
+    "perm_max": 0.017317663162297964,
+    "perm_p95": 0.016624330864766845,
+    "ratio_vs_perm": 4.695552929859418
+   },
+   "n_formulaic_bigrams_ge20_dipl": 43,
+   "n_pairs_in_formulaic_bigrams": 1564,
+   "mi_end_start_dipl_no_formulaic": {
+    "mi_nats": 0.07045442820096263,
+    "n": 22913,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.012527010615548164,
+    "perm_sd": 0.0007482979042400135,
+    "perm_max": 0.01432482047967424,
+    "perm_p95": 0.013696992508573223,
+    "ratio_vs_perm": 5.624201205155573
+   },
+   "mi_end_start_dipl_no_top10_no_formulaic": {
+    "mi_nats": 0.06726642814302064,
+    "n": 18241,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.015477467929551972,
+    "perm_sd": 0.000854730378397323,
+    "perm_max": 0.018522170411977946,
+    "perm_p95": 0.016819135811178,
+    "ratio_vs_perm": 4.346087386463595
+   },
+   "mi_abbrflag_start_dipl": {
+    "mi_nats": 0.003461643520987861,
+    "perm_mean": 0.0005303253478613367,
+    "perm_sd": 0.00014285780401319202,
+    "ratio_vs_perm": 6.527395937131353,
+    "tvd_abbr_vs_full": 0.11975142409518515,
+    "n_abbr": 2105,
+    "n_full": 22372
+   },
+   "mi_end_start_dipl_prev_abbr": {
+    "mi_nats": 0.14111107180796495,
+    "n": 2105,
+    "n_x": 23,
+    "n_y": 25,
+    "perm_mean": 0.09495482010316106,
+    "perm_sd": 0.0062379308600934,
+    "perm_max": 0.11381214631560213,
+    "perm_p95": 0.10440503774777794,
+    "ratio_vs_perm": 1.4860864530590305
+   },
+   "mi_end_start_dipl_prev_full": {
+    "mi_nats": 0.08039042115983909,
+    "n": 22372,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.012402085224290947,
+    "perm_sd": 0.0007332548778179391,
+    "perm_max": 0.01480772878660365,
+    "perm_p95": 0.013592623381013339,
+    "ratio_vs_perm": 6.4820084450302735
+   },
+   "heldout_dipl": {
+    "folios_sorted": [
+     "011r",
+     "011v",
+     "012r",
+     "012v",
+     "013r",
+     "013v",
+     "014r",
+     "014v",
+     "015r",
+     "015v",
+     "016r"
+    ],
+    "n_folios": 11,
+    "alpha": 0.1,
+    "splits": {
+     "first_half_train": {
+      "train_folios": [
+       "011r",
+       "011v",
+       "012r",
+       "012v",
+       "013r"
+      ],
+      "test_folios": [
+       "013v",
+       "014r",
+       "014v",
+       "015r",
+       "015v",
+       "016r"
+      ],
+      "n_train": 11509,
+      "n_test": 12968,
+      "dll_per_pair": 0.03521540378002372
+     },
+     "second_half_train": {
+      "train_folios": [
+       "013v",
+       "014r",
+       "014v",
+       "015r",
+       "015v",
+       "016r"
+      ],
+      "test_folios": [
+       "011r",
+       "011v",
+       "012r",
+       "012v",
+       "013r"
+      ],
+      "n_train": 12968,
+      "n_test": 11509,
+      "dll_per_pair": 0.020300331013167233
+     }
+    },
+    "mean_dll_per_pair": 0.027757867396595477
+   },
+   "mi_end_start_anno": {
+    "mi_nats": 0.07471572207218433,
+    "n": 24477,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.011409728425057705,
+    "perm_sd": 0.0006173974704399613,
+    "perm_max": 0.013263368646068602,
+    "perm_p95": 0.012408363183421658,
+    "ratio_vs_perm": 6.548422476743258
+   },
+   "mi_end_start_anno_no_top10prev": {
+    "mi_nats": 0.0710556774409591,
+    "n": 18618,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.014737229145712752,
+    "perm_sd": 0.0008412312884959596,
+    "perm_max": 0.016697688124159574,
+    "perm_p95": 0.016059383059588195,
+    "ratio_vs_perm": 4.821508625427739
+   },
+   "mi_end_start_anno_no_formulaic": {
+    "mi_nats": 0.07017243260434212,
+    "n": 22913,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.012151084948001553,
+    "perm_sd": 0.0007472624700840646,
+    "perm_max": 0.013967800129540629,
+    "perm_p95": 0.013283567556152003,
+    "ratio_vs_perm": 5.774993171772957
+   },
+   "mi_end_start_anno_no_top10_no_formulaic": {
+    "mi_nats": 0.06694928722394448,
+    "n": 18241,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.014985369372322947,
+    "perm_sd": 0.0008458350601440013,
+    "perm_max": 0.018111688170281637,
+    "perm_p95": 0.016339487124762873,
+    "ratio_vs_perm": 4.467643443450629
+   },
+   "mi_abbrflag_start_anno": {
+    "mi_nats": 0.003420314907993941,
+    "perm_mean": 0.0005159666508055802,
+    "perm_sd": 0.0001427061215277332,
+    "ratio_vs_perm": 6.628945693784266,
+    "tvd_abbr_vs_full": 0.1192316659822063,
+    "n_abbr": 2105,
+    "n_full": 22372
+   },
+   "mi_end_start_anno_prev_abbr": {
+    "mi_nats": 0.14524414204804217,
+    "n": 2105,
+    "n_x": 22,
+    "n_y": 25,
+    "perm_mean": 0.09289936447052036,
+    "perm_sd": 0.006353904020007613,
+    "perm_max": 0.11254784687979649,
+    "perm_p95": 0.10336133308643293,
+    "ratio_vs_perm": 1.563456788707444
+   },
+   "mi_end_start_anno_prev_full": {
+    "mi_nats": 0.08007910076003176,
+    "n": 22372,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.01208599301355361,
+    "perm_sd": 0.0007349170185871523,
+    "perm_max": 0.014472478282533553,
+    "perm_p95": 0.0133463344270626,
+    "ratio_vs_perm": 6.6257775153625
+   },
+   "heldout_anno": {
+    "folios_sorted": [
+     "011r",
+     "011v",
+     "012r",
+     "012v",
+     "013r",
+     "013v",
+     "014r",
+     "014v",
+     "015r",
+     "015v",
+     "016r"
+    ],
+    "n_folios": 11,
+    "alpha": 0.1,
+    "splits": {
+     "first_half_train": {
+      "train_folios": [
+       "011r",
+       "011v",
+       "012r",
+       "012v",
+       "013r"
+      ],
+      "test_folios": [
+       "013v",
+       "014r",
+       "014v",
+       "015r",
+       "015v",
+       "016r"
+      ],
+      "n_train": 11509,
+      "n_test": 12968,
+      "dll_per_pair": 0.03616319722325722
+     },
+     "second_half_train": {
+      "train_folios": [
+       "013v",
+       "014r",
+       "014v",
+       "015r",
+       "015v",
+       "016r"
+      ],
+      "test_folios": [
+       "011r",
+       "011v",
+       "012r",
+       "012v",
+       "013r"
+      ],
+      "n_train": 12968,
+      "n_test": 11509,
+      "dll_per_pair": 0.01994349501486826
+     }
+    },
+    "mean_dll_per_pair": 0.02805334611906274
+   },
+   "mi_end_start_cross_line_dipl": {
+    "mi_nats": 0.4323479179995395,
+    "n": 341,
+    "n_x": 17,
+    "n_y": 22,
+    "perm_mean": 0.3799659011336706,
+    "perm_sd": 0.022789350163027633,
+    "perm_max": 0.4588406189758998,
+    "perm_p95": 0.418003873452891,
+    "ratio_vs_perm": 1.137859783495259
+   },
+   "mi_end_start_cross_line_anno": {
+    "mi_nats": 0.4310932075029802,
+    "n": 341,
+    "n_x": 17,
+    "n_y": 22,
+    "perm_mean": 0.3799013294056859,
+    "perm_sd": 0.022597018592497378,
+    "perm_max": 0.4545170044103404,
+    "perm_p95": 0.41786437994376685,
+    "ratio_vs_perm": 1.1347504579080532
+   }
+  },
+  "F292ms": {
+   "meta": {
+    "shelfmark": "Universitäts- und Landesbibliothek Sachsen-Anhalt, Halle, 23 G, 38",
+    "work": "Wundarznei — TENTÝŽ rukopis jako F292, ale s rekonstruovanými řádky rukopisu",
+    "author": "Heinrich von Pfalzpaint",
+    "date": "1495-1505",
+    "place": "—",
+    "language": "němčina (slezština, východní středoněmčina)",
+    "genre": "lékařství: Wundarznei / chirurgie — druhý lékařský text, řádky rekonstruovány",
+    "medium": "rukopis, próza",
+    "edition": "Haeser/Middeldorpf 1868 eduje JINÝ text, ne tento rukopis",
+    "dipl_pdf": "https://www.linguistics.rub.de/ref/pub/texts/F292_dipl.pdf",
+    "anno_pdf": "https://www.linguistics.rub.de/ref/pub/texts/F292_anno.pdf",
+    "header_claim": "25 536 WF, 011r,01-100r,05; řádky rekonstruovány dělením na '/'",
+    "ref": "https://handschriftencensus.de/4867",
+    "files_sigle": "F292",
+    "split_slash": true,
+    "reconstruction_note": "Hypotéza: '/' v přepisu značí konec řádku rukopisu. Evidence: počet '/' se shoduje v dipl i anno na všech 342 referenčních jednotkách; segmenty po rozdělení mají medián 6 tokenů (velikost skutečného řádku rukopisu); dělená slova končí na konci segmentu '='. Není ověřeno proti snímkům rukopisu (veřejné digitalizáta Hallesche HS se nepodařilo najít); proto se uvádějí OBĚ čísla — na blocích (F292) i na rekonstruovaných řádcích (F292ms)."
+   },
+   "folios_actual": "011r,01#1 až 016r,12#17",
+   "n_folios": 11,
+   "n_lines": 3029,
+   "n_dipl_whitespace_tokens": 25265,
+   "n_anno_whitespace_tokens": 25720,
+   "n_units_aligned": 24964,
+   "n_pairs_within_line": 22019,
+   "n_pairs_cross_line": 2884,
+   "joined_across_line": {
+    "marked": 194,
+    "unmarked_fragment": 66
+   },
+   "lines_ending_split_marked": 197,
+   "align_diag": {
+    "lines": 3029,
+    "lines_tokdiff_0": 2618,
+    "lines_tokdiff_1_2": 402,
+    "lines_tokdiff_gt2": 9,
+    "max_tokdiff": 13,
+    "mean_abs_tokdiff": 0.16209970287223507
+   },
+   "abbrev_density": {
+    "units_with_abbrev_mark_narrow": 2156,
+    "pct": 0.0863643646851466,
+    "units_with_diphthong_mark": 0,
+    "pct_diph": 0.0,
+    "mark_counts": {
+     "sup_other": 1909,
+     "macron_comb": 102,
+     "macron_vowel": 89,
+     "sup_s": 77
+    }
+   },
+   "position_abbrev_density": {
+    "first": {
+     "n": 2957,
+     "abbr_n": 79,
+     "abbr_pct": 0.026716266486303687
+    },
+    "last": {
+     "n": 2957,
+     "abbr_n": 395,
+     "abbr_pct": 0.13358133243151843
+    },
+    "middle": {
+     "n": 19148,
+     "abbr_n": 1693,
+     "abbr_pct": 0.08841654480885733
+    }
+   },
+   "most_common_abbrev_units": [
+    {
+     "dipl": "wu͗nden",
+     "anno": "wunden",
+     "n": 118
+    },
+    {
+     "dipl": "au͗ß",
+     "anno": "auß",
+     "n": 72
+    },
+    {
+     "dipl": "ku͗nſt",
+     "anno": "kunst",
+     "n": 46
+    },
+    {
+     "dipl": "ſu͗nſt",
+     "anno": "sunst",
+     "n": 40
+    },
+    {
+     "dipl": "zuſam̄en",
+     "anno": "zusamen",
+     "n": 36
+    },
+    {
+     "dipl": "herau͗ß",
+     "anno": "herauß",
+     "n": 34
+    },
+    {
+     "dipl": "mu͗ſtu",
+     "anno": "must u",
+     "n": 33
+    },
+    {
+     "dipl": "fu͗r",
+     "anno": "fur",
+     "n": 29
+    },
+    {
+     "dipl": "mu͗ß",
+     "anno": "muß",
+     "n": 28
+    },
+    {
+     "dipl": "thu͗",
+     "anno": "thu",
+     "n": 28
+    },
+    {
+     "dipl": "gnu͗g",
+     "anno": "gnug",
+     "n": 24
+    },
+    {
+     "dipl": "gew͗s",
+     "anno": "gews",
+     "n": 24
+    },
+    {
+     "dipl": "gebu͗nden",
+     "anno": "gebunden",
+     "n": 22
+    },
+    {
+     "dipl": "mu͗ſt",
+     "anno": "must",
+     "n": 20
+    },
+    {
+     "dipl": "wu͗ndt",
+     "anno": "wundt",
+     "n": 20
+    }
+   ],
+   "mi_end_start_dipl": {
+    "mi_nats": 0.07672488241636141,
+    "n": 22019,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.012870940818953696,
+    "perm_sd": 0.0007377552494664352,
+    "perm_max": 0.015149494784381894,
+    "perm_p95": 0.014158965902911495,
+    "ratio_vs_perm": 5.9610935591729755
+   },
+   "top_prev_dipl": [
+    "vnd",
+    "das",
+    "Jn",
+    "die",
+    "ſo",
+    "Jm",
+    "den",
+    "ein",
+    "oder",
+    "mit"
+   ],
+   "mi_end_start_dipl_no_top10prev": {
+    "mi_nats": 0.07700209786783979,
+    "n": 16160,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.01722701684593811,
+    "perm_sd": 0.0009451842869152181,
+    "perm_max": 0.020504891378583624,
+    "perm_p95": 0.01886421239703441,
+    "ratio_vs_perm": 4.469845159871415
+   },
+   "n_formulaic_bigrams_ge20_dipl": 48,
+   "n_pairs_in_formulaic_bigrams": 1694,
+   "mi_end_start_dipl_no_formulaic": {
+    "mi_nats": 0.07134301544476848,
+    "n": 20325,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.014021803541993443,
+    "perm_sd": 0.0007501204059810655,
+    "perm_max": 0.016015768216763076,
+    "perm_p95": 0.015222123702021664,
+    "ratio_vs_perm": 5.0880056357304975
+   },
+   "mi_end_start_dipl_no_top10_no_formulaic": {
+    "mi_nats": 0.07261289774902607,
+    "n": 15721,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.017917550820886745,
+    "perm_sd": 0.0009314691357622518,
+    "perm_max": 0.020946700309261785,
+    "perm_p95": 0.01946264455928543,
+    "ratio_vs_perm": 4.052612908700679
+   },
+   "mi_abbrflag_start_dipl": {
+    "mi_nats": 0.0030774093126860313,
+    "perm_mean": 0.0005963304148052734,
+    "perm_sd": 0.0001666225673670668,
+    "ratio_vs_perm": 5.160577485706365,
+    "tvd_abbr_vs_full": 0.11254016822961088,
+    "n_abbr": 1761,
+    "n_full": 20258
+   },
+   "mi_end_start_dipl_prev_abbr": {
+    "mi_nats": 0.16453372111658515,
+    "n": 1761,
+    "n_x": 21,
+    "n_y": 25,
+    "perm_mean": 0.10793339622427975,
+    "perm_sd": 0.006538927591481511,
+    "perm_max": 0.12503570265074754,
+    "perm_p95": 0.11918878695749173,
+    "ratio_vs_perm": 1.524400480965993
+   },
+   "mi_end_start_dipl_prev_full": {
+    "mi_nats": 0.08135591485276861,
+    "n": 20258,
+    "n_x": 26,
+    "n_y": 27,
+    "perm_mean": 0.01353362563298223,
+    "perm_sd": 0.0007190447096438535,
+    "perm_max": 0.015566523388067488,
+    "perm_p95": 0.014596327621340237,
+    "ratio_vs_perm": 6.011390964923659
+   },
+   "heldout_dipl": {
+    "folios_sorted": [
+     "011r",
+     "011v",
+     "012r",
+     "012v",
+     "013r",
+     "013v",
+     "014r",
+     "014v",
+     "015r",
+     "015v",
+     "016r"
+    ],
+    "n_folios": 11,
+    "alpha": 0.1,
+    "splits": {
+     "first_half_train": {
+      "train_folios": [
+       "011r",
+       "011v",
+       "012r",
+       "012v",
+       "013r"
+      ],
+      "test_folios": [
+       "013v",
+       "014r",
+       "014v",
+       "015r",
+       "015v",
+       "016r"
+      ],
+      "n_train": 10303,
+      "n_test": 11716,
+      "dll_per_pair": 0.030814159681548714
+     },
+     "second_half_train": {
+      "train_folios": [
+       "013v",
+       "014r",
+       "014v",
+       "015r",
+       "015v",
+       "016r"
+      ],
+      "test_folios": [
+       "011r",
+       "011v",
+       "012r",
+       "012v",
+       "013r"
+      ],
+      "n_train": 11716,
+      "n_test": 10303,
+      "dll_per_pair": 0.014348750112992449
+     }
+    },
+    "mean_dll_per_pair": 0.02258145489727058
+   },
+   "mi_end_start_anno": {
+    "mi_nats": 0.07661898917340021,
+    "n": 22019,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.012601246710821645,
+    "perm_sd": 0.0007260148996695316,
+    "perm_max": 0.014741434215807816,
+    "perm_p95": 0.01383605052273225,
+    "ratio_vs_perm": 6.080270542406069
+   },
+   "mi_end_start_anno_no_top10prev": {
+    "mi_nats": 0.07686591604993738,
+    "n": 16160,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.016834454709764333,
+    "perm_sd": 0.0009525467254647725,
+    "perm_max": 0.020089350833603515,
+    "perm_p95": 0.018376485359389173,
+    "ratio_vs_perm": 4.565987872797184
+   },
+   "mi_end_start_anno_no_formulaic": {
+    "mi_nats": 0.07127474631511097,
+    "n": 20325,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.013725127563983287,
+    "perm_sd": 0.0007555590536323271,
+    "perm_max": 0.015654683619213294,
+    "perm_p95": 0.01497544186366377,
+    "ratio_vs_perm": 5.193011575509591
+   },
+   "mi_end_start_anno_no_top10_no_formulaic": {
+    "mi_nats": 0.07254999190385138,
+    "n": 15721,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.017524519967904655,
+    "perm_sd": 0.0009366152266628495,
+    "perm_max": 0.0206205535550925,
+    "perm_p95": 0.019146151188116554,
+    "ratio_vs_perm": 4.139913220831345
+   },
+   "mi_abbrflag_start_anno": {
+    "mi_nats": 0.003035580842239087,
+    "perm_mean": 0.0005831819982627423,
+    "perm_sd": 0.00016249245737427436,
+    "ratio_vs_perm": 5.205203266359158,
+    "tvd_abbr_vs_full": 0.11197230905868527,
+    "n_abbr": 1761,
+    "n_full": 20258
+   },
+   "mi_end_start_anno_prev_abbr": {
+    "mi_nats": 0.17141336277803967,
+    "n": 1761,
+    "n_x": 21,
+    "n_y": 25,
+    "perm_mean": 0.10705773615336378,
+    "perm_sd": 0.006552683493926513,
+    "perm_max": 0.12179125232360413,
+    "perm_p95": 0.1184456481663405,
+    "ratio_vs_perm": 1.6011300905194212
+   },
+   "mi_end_start_anno_prev_full": {
+    "mi_nats": 0.08123770549303937,
+    "n": 20258,
+    "n_x": 25,
+    "n_y": 26,
+    "perm_mean": 0.013240879328474495,
+    "perm_sd": 0.0007109705581147002,
+    "perm_max": 0.01516747560117344,
+    "perm_p95": 0.014322289155024096,
+    "ratio_vs_perm": 6.135370882682827
+   },
+   "heldout_anno": {
+    "folios_sorted": [
+     "011r",
+     "011v",
+     "012r",
+     "012v",
+     "013r",
+     "013v",
+     "014r",
+     "014v",
+     "015r",
+     "015v",
+     "016r"
+    ],
+    "n_folios": 11,
+    "alpha": 0.1,
+    "splits": {
+     "first_half_train": {
+      "train_folios": [
+       "011r",
+       "011v",
+       "012r",
+       "012v",
+       "013r"
+      ],
+      "test_folios": [
+       "013v",
+       "014r",
+       "014v",
+       "015r",
+       "015v",
+       "016r"
+      ],
+      "n_train": 10303,
+      "n_test": 11716,
+      "dll_per_pair": 0.03172136574300699
+     },
+     "second_half_train": {
+      "train_folios": [
+       "013v",
+       "014r",
+       "014v",
+       "015r",
+       "015v",
+       "016r"
+      ],
+      "test_folios": [
+       "011r",
+       "011v",
+       "012r",
+       "012v",
+       "013r"
+      ],
+      "n_train": 11716,
+      "n_test": 10303,
+      "dll_per_pair": 0.014393708007196642
+     }
+    },
+    "mean_dll_per_pair": 0.023057536875101817
+   },
+   "mi_end_start_cross_line_dipl": {
+    "mi_nats": 0.08962565649115198,
+    "n": 2884,
+    "n_x": 22,
+    "n_y": 22,
+    "perm_mean": 0.06397541511905457,
+    "perm_sd": 0.004033164449386239,
+    "perm_max": 0.07524706807709185,
+    "perm_p95": 0.0704926716057495,
+    "ratio_vs_perm": 1.4009390376657
+   },
+   "mi_end_start_cross_line_anno": {
+    "mi_nats": 0.08969666868543996,
+    "n": 2884,
+    "n_x": 22,
+    "n_y": 22,
+    "perm_mean": 0.06398193690679758,
+    "perm_sd": 0.004033396143121204,
+    "perm_max": 0.07530750207049915,
+    "perm_p95": 0.07047896156948381,
+    "ratio_vs_perm": 1.4019061163481343
+   }
+  }
+ }
+}

@@ -1,0 +1,62 @@
+== ZL3b: uroven 1 (posledni znak) ==
+  [tilt] mod4_train01_test23: param=0.25 n_test=7513 E_total=0.0017 p=0.0
+  [tilt] mod4_train23_test01: param=0.5 n_test=7119 E_total=0.0029 p=0.0
+  [cell] mod4_train01_test23: param=0.2 n_test=7513 E_total=0.0043 p=0.004
+  [cell] mod4_train23_test01: param=0.1 n_test=7119 E_total=0.0021 p=0.005
+== ZL3b: uroven 2 (posledni dva znaky, tilt) ==
+  [tilt L2] mod4_train01_test23: param=0.25 n_test=7513 E_total=0.0026
+  [tilt L2] mod4_train23_test01: param=0.25 n_test=7119 E_total=0.0026
+== ZL3b: paritni split (tilt L1, kontrola) ==
+  parity parity_even_train_odd_test: param=0.5 E=0.0039 p=0.0
+  parity parity_odd_train_even_test: param=0.25 E=0.0017 p=0.0
+== IT2a: uroven 1 (posledni znak) ==
+  [tilt] mod4_train01_test23: param=0.25 n_test=7090 E_total=0.0017 p=0.0
+  [tilt] mod4_train23_test01: param=0.5 n_test=6764 E_total=0.0038 p=0.0
+  [cell] mod4_train01_test23: param=0.1 n_test=7090 E_total=0.0008 p=0.1655
+  [cell] mod4_train23_test01: param=0.1 n_test=6764 E_total=0.0003 p=0.372
+== IT2a: uroven 2 (posledni dva znaky, tilt) ==
+  [tilt L2] mod4_train01_test23: param=0.25 n_test=7090 E_total=0.0034
+  [tilt L2] mod4_train23_test01: param=0.25 n_test=6764 E_total=0.0033
+== IT2a: paritni split (tilt L1, kontrola) ==
+  parity parity_even_train_odd_test: param=0.5 E=0.004 p=0.0
+  parity parity_odd_train_even_test: param=0.25 E=0.002 p=0.0
+top3 koncovky L1 (tilt): ['d', 's', 'l']
+== G1lr kontrola ==
+  G1lr [cell_L1] seed0: E_total=-0.0007
+  G1lr [cell_L1] seed1: E_total=-0.0013
+  G1lr [cell_L1] seed2: E_total=0.0009
+  G1lr [cell_L1] seed3: E_total=0.0006
+  G1lr [cell_L1] seed4: E_total=0.001
+  G1lr [tilt_L1] seed0: E_total=0.0001
+  G1lr [tilt_L1] seed1: E_total=0.0006
+  G1lr [tilt_L1] seed2: E_total=0.0008
+  G1lr [tilt_L1] seed3: E_total=-0.0001
+  G1lr [tilt_L1] seed4: E_total=0.0002
+  G1lr [tilt_L2] seed0: E_total=0.0
+  G1lr [tilt_L2] seed1: E_total=-0.0001
+  G1lr [tilt_L2] seed2: E_total=0.0
+  G1lr [tilt_L2] seed3: E_total=0.0
+  G1lr [tilt_L2] seed4: E_total=0.0003
+== TOP-removed kontrola pro koncovku 'd' ==
+  ZL3b mod4_train01_test23: E_top_removed=0.0017 p=0.0 n=7507
+  ZL3b mod4_train23_test01: E_top_removed=0.0029 p=0.0 n=7107
+  IT2a mod4_train01_test23: E_top_removed=0.0017 p=0.0 n=7082
+  IT2a mod4_train23_test01: E_top_removed=0.0037 p=0.0 n=6757
+== pretrainovani leave-out (top3) ==
+  d ZL3b [tilt] mod4_train01_test23: E_rest_retrain=0.0015 p=0.0
+  d ZL3b [tilt] mod4_train23_test01: E_rest_retrain=0.0027 p=0.0
+  d ZL3b [cell] mod4_train01_test23: E_rest_retrain=0.0036 p=0.006
+  d ZL3b [cell] mod4_train23_test01: E_rest_retrain=0.0018 p=0.0115
+  d IT2a [tilt] mod4_train01_test23: E_rest_retrain=0.0015 p=0.0
+  d IT2a [tilt] mod4_train23_test01: E_rest_retrain=0.0036 p=0.0
+  d IT2a [cell] mod4_train01_test23: E_rest_retrain=0.0005 p=0.2445
+  d IT2a [cell] mod4_train23_test01: E_rest_retrain=0.0001 p=0.458
+  s ZL3b [tilt] mod4_train01_test23: E_rest_retrain=0.0015 p=0.0
+  s ZL3b [tilt] mod4_train23_test01: E_rest_retrain=0.003 p=0.0
+  s IT2a [tilt] mod4_train01_test23: E_rest_retrain=0.0016 p=0.0
+  s IT2a [tilt] mod4_train23_test01: E_rest_retrain=0.0036 p=0.0
+  l ZL3b [tilt] mod4_train01_test23: E_rest_retrain=0.0014 p=0.0005
+  l ZL3b [tilt] mod4_train23_test01: E_rest_retrain=0.0024 p=0.0015
+  l IT2a [tilt] mod4_train01_test23: E_rest_retrain=0.0012 p=0.0
+  l IT2a [tilt] mod4_train23_test01: E_rest_retrain=0.0026 p=0.002
+saved lag2_koncovky.json

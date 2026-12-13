@@ -1,0 +1,8 @@
+{
+  "N": 38817,
+  "vowel_final_decoded": 0.9036321646021415,
+  "coverage_marland": 0.31251771131205397,
+  "failed": 0.14107221062936343,
+  "random_mean": 0.144232,
+  "random_max": 0.282
+}
