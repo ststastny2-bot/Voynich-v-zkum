@@ -1,0 +1,3658 @@
+{
+ "criteria_file": "test-ztrata-informace-kriteria.md",
+ "seed": 42,
+ "alpha": 0.1,
+ "lambdas": [
+  0.0,
+  0.05,
+  0.1,
+  0.2,
+  0.35,
+  0.5,
+  0.7,
+  1.0
+ ],
+ "nperm": 2000,
+ "nboot": 1000,
+ "split_primary": "folio mod 4, both directions",
+ "split_secondary": "folio parity, both directions",
+ "step0": {
+  "arxiv": "2612.17262, Kummervold, Combinatorial grammar without lexical conservation in the Voynich codex, vlozeno 10. 12. 2026, v1, 40 stran",
+  "tabulka2_overena": "zprostredkovane pres Karla (audit poznamky-karel/2026-12-13-kummervold/audit.md): -r/-l/-m trida L, -in/-iin/-iiin/-g trida N; PDF primo necteno",
+  "k_t_ch_sh": "prislusnost do tete tridy ve studii neoverena; M2 a M3 jsou samostatne hypotezy podle zadani, ne overena klasifikace studie",
+  "replikace_cisel_clanku": false
+ },
+ "permutation_null_note": "nahodna slouceni stejneho typu a cetnostni tridy (tercily log-cetnosti znaku; M3: nahodne bigramy z top-30; M5: nahodne koncovky z top-30); lam pevne z pozorovaneho slouceneho modelu",
+ "controls_sensitivity": {
+  "K1_a_o": {
+   "L_ZL3b": -0.003,
+   "L_IT2a": -0.0042,
+   "sensitive_L_gt_0.005_both": false
+  },
+  "K2_d_p": {
+   "L_ZL3b": 0.0003,
+   "L_IT2a": 0.0005,
+   "sensitive_L_gt_0.005_both": false
+  }
+ },
+ "verdicts": {
+  "M1_r_l": {
+   "verdict": "NEROZHODNUTO",
+   "why": "kontrolni slouceni K1/K2 neukazalo ztratu - metoda necitliva",
+   "L_ZL3b": 0.0051,
+   "L_IT2a": 0.0037,
+   "L_cells": [
+    0.0056,
+    0.0046,
+    0.0042,
+    0.0032
+   ],
+   "ci_ZL3b": [
+    0.0033,
+    0.0065
+   ],
+   "ci_IT2a": [
+    0.002,
+    0.0052
+   ],
+   "p_perm_ZL3b": 0.001,
+   "p_perm_IT2a": 0.001,
+   "controls_sensitive": false
+  },
+  "M2_k_t": {
+   "verdict": "NEROZHODNUTO",
+   "why": "kontrolni slouceni K1/K2 neukazalo ztratu - metoda necitliva",
+   "L_ZL3b": -0.0054,
+   "L_IT2a": -0.0059,
+   "L_cells": [
+    -0.0057,
+    -0.005,
+    -0.0063,
+    -0.0055
+   ],
+   "ci_ZL3b": [
+    -0.0066,
+    -0.0043
+   ],
+   "ci_IT2a": [
+    -0.0073,
+    -0.0048
+   ],
+   "p_perm_ZL3b": 1.0,
+   "p_perm_IT2a": 0.9995,
+   "controls_sensitive": false
+  },
+  "M3_ch_sh": {
+   "verdict": "NEROZHODNUTO",
+   "why": "kontrolni slouceni K1/K2 neukazalo ztratu - metoda necitliva",
+   "L_ZL3b": -0.0009,
+   "L_IT2a": -0.0004,
+   "L_cells": [
+    -0.0007,
+    -0.0012,
+    -0.0003,
+    -0.0006
+   ],
+   "ci_ZL3b": [
+    -0.0021,
+    0.0002
+   ],
+   "ci_IT2a": [
+    -0.0016,
+    0.0007
+   ],
+   "p_perm_ZL3b": 0.9895,
+   "p_perm_IT2a": 0.9335,
+   "controls_sensitive": false
+  },
+  "M4_spolecne": {
+   "verdict": "NEROZHODNUTO",
+   "why": "kontrolni slouceni K1/K2 neukazalo ztratu - metoda necitliva",
+   "L_ZL3b": -0.0018,
+   "L_IT2a": -0.0029,
+   "L_cells": [
+    -0.0017,
+    -0.0019,
+    -0.0034,
+    -0.0024
+   ],
+   "ci_ZL3b": [
+    -0.0045,
+    0.0005
+   ],
+   "ci_IT2a": [
+    -0.0054,
+    -0.0007
+   ],
+   "p_perm_ZL3b": 0.929,
+   "p_perm_IT2a": 0.9475,
+   "controls_sensitive": false
+  },
+  "M5_in_iin": {
+   "verdict": "NEROZHODNUTO",
+   "why": "kontrolni slouceni K1/K2 neukazalo ztratu - metoda necitliva",
+   "L_ZL3b": -0.0012,
+   "L_IT2a": -0.0011,
+   "L_cells": [
+    -0.0013,
+    -0.0012,
+    -0.0013,
+    -0.0009
+   ],
+   "ci_ZL3b": [
+    -0.0017,
+    -0.0008
+   ],
+   "ci_IT2a": [
+    -0.0016,
+    -0.0006
+   ],
+   "p_perm_ZL3b": 1.0,
+   "p_perm_IT2a": 1.0,
+   "controls_sensitive": false
+  }
+ },
+ "ZL3b": {
+  "transcription": "ZL3b",
+  "n_lines": 5451,
+  "n_pairs": 33081,
+  "n_folios": 102,
+  "M1_r_l": {
+   "merge": "M1_r_l",
+   "L_mean_mod4": 0.0051,
+   "L_per_direction": {
+    "mod4_train01_test23": 0.0056,
+    "mod4_train23_test01": 0.0046
+   },
+   "n_test_total": 33081,
+   "n_affected_total": 13564,
+   "lam_full": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "lam_merged": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "ll_full_mean": {
+    "mod4_train01_test23": -2.128,
+    "mod4_train23_test01": -2.1079
+   },
+   "ll_merged_mean": {
+    "mod4_train01_test23": -2.1337,
+    "mod4_train23_test01": -2.1125
+   },
+   "bootstrap_ci_95": [
+    0.0033,
+    0.0065
+   ],
+   "directions": [
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1801,
+      "0.05": -2.1653,
+      "0.1": -2.1562,
+      "0.2": -2.1455,
+      "0.35": -2.1428,
+      "0.5": -2.1539,
+      "0.7": -2.193,
+      "1.0": -2.3748
+     },
+     "lam_merged_details": {
+      "0.0": -2.1801,
+      "0.05": -2.1667,
+      "0.1": -2.1587,
+      "0.2": -2.1493,
+      "0.35": -2.1477,
+      "0.5": -2.1592,
+      "0.7": -2.1981,
+      "1.0": -2.3763
+     },
+     "n_train": 15644,
+     "n_test": 17437,
+     "n_affected": 7170,
+     "ll_full_mean": -2.128,
+     "ll_merged_mean": -2.1337,
+     "L": 0.0056,
+     "label": "mod4_train01_test23"
+    },
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1919,
+      "0.05": -2.1782,
+      "0.1": -2.1687,
+      "0.2": -2.1571,
+      "0.35": -2.1532,
+      "0.5": -2.1635,
+      "0.7": -2.2018,
+      "1.0": -2.3824
+     },
+     "lam_merged_details": {
+      "0.0": -2.1919,
+      "0.05": -2.1797,
+      "0.1": -2.1712,
+      "0.2": -2.1608,
+      "0.35": -2.1576,
+      "0.5": -2.1678,
+      "0.7": -2.205,
+      "1.0": -2.3805
+     },
+     "n_train": 17437,
+     "n_test": 15644,
+     "n_affected": 6394,
+     "ll_full_mean": -2.1079,
+     "ll_merged_mean": -2.1125,
+     "L": 0.0046,
+     "label": "mod4_train23_test01"
+    }
+   ],
+   "perm": {
+    "nperm": 2000,
+    "perm_mean_L": -0.0002,
+    "perm_p5": -0.0027,
+    "perm_p95": 0.0013,
+    "perm_max": 0.0051,
+    "p_perm": 0.001
+   },
+   "cuts": {
+    "currier": {
+     "?": {
+      "n_test_pairs": 2529,
+      "L": 0.0005
+     },
+     "A": {
+      "n_test_pairs": 9731,
+      "L": -0.001
+     },
+     "B": {
+      "n_test_pairs": 20821,
+      "L": 0.0085
+     }
+    },
+    "position": {
+     "konec": {
+      "n_test_pairs": 4191,
+      "L": 0.0076
+     },
+     "stred": {
+      "n_test_pairs": 24512,
+      "L": 0.0052
+     },
+     "zacatek": {
+      "n_test_pairs": 4378,
+      "L": 0.0025
+     }
+    },
+    "paragraph": {
+     "jine": {
+      "n_test_pairs": 31300,
+      "L": 0.0052
+     },
+     "zacatek_odstavce": {
+      "n_test_pairs": 1781,
+      "L": 0.0037
+     }
+    },
+    "section": {
+     "Astronomická": {
+      "n_test_pairs": 2324,
+      "L": 0.0006
+     },
+     "Biologická": {
+      "n_test_pairs": 6027,
+      "L": 0.0041
+     },
+     "Farmaceutická": {
+      "n_test_pairs": 3304,
+      "L": 0.0013
+     },
+     "Herbal": {
+      "n_test_pairs": 9987,
+      "L": 0.0018
+     },
+     "Kosmologická": {
+      "n_test_pairs": 1661,
+      "L": 0.016
+     },
+     "Recepty": {
+      "n_test_pairs": 9778,
+      "L": 0.0097
+     }
+    },
+    "ambiguity": {
+     "nedotceno": {
+      "n_test_pairs": 19517,
+      "L": 0.0
+     },
+     "jednoznacne": {
+      "n_test_pairs": 4254,
+      "L": 0.0134
+     },
+     "nejednoznacne": {
+      "n_test_pairs": 9310,
+      "L": 0.0121
+     }
+    },
+    "frequency": {
+     "casta": {
+      "n_test_pairs": 27344,
+      "L": 0.0046
+     },
+     "stredni": {
+      "n_test_pairs": 1512,
+      "L": 0.002
+     },
+     "vzacna": {
+      "n_test_pairs": 4225,
+      "L": 0.0098
+     }
+    },
+    "frequency_thresholds": {
+     "t1": 1,
+     "t2": 2
+    }
+   },
+   "parity_L_mean": 0.0053,
+   "parity_L_per_direction": [
+    0.0054,
+    0.0052
+   ]
+  },
+  "M2_k_t": {
+   "merge": "M2_k_t",
+   "L_mean_mod4": -0.0054,
+   "L_per_direction": {
+    "mod4_train01_test23": -0.0057,
+    "mod4_train23_test01": -0.005
+   },
+   "n_test_total": 33081,
+   "n_affected_total": 15219,
+   "lam_full": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "lam_merged": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "ll_full_mean": {
+    "mod4_train01_test23": -2.128,
+    "mod4_train23_test01": -2.1079
+   },
+   "ll_merged_mean": {
+    "mod4_train01_test23": -2.1223,
+    "mod4_train23_test01": -2.1029
+   },
+   "bootstrap_ci_95": [
+    -0.0066,
+    -0.0043
+   ],
+   "directions": [
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1801,
+      "0.05": -2.1653,
+      "0.1": -2.1562,
+      "0.2": -2.1455,
+      "0.35": -2.1428,
+      "0.5": -2.1539,
+      "0.7": -2.193,
+      "1.0": -2.3748
+     },
+     "lam_merged_details": {
+      "0.0": -2.1801,
+      "0.05": -2.1645,
+      "0.1": -2.1544,
+      "0.2": -2.1418,
+      "0.35": -2.1363,
+      "0.5": -2.1446,
+      "0.7": -2.1792,
+      "1.0": -2.3493
+     },
+     "n_train": 15644,
+     "n_test": 17437,
+     "n_affected": 8132,
+     "ll_full_mean": -2.128,
+     "ll_merged_mean": -2.1223,
+     "L": -0.0057,
+     "label": "mod4_train01_test23"
+    },
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1919,
+      "0.05": -2.1782,
+      "0.1": -2.1687,
+      "0.2": -2.1571,
+      "0.35": -2.1532,
+      "0.5": -2.1635,
+      "0.7": -2.2018,
+      "1.0": -2.3824
+     },
+     "lam_merged_details": {
+      "0.0": -2.1919,
+      "0.05": -2.177,
+      "0.1": -2.1663,
+      "0.2": -2.1524,
+      "0.35": -2.1449,
+      "0.5": -2.1513,
+      "0.7": -2.1834,
+      "1.0": -2.3463
+     },
+     "n_train": 17437,
+     "n_test": 15644,
+     "n_affected": 7087,
+     "ll_full_mean": -2.1079,
+     "ll_merged_mean": -2.1029,
+     "L": -0.005,
+     "label": "mod4_train23_test01"
+    }
+   ],
+   "perm": {
+    "nperm": 2000,
+    "perm_mean_L": 0.0,
+    "perm_p5": -0.001,
+    "perm_p95": 0.0024,
+    "perm_max": 0.0051,
+    "p_perm": 1.0
+   },
+   "cuts": {
+    "currier": {
+     "?": {
+      "n_test_pairs": 2529,
+      "L": -0.0068
+     },
+     "A": {
+      "n_test_pairs": 9731,
+      "L": -0.0053
+     },
+     "B": {
+      "n_test_pairs": 20821,
+      "L": -0.0052
+     }
+    },
+    "position": {
+     "konec": {
+      "n_test_pairs": 4191,
+      "L": -0.0044
+     },
+     "stred": {
+      "n_test_pairs": 24512,
+      "L": -0.0061
+     },
+     "zacatek": {
+      "n_test_pairs": 4378,
+      "L": -0.0021
+     }
+    },
+    "paragraph": {
+     "jine": {
+      "n_test_pairs": 31300,
+      "L": -0.0054
+     },
+     "zacatek_odstavce": {
+      "n_test_pairs": 1781,
+      "L": -0.0045
+     }
+    },
+    "section": {
+     "Astronomická": {
+      "n_test_pairs": 2324,
+      "L": -0.0085
+     },
+     "Biologická": {
+      "n_test_pairs": 6027,
+      "L": -0.0038
+     },
+     "Farmaceutická": {
+      "n_test_pairs": 3304,
+      "L": -0.0065
+     },
+     "Herbal": {
+      "n_test_pairs": 9987,
+      "L": -0.0053
+     },
+     "Kosmologická": {
+      "n_test_pairs": 1661,
+      "L": -0.0081
+     },
+     "Recepty": {
+      "n_test_pairs": 9778,
+      "L": -0.0048
+     }
+    },
+    "ambiguity": {
+     "jednoznacne": {
+      "n_test_pairs": 3991,
+      "L": 0.0176
+     },
+     "nedotceno": {
+      "n_test_pairs": 17862,
+      "L": 0.0
+     },
+     "nejednoznacne": {
+      "n_test_pairs": 11228,
+      "L": -0.0221
+     }
+    },
+    "frequency": {
+     "casta": {
+      "n_test_pairs": 27344,
+      "L": -0.0082
+     },
+     "stredni": {
+      "n_test_pairs": 1512,
+      "L": 0.0097
+     },
+     "vzacna": {
+      "n_test_pairs": 4225,
+      "L": 0.0073
+     }
+    },
+    "frequency_thresholds": {
+     "t1": 1,
+     "t2": 2
+    }
+   },
+   "parity_L_mean": -0.0058,
+   "parity_L_per_direction": [
+    -0.0059,
+    -0.0058
+   ]
+  },
+  "M3_ch_sh": {
+   "merge": "M3_ch_sh",
+   "L_mean_mod4": -0.0009,
+   "L_per_direction": {
+    "mod4_train01_test23": -0.0007,
+    "mod4_train23_test01": -0.0012
+   },
+   "n_test_total": 33081,
+   "n_affected_total": 13478,
+   "lam_full": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "lam_merged": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "ll_full_mean": {
+    "mod4_train01_test23": -2.128,
+    "mod4_train23_test01": -2.1079
+   },
+   "ll_merged_mean": {
+    "mod4_train01_test23": -2.1273,
+    "mod4_train23_test01": -2.1068
+   },
+   "bootstrap_ci_95": [
+    -0.0021,
+    0.0002
+   ],
+   "directions": [
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1801,
+      "0.05": -2.1653,
+      "0.1": -2.1562,
+      "0.2": -2.1455,
+      "0.35": -2.1428,
+      "0.5": -2.1539,
+      "0.7": -2.193,
+      "1.0": -2.3748
+     },
+     "lam_merged_details": {
+      "0.0": -2.1801,
+      "0.05": -2.1657,
+      "0.1": -2.1569,
+      "0.2": -2.1466,
+      "0.35": -2.1442,
+      "0.5": -2.1554,
+      "0.7": -2.1943,
+      "1.0": -2.3741
+     },
+     "n_train": 15644,
+     "n_test": 17437,
+     "n_affected": 7112,
+     "ll_full_mean": -2.128,
+     "ll_merged_mean": -2.1273,
+     "L": -0.0007,
+     "label": "mod4_train01_test23"
+    },
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1919,
+      "0.05": -2.1782,
+      "0.1": -2.1687,
+      "0.2": -2.1571,
+      "0.35": -2.1532,
+      "0.5": -2.1635,
+      "0.7": -2.2018,
+      "1.0": -2.3824
+     },
+     "lam_merged_details": {
+      "0.0": -2.1919,
+      "0.05": -2.178,
+      "0.1": -2.1683,
+      "0.2": -2.1562,
+      "0.35": -2.1515,
+      "0.5": -2.1608,
+      "0.7": -2.1976,
+      "1.0": -2.3739
+     },
+     "n_train": 17437,
+     "n_test": 15644,
+     "n_affected": 6366,
+     "ll_full_mean": -2.1079,
+     "ll_merged_mean": -2.1068,
+     "L": -0.0012,
+     "label": "mod4_train23_test01"
+    }
+   ],
+   "perm": {
+    "nperm": 2000,
+    "perm_mean_L": 0.0,
+    "perm_p5": -0.0004,
+    "perm_p95": 0.0008,
+    "perm_max": 0.0046,
+    "p_perm": 0.9895
+   },
+   "cuts": {
+    "currier": {
+     "?": {
+      "n_test_pairs": 2529,
+      "L": 0.0001
+     },
+     "A": {
+      "n_test_pairs": 9731,
+      "L": 0.0003
+     },
+     "B": {
+      "n_test_pairs": 20821,
+      "L": -0.0016
+     }
+    },
+    "position": {
+     "konec": {
+      "n_test_pairs": 4191,
+      "L": 0.0012
+     },
+     "stred": {
+      "n_test_pairs": 24512,
+      "L": -0.0008
+     },
+     "zacatek": {
+      "n_test_pairs": 4378,
+      "L": -0.0039
+     }
+    },
+    "paragraph": {
+     "jine": {
+      "n_test_pairs": 31300,
+      "L": -0.0008
+     },
+     "zacatek_odstavce": {
+      "n_test_pairs": 1781,
+      "L": -0.0025
+     }
+    },
+    "section": {
+     "Astronomická": {
+      "n_test_pairs": 2324,
+      "L": 0.0002
+     },
+     "Biologická": {
+      "n_test_pairs": 6027,
+      "L": -0.0043
+     },
+     "Farmaceutická": {
+      "n_test_pairs": 3304,
+      "L": 0.0014
+     },
+     "Herbal": {
+      "n_test_pairs": 9987,
+      "L": -0.0005
+     },
+     "Kosmologická": {
+      "n_test_pairs": 1661,
+      "L": 0.0033
+     },
+     "Recepty": {
+      "n_test_pairs": 9778,
+      "L": -0.0011
+     }
+    },
+    "ambiguity": {
+     "nedotceno": {
+      "n_test_pairs": 19603,
+      "L": 0.0
+     },
+     "jednoznacne": {
+      "n_test_pairs": 4372,
+      "L": 0.0134
+     },
+     "nejednoznacne": {
+      "n_test_pairs": 9106,
+      "L": -0.0098
+     }
+    },
+    "frequency": {
+     "casta": {
+      "n_test_pairs": 27344,
+      "L": -0.0025
+     },
+     "stredni": {
+      "n_test_pairs": 1512,
+      "L": 0.0034
+     },
+     "vzacna": {
+      "n_test_pairs": 4225,
+      "L": 0.0077
+     }
+    },
+    "frequency_thresholds": {
+     "t1": 1,
+     "t2": 2
+    }
+   },
+   "parity_L_mean": -0.0014,
+   "parity_L_per_direction": [
+    -0.0019,
+    -0.0008
+   ]
+  },
+  "M4_spolecne": {
+   "merge": "M4_spolecne",
+   "L_mean_mod4": -0.0018,
+   "L_per_direction": {
+    "mod4_train01_test23": -0.0017,
+    "mod4_train23_test01": -0.0019
+   },
+   "n_test_total": 33081,
+   "n_affected_total": 28950,
+   "lam_full": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "lam_merged": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "ll_full_mean": {
+    "mod4_train01_test23": -2.128,
+    "mod4_train23_test01": -2.1079
+   },
+   "ll_merged_mean": {
+    "mod4_train01_test23": -2.1263,
+    "mod4_train23_test01": -2.1061
+   },
+   "bootstrap_ci_95": [
+    -0.0045,
+    0.0005
+   ],
+   "directions": [
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1801,
+      "0.05": -2.1653,
+      "0.1": -2.1562,
+      "0.2": -2.1455,
+      "0.35": -2.1428,
+      "0.5": -2.1539,
+      "0.7": -2.193,
+      "1.0": -2.3748
+     },
+     "lam_merged_details": {
+      "0.0": -2.1801,
+      "0.05": -2.1663,
+      "0.1": -2.1576,
+      "0.2": -2.1468,
+      "0.35": -2.1427,
+      "0.5": -2.1512,
+      "0.7": -2.1851,
+      "1.0": -2.3475
+     },
+     "n_train": 15644,
+     "n_test": 17437,
+     "n_affected": 15328,
+     "ll_full_mean": -2.128,
+     "ll_merged_mean": -2.1263,
+     "L": -0.0017,
+     "label": "mod4_train01_test23"
+    },
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1919,
+      "0.05": -2.1782,
+      "0.1": -2.1687,
+      "0.2": -2.1571,
+      "0.35": -2.1532,
+      "0.5": -2.1635,
+      "0.7": -2.2018,
+      "1.0": -2.3824
+     },
+     "lam_merged_details": {
+      "0.0": -2.1919,
+      "0.05": -2.1786,
+      "0.1": -2.169,
+      "0.2": -2.1561,
+      "0.35": -2.1491,
+      "0.5": -2.1549,
+      "0.7": -2.185,
+      "1.0": -2.3376
+     },
+     "n_train": 17437,
+     "n_test": 15644,
+     "n_affected": 13622,
+     "ll_full_mean": -2.1079,
+     "ll_merged_mean": -2.1061,
+     "L": -0.0019,
+     "label": "mod4_train23_test01"
+    }
+   ],
+   "perm": {
+    "nperm": 2000,
+    "perm_mean_L": 0.0,
+    "perm_p5": -0.0023,
+    "perm_p95": 0.0023,
+    "perm_max": 0.0051,
+    "p_perm": 0.929
+   },
+   "cuts": {
+    "currier": {
+     "?": {
+      "n_test_pairs": 2529,
+      "L": -0.0097
+     },
+     "A": {
+      "n_test_pairs": 9731,
+      "L": -0.0056
+     },
+     "B": {
+      "n_test_pairs": 20821,
+      "L": 0.001
+     }
+    },
+    "position": {
+     "konec": {
+      "n_test_pairs": 4191,
+      "L": 0.0028
+     },
+     "stred": {
+      "n_test_pairs": 24512,
+      "L": -0.0021
+     },
+     "zacatek": {
+      "n_test_pairs": 4378,
+      "L": -0.0043
+     }
+    },
+    "paragraph": {
+     "jine": {
+      "n_test_pairs": 31300,
+      "L": -0.0016
+     },
+     "zacatek_odstavce": {
+      "n_test_pairs": 1781,
+      "L": -0.0039
+     }
+    },
+    "section": {
+     "Astronomická": {
+      "n_test_pairs": 2324,
+      "L": -0.0094
+     },
+     "Biologická": {
+      "n_test_pairs": 6027,
+      "L": -0.0042
+     },
+     "Farmaceutická": {
+      "n_test_pairs": 3304,
+      "L": -0.0029
+     },
+     "Herbal": {
+      "n_test_pairs": 9987,
+      "L": -0.0043
+     },
+     "Kosmologická": {
+      "n_test_pairs": 1661,
+      "L": 0.0086
+     },
+     "Recepty": {
+      "n_test_pairs": 9778,
+      "L": 0.0028
+     }
+    },
+    "ambiguity": {
+     "jednoznacne": {
+      "n_test_pairs": 6008,
+      "L": 0.0177
+     },
+     "nedotceno": {
+      "n_test_pairs": 4131,
+      "L": 0.0
+     },
+     "nejednoznacne": {
+      "n_test_pairs": 22942,
+      "L": -0.0072
+     }
+    },
+    "frequency": {
+     "casta": {
+      "n_test_pairs": 27344,
+      "L": -0.0054
+     },
+     "stredni": {
+      "n_test_pairs": 1512,
+      "L": 0.0026
+     },
+     "vzacna": {
+      "n_test_pairs": 4225,
+      "L": 0.0201
+     }
+    },
+    "frequency_thresholds": {
+     "t1": 1,
+     "t2": 2
+    }
+   },
+   "parity_L_mean": -0.0015,
+   "parity_L_per_direction": [
+    -0.0019,
+    -0.0011
+   ]
+  },
+  "M5_in_iin": {
+   "merge": "M5_in_iin",
+   "L_mean_mod4": -0.0012,
+   "L_per_direction": {
+    "mod4_train01_test23": -0.0013,
+    "mod4_train23_test01": -0.0012
+   },
+   "n_test_total": 33081,
+   "n_affected_total": 5220,
+   "lam_full": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "lam_merged": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "ll_full_mean": {
+    "mod4_train01_test23": -2.128,
+    "mod4_train23_test01": -2.1079
+   },
+   "ll_merged_mean": {
+    "mod4_train01_test23": -2.1267,
+    "mod4_train23_test01": -2.1067
+   },
+   "bootstrap_ci_95": [
+    -0.0017,
+    -0.0008
+   ],
+   "directions": [
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1801,
+      "0.05": -2.1653,
+      "0.1": -2.1562,
+      "0.2": -2.1455,
+      "0.35": -2.1428,
+      "0.5": -2.1539,
+      "0.7": -2.193,
+      "1.0": -2.3748
+     },
+     "lam_merged_details": {
+      "0.0": -2.1801,
+      "0.05": -2.1652,
+      "0.1": -2.156,
+      "0.2": -2.145,
+      "0.35": -2.1419,
+      "0.5": -2.1525,
+      "0.7": -2.1908,
+      "1.0": -2.3713
+     },
+     "n_train": 15644,
+     "n_test": 17437,
+     "n_affected": 2828,
+     "ll_full_mean": -2.128,
+     "ll_merged_mean": -2.1267,
+     "L": -0.0013,
+     "label": "mod4_train01_test23"
+    },
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1919,
+      "0.05": -2.1782,
+      "0.1": -2.1687,
+      "0.2": -2.1571,
+      "0.35": -2.1532,
+      "0.5": -2.1635,
+      "0.7": -2.2018,
+      "1.0": -2.3824
+     },
+     "lam_merged_details": {
+      "0.0": -2.1919,
+      "0.05": -2.1778,
+      "0.1": -2.168,
+      "0.2": -2.1555,
+      "0.35": -2.1505,
+      "0.5": -2.1593,
+      "0.7": -2.1954,
+      "1.0": -2.3698
+     },
+     "n_train": 17437,
+     "n_test": 15644,
+     "n_affected": 2392,
+     "ll_full_mean": -2.1079,
+     "ll_merged_mean": -2.1067,
+     "L": -0.0012,
+     "label": "mod4_train23_test01"
+    }
+   ],
+   "perm": {
+    "nperm": 2000,
+    "perm_mean_L": 0.0001,
+    "perm_p5": -0.0002,
+    "perm_p95": 0.0006,
+    "perm_max": 0.0031,
+    "p_perm": 1.0
+   },
+   "cuts": {
+    "currier": {
+     "?": {
+      "n_test_pairs": 2529,
+      "L": -0.0008
+     },
+     "A": {
+      "n_test_pairs": 9731,
+      "L": -0.0001
+     },
+     "B": {
+      "n_test_pairs": 20821,
+      "L": -0.0018
+     }
+    },
+    "position": {
+     "konec": {
+      "n_test_pairs": 4191,
+      "L": -0.0016
+     },
+     "stred": {
+      "n_test_pairs": 24512,
+      "L": -0.0013
+     },
+     "zacatek": {
+      "n_test_pairs": 4378,
+      "L": -0.0006
+     }
+    },
+    "paragraph": {
+     "jine": {
+      "n_test_pairs": 31300,
+      "L": -0.0013
+     },
+     "zacatek_odstavce": {
+      "n_test_pairs": 1781,
+      "L": -0.0011
+     }
+    },
+    "section": {
+     "Astronomická": {
+      "n_test_pairs": 2324,
+      "L": -0.0009
+     },
+     "Biologická": {
+      "n_test_pairs": 6027,
+      "L": -0.0022
+     },
+     "Farmaceutická": {
+      "n_test_pairs": 3304,
+      "L": -0.0009
+     },
+     "Herbal": {
+      "n_test_pairs": 9987,
+      "L": -0.0004
+     },
+     "Kosmologická": {
+      "n_test_pairs": 1661,
+      "L": 0.0004
+     },
+     "Recepty": {
+      "n_test_pairs": 9778,
+      "L": -0.0021
+     }
+    },
+    "ambiguity": {
+     "nedotceno": {
+      "n_test_pairs": 27861,
+      "L": 0.0
+     },
+     "nejednoznacne": {
+      "n_test_pairs": 4226,
+      "L": -0.0131
+     },
+     "jednoznacne": {
+      "n_test_pairs": 994,
+      "L": 0.0141
+     }
+    },
+    "frequency": {
+     "casta": {
+      "n_test_pairs": 27344,
+      "L": -0.0018
+     },
+     "stredni": {
+      "n_test_pairs": 1512,
+      "L": 0.0005
+     },
+     "vzacna": {
+      "n_test_pairs": 4225,
+      "L": 0.0018
+     }
+    },
+    "frequency_thresholds": {
+     "t1": 1,
+     "t2": 2
+    },
+    "M5_affected_only": {
+     "dotcene_in_iin": {
+      "n_test_pairs": 5220,
+      "L": -0.0079
+     }
+    }
+   },
+   "parity_L_mean": -0.0011,
+   "parity_L_per_direction": [
+    -0.001,
+    -0.0012
+   ]
+  },
+  "M5b_in_iin_iiin": {
+   "merge": "M5b_in_iin_iiin",
+   "L_mean_mod4": -0.0013,
+   "L_per_direction": {
+    "mod4_train01_test23": -0.0013,
+    "mod4_train23_test01": -0.0013
+   },
+   "n_test_total": 33081,
+   "n_affected_total": 5220,
+   "lam_full": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "lam_merged": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "ll_full_mean": {
+    "mod4_train01_test23": -2.128,
+    "mod4_train23_test01": -2.1079
+   },
+   "ll_merged_mean": {
+    "mod4_train01_test23": -2.1267,
+    "mod4_train23_test01": -2.1066
+   },
+   "bootstrap_ci_95": [
+    -0.0018,
+    -0.0008
+   ],
+   "directions": [
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1801,
+      "0.05": -2.1653,
+      "0.1": -2.1562,
+      "0.2": -2.1455,
+      "0.35": -2.1428,
+      "0.5": -2.1539,
+      "0.7": -2.193,
+      "1.0": -2.3748
+     },
+     "lam_merged_details": {
+      "0.0": -2.1801,
+      "0.05": -2.1651,
+      "0.1": -2.1559,
+      "0.2": -2.1447,
+      "0.35": -2.1414,
+      "0.5": -2.1517,
+      "0.7": -2.1896,
+      "1.0": -2.3698
+     },
+     "n_train": 15644,
+     "n_test": 17437,
+     "n_affected": 2828,
+     "ll_full_mean": -2.128,
+     "ll_merged_mean": -2.1267,
+     "L": -0.0013,
+     "label": "mod4_train01_test23"
+    },
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1919,
+      "0.05": -2.1782,
+      "0.1": -2.1687,
+      "0.2": -2.1571,
+      "0.35": -2.1532,
+      "0.5": -2.1635,
+      "0.7": -2.2018,
+      "1.0": -2.3824
+     },
+     "lam_merged_details": {
+      "0.0": -2.1919,
+      "0.05": -2.1778,
+      "0.1": -2.1679,
+      "0.2": -2.1554,
+      "0.35": -2.1502,
+      "0.5": -2.159,
+      "0.7": -2.1948,
+      "1.0": -2.3686
+     },
+     "n_train": 17437,
+     "n_test": 15644,
+     "n_affected": 2392,
+     "ll_full_mean": -2.1079,
+     "ll_merged_mean": -2.1066,
+     "L": -0.0013,
+     "label": "mod4_train23_test01"
+    }
+   ],
+   "cuts": {
+    "currier": {
+     "?": {
+      "n_test_pairs": 2529,
+      "L": -0.0008
+     },
+     "A": {
+      "n_test_pairs": 9731,
+      "L": -0.0
+     },
+     "B": {
+      "n_test_pairs": 20821,
+      "L": -0.002
+     }
+    },
+    "position": {
+     "konec": {
+      "n_test_pairs": 4191,
+      "L": -0.0015
+     },
+     "stred": {
+      "n_test_pairs": 24512,
+      "L": -0.0014
+     },
+     "zacatek": {
+      "n_test_pairs": 4378,
+      "L": -0.0006
+     }
+    },
+    "paragraph": {
+     "jine": {
+      "n_test_pairs": 31300,
+      "L": -0.0014
+     },
+     "zacatek_odstavce": {
+      "n_test_pairs": 1781,
+      "L": -0.0001
+     }
+    },
+    "section": {
+     "Astronomická": {
+      "n_test_pairs": 2324,
+      "L": -0.0009
+     },
+     "Biologická": {
+      "n_test_pairs": 6027,
+      "L": -0.0027
+     },
+     "Farmaceutická": {
+      "n_test_pairs": 3304,
+      "L": -0.0003
+     },
+     "Herbal": {
+      "n_test_pairs": 9987,
+      "L": -0.0004
+     },
+     "Kosmologická": {
+      "n_test_pairs": 1661,
+      "L": 0.0006
+     },
+     "Recepty": {
+      "n_test_pairs": 9778,
+      "L": -0.0021
+     }
+    },
+    "ambiguity": {
+     "nedotceno": {
+      "n_test_pairs": 27861,
+      "L": 0.0
+     },
+     "nejednoznacne": {
+      "n_test_pairs": 4368,
+      "L": -0.014
+     },
+     "jednoznacne": {
+      "n_test_pairs": 852,
+      "L": 0.0204
+     }
+    },
+    "frequency": {
+     "casta": {
+      "n_test_pairs": 27344,
+      "L": -0.002
+     },
+     "stredni": {
+      "n_test_pairs": 1512,
+      "L": 0.0007
+     },
+     "vzacna": {
+      "n_test_pairs": 4225,
+      "L": 0.0026
+     }
+    },
+    "frequency_thresholds": {
+     "t1": 1,
+     "t2": 2
+    }
+   },
+   "parity_L_mean": -0.0012,
+   "parity_L_per_direction": [
+    -0.0012,
+    -0.0013
+   ]
+  },
+  "K1_a_o": {
+   "merge": "K1_a_o",
+   "L_mean_mod4": -0.003,
+   "L_per_direction": {
+    "mod4_train01_test23": -0.0026,
+    "mod4_train23_test01": -0.0034
+   },
+   "n_test_total": 33081,
+   "n_affected_total": 25124,
+   "lam_full": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "lam_merged": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "ll_full_mean": {
+    "mod4_train01_test23": -2.128,
+    "mod4_train23_test01": -2.1079
+   },
+   "ll_merged_mean": {
+    "mod4_train01_test23": -2.1254,
+    "mod4_train23_test01": -2.1045
+   },
+   "bootstrap_ci_95": [
+    -0.004,
+    -0.0021
+   ],
+   "directions": [
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1801,
+      "0.05": -2.1653,
+      "0.1": -2.1562,
+      "0.2": -2.1455,
+      "0.35": -2.1428,
+      "0.5": -2.1539,
+      "0.7": -2.193,
+      "1.0": -2.3748
+     },
+     "lam_merged_details": {
+      "0.0": -2.1801,
+      "0.05": -2.1652,
+      "0.1": -2.1558,
+      "0.2": -2.1443,
+      "0.35": -2.1402,
+      "0.5": -2.1498,
+      "0.7": -2.1863,
+      "1.0": -2.3611
+     },
+     "n_train": 15644,
+     "n_test": 17437,
+     "n_affected": 13233,
+     "ll_full_mean": -2.128,
+     "ll_merged_mean": -2.1254,
+     "L": -0.0026,
+     "label": "mod4_train01_test23"
+    },
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1919,
+      "0.05": -2.1782,
+      "0.1": -2.1687,
+      "0.2": -2.1571,
+      "0.35": -2.1532,
+      "0.5": -2.1635,
+      "0.7": -2.2018,
+      "1.0": -2.3824
+     },
+     "lam_merged_details": {
+      "0.0": -2.1919,
+      "0.05": -2.1779,
+      "0.1": -2.1679,
+      "0.2": -2.1555,
+      "0.35": -2.1504,
+      "0.5": -2.1594,
+      "0.7": -2.1959,
+      "1.0": -2.3705
+     },
+     "n_train": 17437,
+     "n_test": 15644,
+     "n_affected": 11891,
+     "ll_full_mean": -2.1079,
+     "ll_merged_mean": -2.1045,
+     "L": -0.0034,
+     "label": "mod4_train23_test01"
+    }
+   ],
+   "cuts": {
+    "currier": {
+     "?": {
+      "n_test_pairs": 2529,
+      "L": -0.0002
+     },
+     "A": {
+      "n_test_pairs": 9731,
+      "L": -0.0031
+     },
+     "B": {
+      "n_test_pairs": 20821,
+      "L": -0.0033
+     }
+    },
+    "position": {
+     "konec": {
+      "n_test_pairs": 4191,
+      "L": -0.0033
+     },
+     "stred": {
+      "n_test_pairs": 24512,
+      "L": -0.0036
+     },
+     "zacatek": {
+      "n_test_pairs": 4378,
+      "L": 0.0006
+     }
+    },
+    "paragraph": {
+     "jine": {
+      "n_test_pairs": 31300,
+      "L": -0.0031
+     },
+     "zacatek_odstavce": {
+      "n_test_pairs": 1781,
+      "L": -0.0016
+     }
+    },
+    "section": {
+     "Astronomická": {
+      "n_test_pairs": 2324,
+      "L": 0.0
+     },
+     "Biologická": {
+      "n_test_pairs": 6027,
+      "L": -0.0042
+     },
+     "Farmaceutická": {
+      "n_test_pairs": 3304,
+      "L": -0.004
+     },
+     "Herbal": {
+      "n_test_pairs": 9987,
+      "L": -0.0028
+     },
+     "Kosmologická": {
+      "n_test_pairs": 1661,
+      "L": -0.0026
+     },
+     "Recepty": {
+      "n_test_pairs": 9778,
+      "L": -0.0029
+     }
+    },
+    "ambiguity": {
+     "jednoznacne": {
+      "n_test_pairs": 13474,
+      "L": 0.0032
+     },
+     "nejednoznacne": {
+      "n_test_pairs": 11650,
+      "L": -0.0122
+     },
+     "nedotceno": {
+      "n_test_pairs": 7957,
+      "L": 0.0
+     }
+    },
+    "frequency": {
+     "casta": {
+      "n_test_pairs": 27344,
+      "L": -0.0047
+     },
+     "stredni": {
+      "n_test_pairs": 1512,
+      "L": -0.0043
+     },
+     "vzacna": {
+      "n_test_pairs": 4225,
+      "L": 0.0087
+     }
+    },
+    "frequency_thresholds": {
+     "t1": 1,
+     "t2": 2
+    }
+   },
+   "parity_L_mean": -0.002,
+   "parity_L_per_direction": [
+    -0.002,
+    -0.0021
+   ]
+  },
+  "K2_d_p": {
+   "merge": "K2_d_p",
+   "L_mean_mod4": 0.0003,
+   "L_per_direction": {
+    "mod4_train01_test23": 0.0003,
+    "mod4_train23_test01": 0.0004
+   },
+   "n_test_total": 33081,
+   "n_affected_total": 11378,
+   "lam_full": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "lam_merged": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "ll_full_mean": {
+    "mod4_train01_test23": -2.128,
+    "mod4_train23_test01": -2.1079
+   },
+   "ll_merged_mean": {
+    "mod4_train01_test23": -2.1284,
+    "mod4_train23_test01": -2.1083
+   },
+   "bootstrap_ci_95": [
+    -0.0002,
+    0.001
+   ],
+   "directions": [
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1801,
+      "0.05": -2.1653,
+      "0.1": -2.1562,
+      "0.2": -2.1455,
+      "0.35": -2.1428,
+      "0.5": -2.1539,
+      "0.7": -2.193,
+      "1.0": -2.3748
+     },
+     "lam_merged_details": {
+      "0.0": -2.1801,
+      "0.05": -2.1648,
+      "0.1": -2.1555,
+      "0.2": -2.1446,
+      "0.35": -2.1417,
+      "0.5": -2.1527,
+      "0.7": -2.1917,
+      "1.0": -2.3739
+     },
+     "n_train": 15644,
+     "n_test": 17437,
+     "n_affected": 6028,
+     "ll_full_mean": -2.128,
+     "ll_merged_mean": -2.1284,
+     "L": 0.0003,
+     "label": "mod4_train01_test23"
+    },
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1919,
+      "0.05": -2.1782,
+      "0.1": -2.1687,
+      "0.2": -2.1571,
+      "0.35": -2.1532,
+      "0.5": -2.1635,
+      "0.7": -2.2018,
+      "1.0": -2.3824
+     },
+     "lam_merged_details": {
+      "0.0": -2.1919,
+      "0.05": -2.1782,
+      "0.1": -2.1687,
+      "0.2": -2.1572,
+      "0.35": -2.1535,
+      "0.5": -2.164,
+      "0.7": -2.2028,
+      "1.0": -2.3854
+     },
+     "n_train": 17437,
+     "n_test": 15644,
+     "n_affected": 5350,
+     "ll_full_mean": -2.1079,
+     "ll_merged_mean": -2.1083,
+     "L": 0.0004,
+     "label": "mod4_train23_test01"
+    }
+   ],
+   "cuts": {
+    "currier": {
+     "?": {
+      "n_test_pairs": 2529,
+      "L": 0.0032
+     },
+     "A": {
+      "n_test_pairs": 9731,
+      "L": 0.0008
+     },
+     "B": {
+      "n_test_pairs": 20821,
+      "L": -0.0002
+     }
+    },
+    "position": {
+     "konec": {
+      "n_test_pairs": 4191,
+      "L": 0.0009
+     },
+     "stred": {
+      "n_test_pairs": 24512,
+      "L": 0.0003
+     },
+     "zacatek": {
+      "n_test_pairs": 4378,
+      "L": 0.0005
+     }
+    },
+    "paragraph": {
+     "jine": {
+      "n_test_pairs": 31300,
+      "L": 0.0003
+     },
+     "zacatek_odstavce": {
+      "n_test_pairs": 1781,
+      "L": 0.001
+     }
+    },
+    "section": {
+     "Astronomická": {
+      "n_test_pairs": 2324,
+      "L": 0.0015
+     },
+     "Biologická": {
+      "n_test_pairs": 6027,
+      "L": -0.0006
+     },
+     "Farmaceutická": {
+      "n_test_pairs": 3304,
+      "L": -0.0
+     },
+     "Herbal": {
+      "n_test_pairs": 9987,
+      "L": 0.0015
+     },
+     "Kosmologická": {
+      "n_test_pairs": 1661,
+      "L": -0.0021
+     },
+     "Recepty": {
+      "n_test_pairs": 9778,
+      "L": 0.0001
+     }
+    },
+    "ambiguity": {
+     "jednoznacne": {
+      "n_test_pairs": 7939,
+      "L": 0.0033
+     },
+     "nejednoznacne": {
+      "n_test_pairs": 3439,
+      "L": -0.0039
+     },
+     "nedotceno": {
+      "n_test_pairs": 21703,
+      "L": 0.0
+     }
+    },
+    "frequency": {
+     "casta": {
+      "n_test_pairs": 27344,
+      "L": -0.0005
+     },
+     "stredni": {
+      "n_test_pairs": 1512,
+      "L": 0.0052
+     },
+     "vzacna": {
+      "n_test_pairs": 4225,
+      "L": 0.0042
+     }
+    },
+    "frequency_thresholds": {
+     "t1": 1,
+     "t2": 2
+    }
+   },
+   "parity_L_mean": 0.0,
+   "parity_L_per_direction": [
+    0.0005,
+    -0.0004
+   ]
+  }
+ },
+ "IT2a": {
+  "transcription": "IT2a",
+  "n_lines": 5440,
+  "n_pairs": 32566,
+  "n_folios": 102,
+  "M1_r_l": {
+   "merge": "M1_r_l",
+   "L_mean_mod4": 0.0037,
+   "L_per_direction": {
+    "mod4_train01_test23": 0.0042,
+    "mod4_train23_test01": 0.0032
+   },
+   "n_test_total": 32566,
+   "n_affected_total": 13607,
+   "lam_full": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "lam_merged": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "ll_full_mean": {
+    "mod4_train01_test23": -2.1198,
+    "mod4_train23_test01": -2.0959
+   },
+   "ll_merged_mean": {
+    "mod4_train01_test23": -2.1241,
+    "mod4_train23_test01": -2.0991
+   },
+   "bootstrap_ci_95": [
+    0.002,
+    0.0052
+   ],
+   "directions": [
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1558,
+      "0.05": -2.1432,
+      "0.1": -2.1352,
+      "0.2": -2.126,
+      "0.35": -2.1248,
+      "0.5": -2.1369,
+      "0.7": -2.1771,
+      "1.0": -2.3611
+     },
+     "lam_merged_details": {
+      "0.0": -2.1558,
+      "0.05": -2.1443,
+      "0.1": -2.1371,
+      "0.2": -2.129,
+      "0.35": -2.1286,
+      "0.5": -2.1411,
+      "0.7": -2.1811,
+      "1.0": -2.3633
+     },
+     "n_train": 15373,
+     "n_test": 17193,
+     "n_affected": 7229,
+     "ll_full_mean": -2.1198,
+     "ll_merged_mean": -2.1241,
+     "L": 0.0042,
+     "label": "mod4_train01_test23"
+    },
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1762,
+      "0.05": -2.1644,
+      "0.1": -2.156,
+      "0.2": -2.146,
+      "0.35": -2.1437,
+      "0.5": -2.1549,
+      "0.7": -2.1937,
+      "1.0": -2.3745
+     },
+     "lam_merged_details": {
+      "0.0": -2.1762,
+      "0.05": -2.1657,
+      "0.1": -2.1582,
+      "0.2": -2.1493,
+      "0.35": -2.1476,
+      "0.5": -2.1587,
+      "0.7": -2.1966,
+      "1.0": -2.3725
+     },
+     "n_train": 17193,
+     "n_test": 15373,
+     "n_affected": 6378,
+     "ll_full_mean": -2.0959,
+     "ll_merged_mean": -2.0991,
+     "L": 0.0032,
+     "label": "mod4_train23_test01"
+    }
+   ],
+   "perm": {
+    "nperm": 2000,
+    "perm_mean_L": -0.0005,
+    "perm_p5": -0.0031,
+    "perm_p95": 0.0003,
+    "perm_max": 0.0037,
+    "p_perm": 0.001
+   },
+   "cuts": {
+    "currier": {
+     "?": {
+      "n_test_pairs": 2490,
+      "L": 0.0004
+     },
+     "A": {
+      "n_test_pairs": 9547,
+      "L": -0.0015
+     },
+     "B": {
+      "n_test_pairs": 20529,
+      "L": 0.0066
+     }
+    },
+    "position": {
+     "konec": {
+      "n_test_pairs": 4190,
+      "L": 0.0067
+     },
+     "stred": {
+      "n_test_pairs": 23987,
+      "L": 0.0037
+     },
+     "zacatek": {
+      "n_test_pairs": 4389,
+      "L": 0.0011
+     }
+    },
+    "paragraph": {
+     "jine": {
+      "n_test_pairs": 30800,
+      "L": 0.0037
+     },
+     "zacatek_odstavce": {
+      "n_test_pairs": 1766,
+      "L": 0.0047
+     }
+    },
+    "section": {
+     "Astronomická": {
+      "n_test_pairs": 2288,
+      "L": -0.0016
+     },
+     "Biologická": {
+      "n_test_pairs": 5994,
+      "L": 0.0025
+     },
+     "Farmaceutická": {
+      "n_test_pairs": 3289,
+      "L": 0.0019
+     },
+     "Herbal": {
+      "n_test_pairs": 9780,
+      "L": 0.0019
+     },
+     "Kosmologická": {
+      "n_test_pairs": 1625,
+      "L": 0.0145
+     },
+     "Recepty": {
+      "n_test_pairs": 9590,
+      "L": 0.0065
+     }
+    },
+    "ambiguity": {
+     "nedotceno": {
+      "n_test_pairs": 18959,
+      "L": 0.0
+     },
+     "jednoznacne": {
+      "n_test_pairs": 4318,
+      "L": 0.0138
+     },
+     "nejednoznacne": {
+      "n_test_pairs": 9289,
+      "L": 0.0067
+     }
+    },
+    "frequency": {
+     "casta": {
+      "n_test_pairs": 28101,
+      "L": 0.0029
+     },
+     "vzacna": {
+      "n_test_pairs": 4465,
+      "L": 0.0091
+     }
+    },
+    "frequency_thresholds": {
+     "t1": 1,
+     "t2": 1
+    }
+   },
+   "parity_L_mean": 0.0088,
+   "parity_L_per_direction": [
+    0.0138,
+    0.0038
+   ]
+  },
+  "M2_k_t": {
+   "merge": "M2_k_t",
+   "L_mean_mod4": -0.0059,
+   "L_per_direction": {
+    "mod4_train01_test23": -0.0063,
+    "mod4_train23_test01": -0.0055
+   },
+   "n_test_total": 32566,
+   "n_affected_total": 15454,
+   "lam_full": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "lam_merged": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "ll_full_mean": {
+    "mod4_train01_test23": -2.1198,
+    "mod4_train23_test01": -2.0959
+   },
+   "ll_merged_mean": {
+    "mod4_train01_test23": -2.1135,
+    "mod4_train23_test01": -2.0905
+   },
+   "bootstrap_ci_95": [
+    -0.0073,
+    -0.0048
+   ],
+   "directions": [
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1558,
+      "0.05": -2.1432,
+      "0.1": -2.1352,
+      "0.2": -2.126,
+      "0.35": -2.1248,
+      "0.5": -2.1369,
+      "0.7": -2.1771,
+      "1.0": -2.3611
+     },
+     "lam_merged_details": {
+      "0.0": -2.1558,
+      "0.05": -2.1424,
+      "0.1": -2.1337,
+      "0.2": -2.123,
+      "0.35": -2.1197,
+      "0.5": -2.1296,
+      "0.7": -2.1661,
+      "1.0": -2.3411
+     },
+     "n_train": 15373,
+     "n_test": 17193,
+     "n_affected": 8266,
+     "ll_full_mean": -2.1198,
+     "ll_merged_mean": -2.1135,
+     "L": -0.0063,
+     "label": "mod4_train01_test23"
+    },
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1762,
+      "0.05": -2.1644,
+      "0.1": -2.156,
+      "0.2": -2.146,
+      "0.35": -2.1437,
+      "0.5": -2.1549,
+      "0.7": -2.1937,
+      "1.0": -2.3745
+     },
+     "lam_merged_details": {
+      "0.0": -2.1762,
+      "0.05": -2.1632,
+      "0.1": -2.1537,
+      "0.2": -2.1414,
+      "0.35": -2.1357,
+      "0.5": -2.1431,
+      "0.7": -2.1761,
+      "1.0": -2.3394
+     },
+     "n_train": 17193,
+     "n_test": 15373,
+     "n_affected": 7188,
+     "ll_full_mean": -2.0959,
+     "ll_merged_mean": -2.0905,
+     "L": -0.0055,
+     "label": "mod4_train23_test01"
+    }
+   ],
+   "perm": {
+    "nperm": 2000,
+    "perm_mean_L": -0.0003,
+    "perm_p5": -0.0027,
+    "perm_p95": 0.0016,
+    "perm_max": 0.0037,
+    "p_perm": 0.9995
+   },
+   "cuts": {
+    "currier": {
+     "?": {
+      "n_test_pairs": 2490,
+      "L": -0.0116
+     },
+     "A": {
+      "n_test_pairs": 9547,
+      "L": -0.0068
+     },
+     "B": {
+      "n_test_pairs": 20529,
+      "L": -0.0049
+     }
+    },
+    "position": {
+     "konec": {
+      "n_test_pairs": 4190,
+      "L": -0.0049
+     },
+     "stred": {
+      "n_test_pairs": 23987,
+      "L": -0.0062
+     },
+     "zacatek": {
+      "n_test_pairs": 4389,
+      "L": -0.0055
+     }
+    },
+    "paragraph": {
+     "jine": {
+      "n_test_pairs": 30800,
+      "L": -0.006
+     },
+     "zacatek_odstavce": {
+      "n_test_pairs": 1766,
+      "L": -0.0055
+     }
+    },
+    "section": {
+     "Astronomická": {
+      "n_test_pairs": 2288,
+      "L": -0.0128
+     },
+     "Biologická": {
+      "n_test_pairs": 5994,
+      "L": -0.0036
+     },
+     "Farmaceutická": {
+      "n_test_pairs": 3289,
+      "L": -0.004
+     },
+     "Herbal": {
+      "n_test_pairs": 9780,
+      "L": -0.0069
+     },
+     "Kosmologická": {
+      "n_test_pairs": 1625,
+      "L": -0.0093
+     },
+     "Recepty": {
+      "n_test_pairs": 9590,
+      "L": -0.0048
+     }
+    },
+    "ambiguity": {
+     "jednoznacne": {
+      "n_test_pairs": 4177,
+      "L": 0.0133
+     },
+     "nedotceno": {
+      "n_test_pairs": 17112,
+      "L": 0.0
+     },
+     "nejednoznacne": {
+      "n_test_pairs": 11277,
+      "L": -0.0221
+     }
+    },
+    "frequency": {
+     "casta": {
+      "n_test_pairs": 28101,
+      "L": -0.008
+     },
+     "vzacna": {
+      "n_test_pairs": 4465,
+      "L": 0.0074
+     }
+    },
+    "frequency_thresholds": {
+     "t1": 1,
+     "t2": 1
+    }
+   },
+   "parity_L_mean": -0.0066,
+   "parity_L_per_direction": [
+    -0.007,
+    -0.0063
+   ]
+  },
+  "M3_ch_sh": {
+   "merge": "M3_ch_sh",
+   "L_mean_mod4": -0.0004,
+   "L_per_direction": {
+    "mod4_train01_test23": -0.0003,
+    "mod4_train23_test01": -0.0006
+   },
+   "n_test_total": 32566,
+   "n_affected_total": 13580,
+   "lam_full": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "lam_merged": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "ll_full_mean": {
+    "mod4_train01_test23": -2.1198,
+    "mod4_train23_test01": -2.0959
+   },
+   "ll_merged_mean": {
+    "mod4_train01_test23": -2.1195,
+    "mod4_train23_test01": -2.0953
+   },
+   "bootstrap_ci_95": [
+    -0.0016,
+    0.0007
+   ],
+   "directions": [
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1558,
+      "0.05": -2.1432,
+      "0.1": -2.1352,
+      "0.2": -2.126,
+      "0.35": -2.1248,
+      "0.5": -2.1369,
+      "0.7": -2.1771,
+      "1.0": -2.3611
+     },
+     "lam_merged_details": {
+      "0.0": -2.1558,
+      "0.05": -2.1433,
+      "0.1": -2.1355,
+      "0.2": -2.1264,
+      "0.35": -2.1251,
+      "0.5": -2.1369,
+      "0.7": -2.176,
+      "1.0": -2.3541
+     },
+     "n_train": 15373,
+     "n_test": 17193,
+     "n_affected": 7164,
+     "ll_full_mean": -2.1198,
+     "ll_merged_mean": -2.1195,
+     "L": -0.0003,
+     "label": "mod4_train01_test23"
+    },
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1762,
+      "0.05": -2.1644,
+      "0.1": -2.156,
+      "0.2": -2.146,
+      "0.35": -2.1437,
+      "0.5": -2.1549,
+      "0.7": -2.1937,
+      "1.0": -2.3745
+     },
+     "lam_merged_details": {
+      "0.0": -2.1762,
+      "0.05": -2.164,
+      "0.1": -2.1553,
+      "0.2": -2.1444,
+      "0.35": -2.1409,
+      "0.5": -2.1506,
+      "0.7": -2.1872,
+      "1.0": -2.3609
+     },
+     "n_train": 17193,
+     "n_test": 15373,
+     "n_affected": 6416,
+     "ll_full_mean": -2.0959,
+     "ll_merged_mean": -2.0953,
+     "L": -0.0006,
+     "label": "mod4_train23_test01"
+    }
+   ],
+   "perm": {
+    "nperm": 2000,
+    "perm_mean_L": 0.0001,
+    "perm_p5": -0.0005,
+    "perm_p95": 0.0006,
+    "perm_max": 0.0041,
+    "p_perm": 0.9335
+   },
+   "cuts": {
+    "currier": {
+     "?": {
+      "n_test_pairs": 2490,
+      "L": 0.0018
+     },
+     "A": {
+      "n_test_pairs": 9547,
+      "L": 0.0003
+     },
+     "B": {
+      "n_test_pairs": 20529,
+      "L": -0.0011
+     }
+    },
+    "position": {
+     "konec": {
+      "n_test_pairs": 4190,
+      "L": 0.0006
+     },
+     "stred": {
+      "n_test_pairs": 23987,
+      "L": 0.0001
+     },
+     "zacatek": {
+      "n_test_pairs": 4389,
+      "L": -0.0046
+     }
+    },
+    "paragraph": {
+     "jine": {
+      "n_test_pairs": 30800,
+      "L": -0.0003
+     },
+     "zacatek_odstavce": {
+      "n_test_pairs": 1766,
+      "L": -0.0041
+     }
+    },
+    "section": {
+     "Astronomická": {
+      "n_test_pairs": 2288,
+      "L": 0.0018
+     },
+     "Biologická": {
+      "n_test_pairs": 5994,
+      "L": -0.0029
+     },
+     "Farmaceutická": {
+      "n_test_pairs": 3289,
+      "L": 0.0013
+     },
+     "Herbal": {
+      "n_test_pairs": 9780,
+      "L": 0.0007
+     },
+     "Kosmologická": {
+      "n_test_pairs": 1625,
+      "L": 0.0026
+     },
+     "Recepty": {
+      "n_test_pairs": 9590,
+      "L": -0.0019
+     }
+    },
+    "ambiguity": {
+     "nedotceno": {
+      "n_test_pairs": 18986,
+      "L": 0.0
+     },
+     "jednoznacne": {
+      "n_test_pairs": 4540,
+      "L": 0.0149
+     },
+     "nejednoznacne": {
+      "n_test_pairs": 9040,
+      "L": -0.0092
+     }
+    },
+    "frequency": {
+     "casta": {
+      "n_test_pairs": 28101,
+      "L": -0.0019
+     },
+     "vzacna": {
+      "n_test_pairs": 4465,
+      "L": 0.0085
+     }
+    },
+    "frequency_thresholds": {
+     "t1": 1,
+     "t2": 1
+    }
+   },
+   "parity_L_mean": -0.0008,
+   "parity_L_per_direction": [
+    -0.0014,
+    -0.0003
+   ]
+  },
+  "M4_spolecne": {
+   "merge": "M4_spolecne",
+   "L_mean_mod4": -0.0029,
+   "L_per_direction": {
+    "mod4_train01_test23": -0.0034,
+    "mod4_train23_test01": -0.0024
+   },
+   "n_test_total": 32566,
+   "n_affected_total": 29012,
+   "lam_full": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "lam_merged": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "ll_full_mean": {
+    "mod4_train01_test23": -2.1198,
+    "mod4_train23_test01": -2.0959
+   },
+   "ll_merged_mean": {
+    "mod4_train01_test23": -2.1164,
+    "mod4_train23_test01": -2.0936
+   },
+   "bootstrap_ci_95": [
+    -0.0054,
+    -0.0007
+   ],
+   "directions": [
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1558,
+      "0.05": -2.1432,
+      "0.1": -2.1352,
+      "0.2": -2.126,
+      "0.35": -2.1248,
+      "0.5": -2.1369,
+      "0.7": -2.1771,
+      "1.0": -2.3611
+     },
+     "lam_merged_details": {
+      "0.0": -2.1558,
+      "0.05": -2.1439,
+      "0.1": -2.1363,
+      "0.2": -2.127,
+      "0.35": -2.1245,
+      "0.5": -2.1343,
+      "0.7": -2.1693,
+      "1.0": -2.3343
+     },
+     "n_train": 15373,
+     "n_test": 17193,
+     "n_affected": 15383,
+     "ll_full_mean": -2.1198,
+     "ll_merged_mean": -2.1164,
+     "L": -0.0034,
+     "label": "mod4_train01_test23"
+    },
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1762,
+      "0.05": -2.1644,
+      "0.1": -2.156,
+      "0.2": -2.146,
+      "0.35": -2.1437,
+      "0.5": -2.1549,
+      "0.7": -2.1937,
+      "1.0": -2.3745
+     },
+     "lam_merged_details": {
+      "0.0": -2.1762,
+      "0.05": -2.1644,
+      "0.1": -2.1557,
+      "0.2": -2.1441,
+      "0.35": -2.1384,
+      "0.5": -2.1449,
+      "0.7": -2.1753,
+      "1.0": -2.3269
+     },
+     "n_train": 17193,
+     "n_test": 15373,
+     "n_affected": 13629,
+     "ll_full_mean": -2.0959,
+     "ll_merged_mean": -2.0936,
+     "L": -0.0024,
+     "label": "mod4_train23_test01"
+    }
+   ],
+   "perm": {
+    "nperm": 2000,
+    "perm_mean_L": -0.0005,
+    "perm_p5": -0.0029,
+    "perm_p95": 0.0017,
+    "perm_max": 0.0045,
+    "p_perm": 0.9475
+   },
+   "cuts": {
+    "currier": {
+     "?": {
+      "n_test_pairs": 2490,
+      "L": -0.0092
+     },
+     "A": {
+      "n_test_pairs": 9547,
+      "L": -0.0076
+     },
+     "B": {
+      "n_test_pairs": 20529,
+      "L": 0.0
+     }
+    },
+    "position": {
+     "konec": {
+      "n_test_pairs": 4190,
+      "L": 0.001
+     },
+     "stred": {
+      "n_test_pairs": 23987,
+      "L": -0.0025
+     },
+     "zacatek": {
+      "n_test_pairs": 4389,
+      "L": -0.0087
+     }
+    },
+    "paragraph": {
+     "jine": {
+      "n_test_pairs": 30800,
+      "L": -0.0027
+     },
+     "zacatek_odstavce": {
+      "n_test_pairs": 1766,
+      "L": -0.0073
+     }
+    },
+    "section": {
+     "Astronomická": {
+      "n_test_pairs": 2288,
+      "L": -0.0125
+     },
+     "Biologická": {
+      "n_test_pairs": 5994,
+      "L": -0.0037
+     },
+     "Farmaceutická": {
+      "n_test_pairs": 3289,
+      "L": 0.0002
+     },
+     "Herbal": {
+      "n_test_pairs": 9780,
+      "L": -0.0042
+     },
+     "Kosmologická": {
+      "n_test_pairs": 1625,
+      "L": 0.0051
+     },
+     "Recepty": {
+      "n_test_pairs": 9590,
+      "L": -0.0013
+     }
+    },
+    "ambiguity": {
+     "jednoznacne": {
+      "n_test_pairs": 6288,
+      "L": 0.0176
+     },
+     "nedotceno": {
+      "n_test_pairs": 3554,
+      "L": 0.0
+     },
+     "nejednoznacne": {
+      "n_test_pairs": 22724,
+      "L": -0.0091
+     }
+    },
+    "frequency": {
+     "casta": {
+      "n_test_pairs": 28101,
+      "L": -0.0067
+     },
+     "vzacna": {
+      "n_test_pairs": 4465,
+      "L": 0.0206
+     }
+    },
+    "frequency_thresholds": {
+     "t1": 1,
+     "t2": 1
+    }
+   },
+   "parity_L_mean": -0.003,
+   "parity_L_per_direction": [
+    -0.0032,
+    -0.0029
+   ]
+  },
+  "M5_in_iin": {
+   "merge": "M5_in_iin",
+   "L_mean_mod4": -0.0011,
+   "L_per_direction": {
+    "mod4_train01_test23": -0.0013,
+    "mod4_train23_test01": -0.0009
+   },
+   "n_test_total": 32566,
+   "n_affected_total": 5256,
+   "lam_full": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "lam_merged": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "ll_full_mean": {
+    "mod4_train01_test23": -2.1198,
+    "mod4_train23_test01": -2.0959
+   },
+   "ll_merged_mean": {
+    "mod4_train01_test23": -2.1185,
+    "mod4_train23_test01": -2.095
+   },
+   "bootstrap_ci_95": [
+    -0.0016,
+    -0.0006
+   ],
+   "directions": [
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1558,
+      "0.05": -2.1432,
+      "0.1": -2.1352,
+      "0.2": -2.126,
+      "0.35": -2.1248,
+      "0.5": -2.1369,
+      "0.7": -2.1771,
+      "1.0": -2.3611
+     },
+     "lam_merged_details": {
+      "0.0": -2.1558,
+      "0.05": -2.1431,
+      "0.1": -2.135,
+      "0.2": -2.1256,
+      "0.35": -2.124,
+      "0.5": -2.1356,
+      "0.7": -2.1749,
+      "1.0": -2.3576
+     },
+     "n_train": 15373,
+     "n_test": 17193,
+     "n_affected": 2845,
+     "ll_full_mean": -2.1198,
+     "ll_merged_mean": -2.1185,
+     "L": -0.0013,
+     "label": "mod4_train01_test23"
+    },
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1762,
+      "0.05": -2.1644,
+      "0.1": -2.156,
+      "0.2": -2.146,
+      "0.35": -2.1437,
+      "0.5": -2.1549,
+      "0.7": -2.1937,
+      "1.0": -2.3745
+     },
+     "lam_merged_details": {
+      "0.0": -2.1762,
+      "0.05": -2.164,
+      "0.1": -2.1552,
+      "0.2": -2.1443,
+      "0.35": -2.1407,
+      "0.5": -2.1503,
+      "0.7": -2.1867,
+      "1.0": -2.3612
+     },
+     "n_train": 17193,
+     "n_test": 15373,
+     "n_affected": 2411,
+     "ll_full_mean": -2.0959,
+     "ll_merged_mean": -2.095,
+     "L": -0.0009,
+     "label": "mod4_train23_test01"
+    }
+   ],
+   "perm": {
+    "nperm": 2000,
+    "perm_mean_L": 0.0001,
+    "perm_p5": -0.0002,
+    "perm_p95": 0.0006,
+    "perm_max": 0.0033,
+    "p_perm": 1.0
+   },
+   "cuts": {
+    "currier": {
+     "?": {
+      "n_test_pairs": 2490,
+      "L": -0.0001
+     },
+     "A": {
+      "n_test_pairs": 9547,
+      "L": -0.0005
+     },
+     "B": {
+      "n_test_pairs": 20529,
+      "L": -0.0015
+     }
+    },
+    "position": {
+     "konec": {
+      "n_test_pairs": 4190,
+      "L": -0.0018
+     },
+     "stred": {
+      "n_test_pairs": 23987,
+      "L": -0.0011
+     },
+     "zacatek": {
+      "n_test_pairs": 4389,
+      "L": -0.0004
+     }
+    },
+    "paragraph": {
+     "jine": {
+      "n_test_pairs": 30800,
+      "L": -0.0011
+     },
+     "zacatek_odstavce": {
+      "n_test_pairs": 1766,
+      "L": -0.0019
+     }
+    },
+    "section": {
+     "Astronomická": {
+      "n_test_pairs": 2288,
+      "L": -0.0001
+     },
+     "Biologická": {
+      "n_test_pairs": 5994,
+      "L": -0.002
+     },
+     "Farmaceutická": {
+      "n_test_pairs": 3289,
+      "L": -0.0009
+     },
+     "Herbal": {
+      "n_test_pairs": 9780,
+      "L": -0.0006
+     },
+     "Kosmologická": {
+      "n_test_pairs": 1625,
+      "L": 0.0007
+     },
+     "Recepty": {
+      "n_test_pairs": 9590,
+      "L": -0.0017
+     }
+    },
+    "ambiguity": {
+     "nedotceno": {
+      "n_test_pairs": 27310,
+      "L": 0.0
+     },
+     "nejednoznacne": {
+      "n_test_pairs": 4234,
+      "L": -0.0136
+     },
+     "jednoznacne": {
+      "n_test_pairs": 1022,
+      "L": 0.0203
+     }
+    },
+    "frequency": {
+     "casta": {
+      "n_test_pairs": 28101,
+      "L": -0.0017
+     },
+     "vzacna": {
+      "n_test_pairs": 4465,
+      "L": 0.0026
+     }
+    },
+    "frequency_thresholds": {
+     "t1": 1,
+     "t2": 1
+    },
+    "M5_affected_only": {
+     "dotcene_in_iin": {
+      "n_test_pairs": 5256,
+      "L": -0.007
+     }
+    }
+   },
+   "parity_L_mean": -0.0007,
+   "parity_L_per_direction": [
+    -0.0007,
+    -0.0007
+   ]
+  },
+  "M5b_in_iin_iiin": {
+   "merge": "M5b_in_iin_iiin",
+   "L_mean_mod4": -0.0013,
+   "L_per_direction": {
+    "mod4_train01_test23": -0.0015,
+    "mod4_train23_test01": -0.001
+   },
+   "n_test_total": 32566,
+   "n_affected_total": 5256,
+   "lam_full": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "lam_merged": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "ll_full_mean": {
+    "mod4_train01_test23": -2.1198,
+    "mod4_train23_test01": -2.0959
+   },
+   "ll_merged_mean": {
+    "mod4_train01_test23": -2.1183,
+    "mod4_train23_test01": -2.0949
+   },
+   "bootstrap_ci_95": [
+    -0.0018,
+    -0.0007
+   ],
+   "directions": [
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1558,
+      "0.05": -2.1432,
+      "0.1": -2.1352,
+      "0.2": -2.126,
+      "0.35": -2.1248,
+      "0.5": -2.1369,
+      "0.7": -2.1771,
+      "1.0": -2.3611
+     },
+     "lam_merged_details": {
+      "0.0": -2.1558,
+      "0.05": -2.143,
+      "0.1": -2.1349,
+      "0.2": -2.1253,
+      "0.35": -2.1235,
+      "0.5": -2.1349,
+      "0.7": -2.1739,
+      "1.0": -2.3559
+     },
+     "n_train": 15373,
+     "n_test": 17193,
+     "n_affected": 2845,
+     "ll_full_mean": -2.1198,
+     "ll_merged_mean": -2.1183,
+     "L": -0.0015,
+     "label": "mod4_train01_test23"
+    },
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1762,
+      "0.05": -2.1644,
+      "0.1": -2.156,
+      "0.2": -2.146,
+      "0.35": -2.1437,
+      "0.5": -2.1549,
+      "0.7": -2.1937,
+      "1.0": -2.3745
+     },
+     "lam_merged_details": {
+      "0.0": -2.1762,
+      "0.05": -2.164,
+      "0.1": -2.1552,
+      "0.2": -2.1442,
+      "0.35": -2.1404,
+      "0.5": -2.1499,
+      "0.7": -2.186,
+      "1.0": -2.3597
+     },
+     "n_train": 17193,
+     "n_test": 15373,
+     "n_affected": 2411,
+     "ll_full_mean": -2.0959,
+     "ll_merged_mean": -2.0949,
+     "L": -0.001,
+     "label": "mod4_train23_test01"
+    }
+   ],
+   "cuts": {
+    "currier": {
+     "?": {
+      "n_test_pairs": 2490,
+      "L": -0.0004
+     },
+     "A": {
+      "n_test_pairs": 9547,
+      "L": -0.0006
+     },
+     "B": {
+      "n_test_pairs": 20529,
+      "L": -0.0017
+     }
+    },
+    "position": {
+     "konec": {
+      "n_test_pairs": 4190,
+      "L": -0.002
+     },
+     "stred": {
+      "n_test_pairs": 23987,
+      "L": -0.0013
+     },
+     "zacatek": {
+      "n_test_pairs": 4389,
+      "L": -0.0004
+     }
+    },
+    "paragraph": {
+     "jine": {
+      "n_test_pairs": 30800,
+      "L": -0.0012
+     },
+     "zacatek_odstavce": {
+      "n_test_pairs": 1766,
+      "L": -0.0016
+     }
+    },
+    "section": {
+     "Astronomická": {
+      "n_test_pairs": 2288,
+      "L": -0.0004
+     },
+     "Biologická": {
+      "n_test_pairs": 5994,
+      "L": -0.0024
+     },
+     "Farmaceutická": {
+      "n_test_pairs": 3289,
+      "L": -0.0008
+     },
+     "Herbal": {
+      "n_test_pairs": 9780,
+      "L": -0.0007
+     },
+     "Kosmologická": {
+      "n_test_pairs": 1625,
+      "L": 0.0003
+     },
+     "Recepty": {
+      "n_test_pairs": 9590,
+      "L": -0.0017
+     }
+    },
+    "ambiguity": {
+     "nedotceno": {
+      "n_test_pairs": 27310,
+      "L": 0.0
+     },
+     "nejednoznacne": {
+      "n_test_pairs": 4362,
+      "L": -0.0145
+     },
+     "jednoznacne": {
+      "n_test_pairs": 894,
+      "L": 0.0247
+     }
+    },
+    "frequency": {
+     "casta": {
+      "n_test_pairs": 28101,
+      "L": -0.002
+     },
+     "vzacna": {
+      "n_test_pairs": 4465,
+      "L": 0.0031
+     }
+    },
+    "frequency_thresholds": {
+     "t1": 1,
+     "t2": 1
+    }
+   },
+   "parity_L_mean": -0.0009,
+   "parity_L_per_direction": [
+    -0.0009,
+    -0.0009
+   ]
+  },
+  "K1_a_o": {
+   "merge": "K1_a_o",
+   "L_mean_mod4": -0.0042,
+   "L_per_direction": {
+    "mod4_train01_test23": -0.0037,
+    "mod4_train23_test01": -0.0047
+   },
+   "n_test_total": 32566,
+   "n_affected_total": 25202,
+   "lam_full": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "lam_merged": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "ll_full_mean": {
+    "mod4_train01_test23": -2.1198,
+    "mod4_train23_test01": -2.0959
+   },
+   "ll_merged_mean": {
+    "mod4_train01_test23": -2.1162,
+    "mod4_train23_test01": -2.0913
+   },
+   "bootstrap_ci_95": [
+    -0.0056,
+    -0.0029
+   ],
+   "directions": [
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1558,
+      "0.05": -2.1432,
+      "0.1": -2.1352,
+      "0.2": -2.126,
+      "0.35": -2.1248,
+      "0.5": -2.1369,
+      "0.7": -2.1771,
+      "1.0": -2.3611
+     },
+     "lam_merged_details": {
+      "0.0": -2.1558,
+      "0.05": -2.1429,
+      "0.1": -2.1346,
+      "0.2": -2.1248,
+      "0.35": -2.1225,
+      "0.5": -2.1335,
+      "0.7": -2.1716,
+      "1.0": -2.3505
+     },
+     "n_train": 15373,
+     "n_test": 17193,
+     "n_affected": 13287,
+     "ll_full_mean": -2.1198,
+     "ll_merged_mean": -2.1162,
+     "L": -0.0037,
+     "label": "mod4_train01_test23"
+    },
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1762,
+      "0.05": -2.1644,
+      "0.1": -2.156,
+      "0.2": -2.146,
+      "0.35": -2.1437,
+      "0.5": -2.1549,
+      "0.7": -2.1937,
+      "1.0": -2.3745
+     },
+     "lam_merged_details": {
+      "0.0": -2.1762,
+      "0.05": -2.1642,
+      "0.1": -2.1557,
+      "0.2": -2.1452,
+      "0.35": -2.142,
+      "0.5": -2.1523,
+      "0.7": -2.1895,
+      "1.0": -2.3645
+     },
+     "n_train": 17193,
+     "n_test": 15373,
+     "n_affected": 11915,
+     "ll_full_mean": -2.0959,
+     "ll_merged_mean": -2.0913,
+     "L": -0.0047,
+     "label": "mod4_train23_test01"
+    }
+   ],
+   "cuts": {
+    "currier": {
+     "?": {
+      "n_test_pairs": 2490,
+      "L": -0.0037
+     },
+     "A": {
+      "n_test_pairs": 9547,
+      "L": -0.0037
+     },
+     "B": {
+      "n_test_pairs": 20529,
+      "L": -0.0044
+     }
+    },
+    "position": {
+     "konec": {
+      "n_test_pairs": 4190,
+      "L": -0.0058
+     },
+     "stred": {
+      "n_test_pairs": 23987,
+      "L": -0.0043
+     },
+     "zacatek": {
+      "n_test_pairs": 4389,
+      "L": -0.0017
+     }
+    },
+    "paragraph": {
+     "jine": {
+      "n_test_pairs": 30800,
+      "L": -0.0041
+     },
+     "zacatek_odstavce": {
+      "n_test_pairs": 1766,
+      "L": -0.0046
+     }
+    },
+    "section": {
+     "Astronomická": {
+      "n_test_pairs": 2288,
+      "L": -0.0044
+     },
+     "Biologická": {
+      "n_test_pairs": 5994,
+      "L": -0.0069
+     },
+     "Farmaceutická": {
+      "n_test_pairs": 3289,
+      "L": -0.0017
+     },
+     "Herbal": {
+      "n_test_pairs": 9780,
+      "L": -0.0047
+     },
+     "Kosmologická": {
+      "n_test_pairs": 1625,
+      "L": -0.0028
+     },
+     "Recepty": {
+      "n_test_pairs": 9590,
+      "L": -0.0029
+     }
+    },
+    "ambiguity": {
+     "jednoznacne": {
+      "n_test_pairs": 13247,
+      "L": 0.0026
+     },
+     "nejednoznacne": {
+      "n_test_pairs": 11955,
+      "L": -0.0141
+     },
+     "nedotceno": {
+      "n_test_pairs": 7364,
+      "L": 0.0
+     }
+    },
+    "frequency": {
+     "casta": {
+      "n_test_pairs": 28101,
+      "L": -0.0054
+     },
+     "vzacna": {
+      "n_test_pairs": 4465,
+      "L": 0.0041
+     }
+    },
+    "frequency_thresholds": {
+     "t1": 1,
+     "t2": 1
+    }
+   },
+   "parity_L_mean": -0.0032,
+   "parity_L_per_direction": [
+    -0.0027,
+    -0.0037
+   ]
+  },
+  "K2_d_p": {
+   "merge": "K2_d_p",
+   "L_mean_mod4": 0.0005,
+   "L_per_direction": {
+    "mod4_train01_test23": 0.0005,
+    "mod4_train23_test01": 0.0005
+   },
+   "n_test_total": 32566,
+   "n_affected_total": 11435,
+   "lam_full": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "lam_merged": {
+    "mod4_train01_test23": 0.35,
+    "mod4_train23_test01": 0.35
+   },
+   "ll_full_mean": {
+    "mod4_train01_test23": -2.1198,
+    "mod4_train23_test01": -2.0959
+   },
+   "ll_merged_mean": {
+    "mod4_train01_test23": -2.1203,
+    "mod4_train23_test01": -2.0964
+   },
+   "bootstrap_ci_95": [
+    0.0,
+    0.001
+   ],
+   "directions": [
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1558,
+      "0.05": -2.1432,
+      "0.1": -2.1352,
+      "0.2": -2.126,
+      "0.35": -2.1248,
+      "0.5": -2.1369,
+      "0.7": -2.1771,
+      "1.0": -2.3611
+     },
+     "lam_merged_details": {
+      "0.0": -2.1558,
+      "0.05": -2.1431,
+      "0.1": -2.135,
+      "0.2": -2.1256,
+      "0.35": -2.1242,
+      "0.5": -2.1362,
+      "0.7": -2.1762,
+      "1.0": -2.3601
+     },
+     "n_train": 15373,
+     "n_test": 17193,
+     "n_affected": 6064,
+     "ll_full_mean": -2.1198,
+     "ll_merged_mean": -2.1203,
+     "L": 0.0005,
+     "label": "mod4_train01_test23"
+    },
+    {
+     "lam_full": 0.35,
+     "lam_merged": 0.35,
+     "lam_full_details": {
+      "0.0": -2.1762,
+      "0.05": -2.1644,
+      "0.1": -2.156,
+      "0.2": -2.146,
+      "0.35": -2.1437,
+      "0.5": -2.1549,
+      "0.7": -2.1937,
+      "1.0": -2.3745
+     },
+     "lam_merged_details": {
+      "0.0": -2.1762,
+      "0.05": -2.1644,
+      "0.1": -2.156,
+      "0.2": -2.1459,
+      "0.35": -2.1437,
+      "0.5": -2.1549,
+      "0.7": -2.1941,
+      "1.0": -2.376
+     },
+     "n_train": 17193,
+     "n_test": 15373,
+     "n_affected": 5371,
+     "ll_full_mean": -2.0959,
+     "ll_merged_mean": -2.0964,
+     "L": 0.0005,
+     "label": "mod4_train23_test01"
+    }
+   ],
+   "cuts": {
+    "currier": {
+     "?": {
+      "n_test_pairs": 2490,
+      "L": 0.0022
+     },
+     "A": {
+      "n_test_pairs": 9547,
+      "L": 0.0009
+     },
+     "B": {
+      "n_test_pairs": 20529,
+      "L": 0.0001
+     }
+    },
+    "position": {
+     "konec": {
+      "n_test_pairs": 4190,
+      "L": 0.0014
+     },
+     "stred": {
+      "n_test_pairs": 23987,
+      "L": 0.0003
+     },
+     "zacatek": {
+      "n_test_pairs": 4389,
+      "L": 0.0007
+     }
+    },
+    "paragraph": {
+     "jine": {
+      "n_test_pairs": 30800,
+      "L": 0.0005
+     },
+     "zacatek_odstavce": {
+      "n_test_pairs": 1766,
+      "L": 0.0009
+     }
+    },
+    "section": {
+     "Astronomická": {
+      "n_test_pairs": 2288,
+      "L": 0.0018
+     },
+     "Biologická": {
+      "n_test_pairs": 5994,
+      "L": -0.001
+     },
+     "Farmaceutická": {
+      "n_test_pairs": 3289,
+      "L": 0.0004
+     },
+     "Herbal": {
+      "n_test_pairs": 9780,
+      "L": 0.0012
+     },
+     "Kosmologická": {
+      "n_test_pairs": 1625,
+      "L": -0.0006
+     },
+     "Recepty": {
+      "n_test_pairs": 9590,
+      "L": 0.0006
+     }
+    },
+    "ambiguity": {
+     "jednoznacne": {
+      "n_test_pairs": 8041,
+      "L": 0.0029
+     },
+     "nejednoznacne": {
+      "n_test_pairs": 3394,
+      "L": -0.0024
+     },
+     "nedotceno": {
+      "n_test_pairs": 21131,
+      "L": 0.0
+     }
+    },
+    "frequency": {
+     "casta": {
+      "n_test_pairs": 28101,
+      "L": 0.0001
+     },
+     "vzacna": {
+      "n_test_pairs": 4465,
+      "L": 0.003
+     }
+    },
+    "frequency_thresholds": {
+     "t1": 1,
+     "t2": 1
+    }
+   },
+   "parity_L_mean": 0.0003,
+   "parity_L_per_direction": [
+    0.0005,
+    0.0001
+   ]
+  }
+ },
+ "posthoc_unseen_breakdown": {
+  "note": "Dodatecna diagnostika (neni soucasti predem zapsanych rezu; verdikty nemeni). Rozklad testovacich dvojic podle toho, zda je X videne v treninku a zda je jeho sloucena forma videna v treninku.",
+  "data": {
+   "ZL3b": {
+    "M1_r_l": {
+     "X_nevidene_merged_nevidene": {
+      "n": 2381,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_nevidene_merged_videne": {
+      "n": 481,
+      "L": 0.1298,
+      "sum_d": 62.45
+     },
+     "X_videne_merged_jednoznacne": {
+      "n": 1443,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_videne_merged_nejednoznacne": {
+      "n": 9259,
+      "L": 0.0116,
+      "sum_d": 107.31
+     },
+     "nedotceno": {
+      "n": 19517,
+      "L": 0.0,
+      "sum_d": 0.0
+     }
+    },
+    "M2_k_t": {
+     "X_nevidene_merged_nevidene": {
+      "n": 2395,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_nevidene_merged_videne": {
+      "n": 558,
+      "L": 0.1256,
+      "sum_d": 70.07
+     },
+     "X_videne_merged_jednoznacne": {
+      "n": 1038,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_videne_merged_nejednoznacne": {
+      "n": 11228,
+      "L": -0.0221,
+      "sum_d": -247.94
+     },
+     "nedotceno": {
+      "n": 17862,
+      "L": 0.0,
+      "sum_d": 0.0
+     }
+    },
+    "M3_ch_sh": {
+     "X_nevidene_merged_nevidene": {
+      "n": 2439,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_nevidene_merged_videne": {
+      "n": 550,
+      "L": 0.1127,
+      "sum_d": 61.98
+     },
+     "X_videne_merged_jednoznacne": {
+      "n": 1406,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_videne_merged_nejednoznacne": {
+      "n": 9083,
+      "L": -0.0102,
+      "sum_d": -92.69
+     },
+     "nedotceno": {
+      "n": 19603,
+      "L": 0.0,
+      "sum_d": 0.0
+     }
+    },
+    "M4_spolecne": {
+     "X_nevidene_merged_nevidene": {
+      "n": 3632,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_nevidene_merged_videne": {
+      "n": 1486,
+      "L": 0.0968,
+      "sum_d": 143.77
+     },
+     "X_videne_merged_jednoznacne": {
+      "n": 1423,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_videne_merged_nejednoznacne": {
+      "n": 22409,
+      "L": -0.009,
+      "sum_d": -201.87
+     },
+     "nedotceno": {
+      "n": 4131,
+      "L": 0.0,
+      "sum_d": 0.0
+     }
+    },
+    "M5_in_iin": {
+     "X_nevidene_merged_nevidene": {
+      "n": 543,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_nevidene_merged_videne": {
+      "n": 92,
+      "L": 0.1521,
+      "sum_d": 13.99
+     },
+     "X_videne_merged_jednoznacne": {
+      "n": 359,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_videne_merged_nejednoznacne": {
+      "n": 4226,
+      "L": -0.0131,
+      "sum_d": -55.28
+     },
+     "nedotceno": {
+      "n": 27861,
+      "L": 0.0,
+      "sum_d": 0.0
+     }
+    }
+   },
+   "IT2a": {
+    "M1_r_l": {
+     "X_nevidene_merged_nevidene": {
+      "n": 2373,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_nevidene_merged_videne": {
+      "n": 480,
+      "L": 0.1353,
+      "sum_d": 64.92
+     },
+     "X_videne_merged_jednoznacne": {
+      "n": 1520,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_videne_merged_nejednoznacne": {
+      "n": 9234,
+      "L": 0.0062,
+      "sum_d": 57.1
+     },
+     "nedotceno": {
+      "n": 18959,
+      "L": 0.0,
+      "sum_d": 0.0
+     }
+    },
+    "M2_k_t": {
+     "X_nevidene_merged_nevidene": {
+      "n": 2558,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_nevidene_merged_videne": {
+      "n": 552,
+      "L": 0.1009,
+      "sum_d": 55.72
+     },
+     "X_videne_merged_jednoznacne": {
+      "n": 1067,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_videne_merged_nejednoznacne": {
+      "n": 11277,
+      "L": -0.0221,
+      "sum_d": -249.0
+     },
+     "nedotceno": {
+      "n": 17112,
+      "L": 0.0,
+      "sum_d": 0.0
+     }
+    },
+    "M3_ch_sh": {
+     "X_nevidene_merged_nevidene": {
+      "n": 2528,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_nevidene_merged_videne": {
+      "n": 539,
+      "L": 0.1291,
+      "sum_d": 69.6
+     },
+     "X_videne_merged_jednoznacne": {
+      "n": 1493,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_videne_merged_nejednoznacne": {
+      "n": 9020,
+      "L": -0.0095,
+      "sum_d": -85.45
+     },
+     "nedotceno": {
+      "n": 18986,
+      "L": 0.0,
+      "sum_d": 0.0
+     }
+    },
+    "M4_spolecne": {
+     "X_nevidene_merged_nevidene": {
+      "n": 3841,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_nevidene_merged_videne": {
+      "n": 1498,
+      "L": 0.0985,
+      "sum_d": 147.54
+     },
+     "X_videne_merged_jednoznacne": {
+      "n": 1464,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_videne_merged_nejednoznacne": {
+      "n": 22209,
+      "L": -0.0109,
+      "sum_d": -242.69
+     },
+     "nedotceno": {
+      "n": 3554,
+      "L": 0.0,
+      "sum_d": 0.0
+     }
+    },
+    "M5_in_iin": {
+     "X_nevidene_merged_nevidene": {
+      "n": 557,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_nevidene_merged_videne": {
+      "n": 104,
+      "L": 0.1996,
+      "sum_d": 20.75
+     },
+     "X_videne_merged_jednoznacne": {
+      "n": 361,
+      "L": 0.0,
+      "sum_d": 0.0
+     },
+     "X_videne_merged_nejednoznacne": {
+      "n": 4234,
+      "L": -0.0136,
+      "sum_d": -57.6
+     },
+     "nedotceno": {
+      "n": 27310,
+      "L": 0.0,
+      "sum_d": 0.0
+     }
+    }
+   }
+  }
+ }
+}

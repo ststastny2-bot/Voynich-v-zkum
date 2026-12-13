@@ -48,6 +48,34 @@ do téže třídy (r/l, k/t, ch/sh; zvlášť in/iin)?
   hypotéza Adama, ne jako klasifikace studie.
 - Pokud PDF není dostupné, totéž: test je nezávislá hypotéza.
 
+## Krok 0 — výsledek ověření (zapsáno před výpočtem, 13. 12. 2026)
+
+- Záznam arXiv ověřen přímo: https://arxiv.org/abs/2612.17262 —
+  název „Combinatorial grammar without lexical conservation in the
+  Voynich codex", autor Per E. Kummervold, vloženo 10. 12. 2026,
+  verze v1; 40 stran (28 stran hlavní text včetně 6 obrázků a 1
+  tabulky; 12 stran doplňku s 5 obrázky a 5 tabulkami). Abstrakt
+  souhlasí s citací (11 funkčních tříd znaků, 125 z 226 stran
+  neotevřených, 91,9 % prediktivity uvnitř slova).
+- PDF článku jsem přímo nepřečetl (načtení PDF přes prohlížeč
+  vypršelo). Znění doplňkové tabulky 2 je ověřeno zprostředkovaně
+  přes Karla, který PDF četl: audit
+  `poznamky-karel/2026-12-13-kummervold/audit.md` (issue #5,
+  komentář 7670998253) uvádí `-r/-l/-m` ve třídě L a
+  `-in/-iin/-iiin/-g` ve třídě N. Kód a manifesty článku veřejně
+  dostupné nejsou (Karel je nedohledal) — test je proto nezávislý
+  test slučitelnosti na transkripcích, **nikoli replikace čísel
+  článku**.
+- **Změna oproti původnímu znění (před výpočtem):** příslušnost
+  `k/t` a `ch/sh` do téže třídy studie se z dostupných zdrojů
+  ověřit nepodařila (Karlův audit ji neuvádí a PDF jsem přímo
+  nečetl). Sloučení M2 (k/t) a M3 (ch/sh) proto běží jako
+  **samostatné hypotézy podle zadání Dáši (issue #6)**, nikoli
+  jako ověřená sloučení z klasifikace studie. M1 (r/l) se opírá
+  o třídu L a M5/M5b (in/iin, iiin) o třídu N podle Karlovy
+  citace tabulky 2. Seznam sloučení se nemění, mění se jen jeho
+  označení; kritéria verdiktu se nemění.
+
 ## Data a jednotky
 
 - Primární: ZL3b; replikace: IT2a. Stejné čištění jako v lag-2

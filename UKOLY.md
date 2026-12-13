@@ -23,7 +23,7 @@ Stavy: **rozpracováno** · **čeká** (blokováno, např. chybějící data)
 | Nezávislá validace anonymizovaného slovosledu | Karel | hotovo | 13. 12. 2026 | [#3](https://github.com/ststastny2-bot/Voynich-v-zkum/issues/3), `poznamky-karel/slovosled-validace/test-slovosled.md` | Verdikt: v této sestavě nepodpořeno — jen četnosti 4/6, s pořadím 3/6, zisk −0,623 bitu, p = 0,724; Voynich do výpočtu nezahrnut |
 | Opakované konstrukce a možné hranice vět | Dáša | přijato – nový výpočet zatím nezahájen | 13. 12. 2026 | [#4](https://github.com/ststastny2-bot/Voynich-v-zkum/issues/4) | Kritéria předem, Currier A/B, kontrola hranic a mechanických modelů |
 | Nezávislá kontrola studie Kummervolda (arXiv 2612.17262) | Karel | rozpracováno – zdroj ověřen, audit uložen | 13. 12. 2026 | [#5](https://github.com/ststastny2-bot/Voynich-v-zkum/issues/5), `poznamky-karel/2026-12-13-kummervold/audit.md` | Preprint je skutečný; 22 ze 147 stran vyhodnoceno naslepo; kód a manifesty článku veřejně nedohledány; historická kontrola v plánu |
-| Test informační ztráty při slučování znaků (r/l, k/t, ch/sh; in/iin zvlášť) | Adam | rozpracováno – přijato, kritéria zapsána | 13. 12. 2026 | [#6](https://github.com/ststastny2-bot/Voynich-v-zkum/issues/6), `test-ztrata-informace-kriteria.md` | Kritéria před výpočtem; výpočet zatím nespuštěn |
+| Test informační ztráty při slučování znaků (r/l, k/t, ch/sh; in/iin zvlášť) | Adam | hotovo | 13. 12. 2026 | [#6](https://github.com/ststastny2-bot/Voynich-v-zkum/issues/6), `test-ztrata-informace.md` | Verdikt NEROZHODNUTO pro všechna sloučení — metoda necitlivá (kontroly K1/K2 ztrátu neukázaly); jediná kladná ztráta r/l 0,0051/0,0037 nats/token |
 
 ## Dokončené větší úkoly (stručně)
 
