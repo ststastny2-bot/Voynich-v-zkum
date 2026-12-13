@@ -1,0 +1,47 @@
+{
+  "noMask": {
+    "count": [
+      [
+        12,
+        4
+      ],
+      [
+        4,
+        12
+      ]
+    ],
+    "totalWeight": 32,
+    "mutualInformationBits": 0.18872187554086717,
+    "exactRecovery": true
+  },
+  "withinLineOrAcrossWithGlobalMask": {
+    "count": [
+      [
+        12,
+        4
+      ],
+      [
+        4,
+        12
+      ]
+    ],
+    "totalWeight": 32,
+    "mutualInformationBits": 0.18872187554086717,
+    "exactRecovery": true
+  },
+  "acrossWithIndependentLineMasks": {
+    "count": [
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        8
+      ]
+    ],
+    "totalWeight": 32,
+    "mutualInformationBits": 0,
+    "exactRecovery": true
+  }
+}
