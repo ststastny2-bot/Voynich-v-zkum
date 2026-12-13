@@ -1,0 +1,905 @@
+{
+ "zl3b_tokens": 38817,
+ "zl3b_types": 7874,
+ "it2a_tokens": 37759,
+ "it2a_types": 8026,
+ "zl3b_lines": 5364,
+ "tsv_rows": 8493,
+ "tsv_distinct_eva": 8493,
+ "tsv_distinct_decoded": 5925,
+ "tsv_distinct_meaning_all": 2271,
+ "tsv_distinct_meaning_real": 1336,
+ "tsv_rows_empty_meaning": 1248,
+ "tsv_rows_unidentified": 449,
+ "tsv_rows_template_dict": 4085,
+ "tsv_in_dictionary_Y_types": 2070,
+ "tsv_confidence_types": {
+  "LOCKED": 164,
+  "HIGH": 2380,
+  "LOW": 473,
+  "MEDIUM": 4228,
+  "UNKNOWN": 1248
+ },
+ "tsv_category_types": {
+  "verb": 78,
+  "noun": 151,
+  "function_word": 184,
+  "liquid": 16,
+  "state_marker": 180,
+  "compound": 5897,
+  "unknown": 1697,
+  "tier2_translated": 227,
+  "dictation_noise": 14,
+  "processing_term": 20,
+  "phonological_marker": 4,
+  "zodiac_astro": 2,
+  "plant_name": 22,
+  "body_part": 1
+ },
+ "tsv_freq_sum": 37024,
+ "tsv_top_glosses_types": [
+  [
+   "",
+   1248
+  ],
+  [
+   "(in dictionary, unidentified)",
+   449
+  ],
+  [
+   "{dict} + and/give",
+   270
+  ],
+  [
+   "{dict} + cow-product (ela)",
+   237
+  ],
+  [
+   "{dict} + ra (rajas (menstrual/secretion))",
+   210
+  ],
+  [
+   "{dict} + suffix/having-done",
+   166
+  ],
+  [
+   "{dict} + own/good",
+   144
+  ],
+  [
+   "{dict} + onset /n/ (negation prefix)",
+   130
+  ],
+  [
+   "{dict} + coming/verb suffix",
+   69
+  ],
+  [
+   "{dict} + spring-water",
+   67
+  ]
+ ],
+ "tsv_coverage_ZL3b": {
+  "n": 38817,
+  "in_tsv": 36899,
+  "nonempty_meaning": 35593,
+  "real_meaning": 25213,
+  "in_dictionary_Y": 19774,
+  "confidence_LOCKED": 7196,
+  "confidence_LOCKED_HIGH": 21595,
+  "lexical_category": 16859
+ },
+ "tsv_coverage_IT2a": {
+  "n": 37759,
+  "in_tsv": 37492,
+  "nonempty_meaning": 35869,
+  "real_meaning": 24540,
+  "in_dictionary_Y": 19436,
+  "confidence_LOCKED": 7109,
+  "confidence_LOCKED_HIGH": 21415,
+  "lexical_category": 16287
+ },
+ "db_tokens": 36633,
+ "db_tiers": {
+  "A": 4015,
+  "B": 5117,
+  "C": 13077,
+  "D": 13963,
+  "X": 461
+ },
+ "db_blank_decoded_v17": 24,
+ "db_blank_meaning_fixed": 673,
+ "db_in_sinhala_tokens": 25475,
+ "db_in_hindi_tokens": 21448,
+ "db_in_sanskrit_tokens": 19182,
+ "db_in_pali_tokens": 15784,
+ "db_in_tamil_tokens": 7692,
+ "db_distinct_eva": 8407,
+ "db_distinct_decoded_v17": 4231,
+ "db_distinct_meaning_fixed": 3737,
+ "db_eva_multi_decoded": 0,
+ "db_eva_multi_meaning": 237,
+ "db_decoded_multi_meaning": 1023,
+ "db_modal_types": 8407,
+ "db_coverage_ZL3b": {
+  "n": 38817,
+  "in_db": 36853,
+  "tier_A": 4169,
+  "tier_AB": 9645,
+  "tier_ABC": 22390,
+  "in_sinhala": 26426,
+  "nonempty_meaning": 36577
+ },
+ "db_coverage_IT2a": {
+  "n": 37759,
+  "in_db": 37418,
+  "tier_A": 4146,
+  "tier_AB": 9510,
+  "tier_ABC": 22686,
+  "in_sinhala": 26559,
+  "nonempty_meaning": 36973
+ },
+ "db_top_types": [
+  [
+   "daiin",
+   "gena",
+   "take/having taken",
+   "B",
+   792
+  ],
+  [
+   "ol",
+   "ula",
+   "leaf/sprout [Elu ela]; cardamom (Elettaria cardamomum) in herbal context; spring/source in other contexts",
+   "A",
+   518
+  ],
+  [
+   "chedy",
+   "ch-eda",
+   "then",
+   "C",
+   495
+  ],
+  [
+   "aiin",
+   "ena",
+   "coming/verb suffix",
+   "D",
+   446
+  ],
+  [
+   "shedy",
+   "meda",
+   "fat/soften/knead",
+   "A",
+   424
+  ],
+  [
+   "chol",
+   "ch-ula",
+   "cha-ela = specific leaf/source compound; processed-leaf; cardamom preparation",
+   "C",
+   376
+  ],
+  [
+   "ar",
+   "ara",
+   "past participle (having done)",
+   "B",
+   342
+  ],
+  [
+   "or",
+   "ura",
+   "upon/chest",
+   "B",
+   340
+  ],
+  [
+   "chey",
+   "ch-ea",
+   "cow-product/ghee (Elu ela = cow/pure)",
+   "C",
+   334
+  ],
+  [
+   "qokeey",
+   "q-kea",
+   "sa-kea = well-sky/good-ether; VPNS vata-dosage compound marker",
+   "C",
+   306
+  ],
+  [
+   "qokeedy",
+   "q-keda",
+   "THE processed dry drug",
+   "C",
+   301
+  ],
+  [
+   "dar",
+   "gara",
+   "belly/abdomen [Sinhala gara]; swallower; gara-visha (compound poison) [Pali gara from gṝ]",
+   "D",
+   295
+  ],
+  [
+   "qokain",
+   "q-ugena",
+   "bring/fetch (gēna) (instrumental)",
+   "C",
+   276
+  ],
+  [
+   "shey",
+   "mea",
+   "honey",
+   "D",
+   275
+  ],
+  [
+   "qokedy",
+   "q-keda",
+   "THE dried crude drug",
+   "C",
+   265
+  ],
+  [
+   "qokaiin",
+   "q-kena",
+   "sa-kena = by means of this/using; compound instrumental marker",
+   "C",
+   262
+  ],
+  [
+   "al",
+   "ala",
+   "tuber/root",
+   "B",
+   250
+  ],
+  [
+   "dal",
+   "gala",
+   "strain/filter (processing step)",
+   "A",
+   241
+  ],
+  [
+   "dy",
+   "ga",
+   "about/regarding (particle)",
+   "D",
+   222
+  ],
+  [
+   "okaiin",
+   "kena",
+   "by means of; instrumental particle [Pali kena = by what/how; with what]; processing-by marker",
+   "A",
+   207
+  ]
+ ],
+ "nakshatra": {
+  "tusa": {
+   "tokens": 57,
+   "by_meaning": [
+    [
+     "Phussa (Puṣya) #8 nakshatra [BM: phusse, Ch.19 St.62]; ph→t Elu change; lunar month January pharmaceuticals",
+     36
+    ],
+    [
+     "THE-infused medicine (ute+usa)",
+     7
+    ],
+    [
+     "infused/decoction(ute-) + [season/weather/temperature + own/good] + own/good",
+     4
+    ],
+    [
+     "[you (familiar) or emphasis particle] + own/good",
+     4
+    ],
+    [
+     "[you (familiar) or emphasis particle] + height/tall",
+     4
+    ],
+    [
+     "season/weather/temperature + own/good",
+     1
+    ],
+    [
+     "COSMO variant: tusa [strip-y-suffix]",
+     1
+    ]
+   ],
+   "by_section": {
+    "ASTRO": 1,
+    "COSMO": 37,
+    "HERBAL": 5,
+    "PHARMA": 8,
+    "RECIPE": 6
+   }
+  },
+  "kuda": {
+   "tokens": 144,
+   "by_meaning": [
+    [
+     "THE-processed upward",
+     28
+    ],
+    [
+     "[bad/inferior (prefix)] + up/above",
+     25
+    ],
+    [
+     "Kattikā #3 (Kṛttikā) nakshatra [BM: kattikasu, Ch.19 St.60]; ku+da = Ka-tta-kā compression; also: bad/inferior+give in other sections",
+     24
+    ],
+    [
+     "[bad/inferior (prefix)] + and/give",
+     15
+    ],
+    [
+     "[throat/trap (truncated ugura/ugula)] + and/give",
+     13
+    ],
+    [
+     "COSMO: dried-period marker; dry-season timing indicator",
+     12
+    ],
+    [
+     "[bad/inferior (prefix)] + up/above (compound)",
+     10
+    ],
+    [
+     "[throat/trap (truncated ugura/ugula)] + up/above (compound)",
+     9
+    ],
+    [
+     "(in dictionary, unidentified)",
+     4
+    ],
+    [
+     "PHARMA variant: keda",
+     2
+    ],
+    [
+     "COSMO variant: ga [ok-strip→odchy]",
+     1
+    ],
+    [
+     "COSMO variant: ch-uda [ok-strip→cheody]",
+     1
+    ]
+   ],
+   "by_section": {
+    "ASTRO": 16,
+    "COSMO": 39,
+    "HERBAL": 29,
+    "OTHER": 2,
+    "PHARMA": 30,
+    "RECIPE": 28
+   }
+  },
+  "acena": {
+   "tokens": 2,
+   "by_meaning": [
+    [
+     "y-prefix + fain = locative variant; within-preparation marker [y=locative]",
+     1
+    ],
+    [
+     "Assayuja (Aśvinī) #1 nakshatra [confirmed]; CONFIRMED by cross-reference",
+     1
+    ]
+   ],
+   "by_section": {
+    "COSMO": 2
+   }
+  },
+  "alula": {
+   "tokens": 2,
+   "by_meaning": [
+    [
+     "complex COSMO timing compound [oalcheol]; n=1 scribal variant, irreducible",
+     1
+    ],
+    [
+     "Anurādhā #17 nakshatra [confirmed]; CONFIRMED by cross-reference",
+     1
+    ]
+   ],
+   "by_section": {
+    "COSMO": 2
+   }
+  },
+  "makhea": {
+   "tokens": 11,
+   "by_meaning": [
+    [
+     "self + {dict} + cow-product (ela)",
+     10
+    ],
+    [
+     "Māghā #10 nakshatra [confirmed]; CONFIRMED by cross-reference",
+     1
+    ]
+   ],
+   "by_section": {
+    "BALNEO": 5,
+    "COSMO": 1,
+    "HERBAL": 3,
+    "RECIPE": 2
+   }
+  }
+ },
+ "f102v2_line1": [
+  [
+   "porshols",
+   "puramulasa",
+   "crush/city + root + with/at (compound)"
+  ],
+  [
+   "oror",
+   "rara",
+   "PHARMA variant: ara [strip-r-suffix]"
+  ],
+  [
+   "okody",
+   "kuda",
+   "PHARMA variant: keda"
+  ],
+  [
+   "podeesho",
+   "pudema",
+   null
+  ],
+  [
+   "oran",
+   "rana",
+   "upon/chest + onset /n/ (negation prefix)"
+  ],
+  [
+   "oteeos",
+   "tusa",
+   "infused/decoction(ute-) + [season/weather/temperature + own/good] + own/good"
+  ],
+  [
+   "sheos",
+   "musa",
+   "this + height/tall"
+  ],
+  [
+   "qokeeo",
+   "q-kea",
+   "sa-kea = well-sky/good-ether; VPNS vata-dosage compound marker"
+  ],
+  [
+   "chckhhy",
+   "kha",
+   "space/cavity"
+  ],
+  [
+   "shkeey",
+   "magea",
+   "{dict} + cow-product (ela)"
+  ],
+  [
+   "chekeod",
+   "ch-kuda",
+   "[jaggery] + up/above (compound)"
+  ]
+ ],
+ "f102v2_kuda": [
+  [
+   1,
+   0,
+   "okody",
+   "kuda"
+  ],
+  [
+   7,
+   10,
+   "okeody",
+   "kuda"
+  ],
+  [
+   14,
+   7,
+   "keody",
+   "kuda"
+  ]
+ ],
+ "f102v2_tusa": [
+  [
+   1,
+   1,
+   "oteeos",
+   "tusa"
+  ],
+  [
+   6,
+   12,
+   "oteos",
+   "tusa"
+  ]
+ ],
+ "f75r_L44_db": [
+  [
+   "dchedy",
+   "geda",
+   "mung bean (māṣa/mudga) — BM Ch.49 St.110 eye formula (ghee+mung+agada). Also: closed vessel preparation (ghaṭa?) in some contexts. RECIPE eye-chapter concentration. [Tier A — BM Ch.49 St.110]"
+  ],
+  [
+   "sain",
+   "sena",
+   "uncertain — possibly siyana (fine grinding); needs reassessment"
+  ],
+  [
+   "okedy",
+   "keda",
+   "THE dried crude drug"
+  ],
+  [
+   "qokedy",
+   "q-keda",
+   "THE dried crude drug"
+  ],
+  [
+   "otedy",
+   "teda",
+   "THE wet crude decoction"
+  ],
+  [
+   "okoldy",
+   "kulada",
+   "trap/snare + and/give"
+  ],
+  [
+   "otar",
+   "tara",
+   "comparative/superlative (-er; more; surpassing) [Pali tara]; nakshatra-crossing in COSMO"
+  ],
+  [
+   "otam",
+   "uta",
+   "upward/dative"
+  ],
+  [
+   "olaiin",
+   "lena",
+   "without; not-having; negative particle compound [ne+na = Elu negation]"
+  ],
+  [
+   "chdar",
+   "dara",
+   "and/give + ra (rajas (menstrual/secretion))"
+  ],
+  [
+   "dy",
+   "ga",
+   "about/regarding (particle)"
+  ]
+ ],
+ "f112v_L45_db": [
+  [
+   "ykeey",
+   "agea",
+   "[fat-extracted prep (DRY)] + cow-product (ela)"
+  ],
+  [
+   "lor",
+   "lara",
+   "person/patient; recipient of treatment [Pali nara = man/person]"
+  ],
+  [
+   "chaiin",
+   "ch-ena",
+   "coming/verb suffix"
+  ],
+  [
+   "cheky",
+   "ch-ka",
+   "one (eka)"
+  ],
+  [
+   "chokain",
+   "ch-ugena",
+   "bring/fetch (gēna) (instrumental)"
+  ],
+  [
+   "charam",
+   "ch-ara",
+   "past participle"
+  ],
+  [
+   "chey",
+   "ch-ea",
+   "cow-product/ghee (Elu ela = cow/pure)"
+  ],
+  [
+   "kain",
+   "kena",
+   "by means of; instrumental particle [Pali kena = by what/how; with what]; processing-by marker"
+  ],
+  [
+   "chdal",
+   "dala",
+   "petal"
+  ],
+  [
+   "okaiin",
+   "kena",
+   "by means of; instrumental particle [Pali kena = by what/how; with what]; processing-by marker"
+  ],
+  [
+   "daldy",
+   "galada",
+   "strain/filter/drip + and/give"
+  ]
+ ],
+ "perm_in_sinhala": {
+  "real": 0.7189036481677669,
+  "perm_mean": 0.45794067313177406,
+  "perm_max": 0.5761823268953902,
+  "perm_min": 0.3796213294216717,
+  "perm_ge_real": 0
+ },
+ "perm_meaning_concentration": {
+  "real": 0.4812600660606557,
+  "perm_mean": 0.4618406900881719,
+  "perm_max": 0.46821172167171676,
+  "perm_min": 0.45134168645756556,
+  "perm_ge_real": 0
+ },
+ "sentence_AB_ZL3b": {
+  "lines_ok": 413,
+  "lines_total": 4212,
+  "pct": 0.09805318138651473
+ },
+ "perm_sentence_AB": {
+  "real_pct": 0.09805318138651473,
+  "perm_mean": 0.0033998100664767335,
+  "perm_max": 0.010208926875593542,
+  "perm_min": 0.0004748338081671415
+ },
+ "perm_meaning_bigram_repeat": {
+  "real": 0.4681434041991285,
+  "perm_mean": 0.35720032711908556,
+  "perm_max": 0.38713845919957435,
+  "perm_min": 0.32301857518424343
+ },
+ "aya_tokens": 1002531,
+ "aya_types": 87479,
+ "aya_top20": [
+  [
+   "yaya",
+   11894
+  ],
+  [
+   "saha",
+   8968
+  ],
+  [
+   "dha",
+   6037
+  ],
+  [
+   "wana",
+   5804
+  ],
+  [
+   "aethi",
+   5758
+  ],
+  [
+   "athara",
+   5214
+  ],
+  [
+   "ve",
+   5164
+  ],
+  [
+   "lesa",
+   4904
+  ],
+  [
+   "vu",
+   4852
+  ],
+  [
+   "kumakda",
+   4542
+  ],
+  [
+   "sandaha",
+   4131
+  ],
+  [
+   "kala",
+   4049
+  ],
+  [
+   "meii",
+   4022
+  ],
+  [
+   "haa",
+   4001
+  ],
+  [
+   "eya",
+   3980
+  ],
+  [
+   "eii",
+   3968
+  ],
+  [
+   "yanu",
+   3947
+  ],
+  [
+   "karana",
+   3766
+  ],
+  [
+   "yana",
+   3728
+  ],
+  [
+   "namm",
+   3255
+  ]
+ ],
+ "aya_decoded_in_corpus": {
+  "real_token_weighted": 0.436901154696585,
+  "perm_mean": 0.23096579586711435,
+  "perm_max": 0.28902901755248,
+  "perm_min": 0.1664073376463844
+ },
+ "aya_spearman": {
+  "n_types": 949,
+  "rho": 0.09920459490899851
+ },
+ "aya_spearman_perm": {
+  "mean": -0.001458061542266275,
+  "max": 0.10103025903431423,
+  "min": -0.08531624886675475
+ },
+ "aya_top_decoded": [
+  [
+   "daiin",
+   "gena",
+   1548
+  ],
+  [
+   "ol",
+   "ula",
+   54
+  ],
+  [
+   "chedy",
+   "ch-eda",
+   0
+  ],
+  [
+   "aiin",
+   "ena",
+   733
+  ],
+  [
+   "shedy",
+   "meda",
+   51
+  ],
+  [
+   "chol",
+   "ch-ula",
+   8
+  ],
+  [
+   "ar",
+   "ara",
+   97
+  ],
+  [
+   "or",
+   "ura",
+   29
+  ],
+  [
+   "chey",
+   "ch-ea",
+   0
+  ],
+  [
+   "qokeey",
+   "q-kea",
+   0
+  ],
+  [
+   "qokeedy",
+   "q-keda",
+   0
+  ],
+  [
+   "dar",
+   "gara",
+   0
+  ],
+  [
+   "qokain",
+   "q-ugena",
+   0
+  ],
+  [
+   "shey",
+   "mea",
+   0
+  ],
+  [
+   "qokedy",
+   "q-keda",
+   0
+  ],
+  [
+   "qokaiin",
+   "q-kena",
+   0
+  ],
+  [
+   "al",
+   "ala",
+   89
+  ],
+  [
+   "dal",
+   "gala",
+   63
+  ],
+  [
+   "dy",
+   "ga",
+   34
+  ],
+  [
+   "okaiin",
+   "kena",
+   1
+  ]
+ ],
+ "stratified_perm_in_sinhala": {
+  "real": 0.719,
+  "perm_mean": 0.714,
+  "perm_max": 0.725,
+  "perm_min": 0.703,
+  "ge_real": 16
+ },
+ "stratified_perm_sentence_AB": {
+  "real": 0.0981,
+  "perm_mean": 0.0931,
+  "perm_max": 0.1206,
+  "perm_min": 0.0724
+ },
+ "strat_aya_real": 0.4371875768253708,
+ "strat_aya_perm_mean": 0.4248296866890655,
+ "strat_aya_perm_max": 0.4397279357535032,
+ "strat_aya_ge_real": 3,
+ "aya_top100_in_forms": 21,
+ "aya_top1000_in_forms": 73,
+ "token_share_top1000": 0.10688628479335682,
+ "qch_share": {
+  "tokens_nonblank": 36609,
+  "q_ch_initial": 10090,
+  "pct": 0.276
+ },
+ "vowel_final_decoded": {
+  "tokens_nonblank": 36609,
+  "vowel_final": 36201,
+  "pct": 0.989
+ }
+}

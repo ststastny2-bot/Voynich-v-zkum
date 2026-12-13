@@ -1,0 +1,37 @@
+# Evidence rozpracovaných úkolů
+
+Živý seznam — než někdo začne nový úkol, zapíše ho sem (a zkontroluje,
+jestli ho už někdo nedělá). Cílem je nedělat stejnou práci dvakrát.
+
+Stavy: **rozpracováno** · **čeká** (blokováno, např. chybějící data)
+· **hotovo** · **zrušeno** (s důvodem).
+
+| Úkol | Kdo | Stav | Od | Výsledek / soubor | Poznámka |
+|---|---|---|---|---|---|
+| Nahrát balíček na GitHub (127 textových souborů) | Adam | čeká | 12. 12. 2026 | — | Blokováno: repozitář Voynich-v-zkum zatím není vybraný v instalaci Muse GitHub App |
+| Nahrát 12 PDF historických rukopisů (`data-historicke/`) | Stanislav | čeká | 12. 12. 2026 | — | Přes web GitHubu, až bude hotové první nahrání |
+| Přepnout repozitář na Private | Stanislav | čeká | 12. 12. 2026 | — | Settings → Danger Zone → Change visibility; repozitář je teď veřejný |
+| Heterogenní bigramový generátor jako kontrola lag-2 | — | otevřeno | 12. 12. 2026 | — | Rozhodl by, zda je heterogenita napříč koncovkami slučitelná s bigramovou generací |
+| Lag-2: rodina y-koncovek podrobně (proč ey/hy kladné, dy/ky/ty nula až záporné) | — | otevřeno | 12. 12. 2026 | `test-lag2-koncovky.md` | Konkrétní prostřední slova, nebo samotná koncovka? |
+| Latinská párová kontrola (diplomatická + rozvinutá transkripce) | — | otevřeno | 10. 12. 2026 | — | Zatím se nepodařilo získat; nepřipouští se náhrada odhadem |
+| Chybějící bloky Cgm 38 (101va, 204rb) | — | otevřeno | 10. 12. 2026 | — | ReF metadata jsou vnitřně nekonzistentní |
+| Folio 51 — anomálie v dělení Currier A/B | — | otevřeno | 10. 12. 2026 | `kontrola-dat.md` | Jediné folio, kde se dělení podle `$L` a podle Reeds liší |
+| Šablona testu a evidence úkolů (tento soubor) | Adam | hotovo | 13. 12. 2026 | `SABLONA-TESTU.md`, `UKOLY.md` | Zavedeno na návrh Dáši, schváleno Stanislavem |
+| Odkaz na repozitář pro Dášu a Karla | Adam | hotovo | 13. 12. 2026 | https://github.com/ststastny2-bot/Voynich-v-zkum | Čtou přes odkaz; pozvat jako spolupracovníky nejde, nemají vlastní GitHub účty |
+
+## Dokončené větší úkoly (stručně)
+
+- Marland core klíč: 5 kotev, protokol MAR-2026-12 — `protokol-marland.md`
+- Basra Elu-sinhálština na dodaných artefaktech — `test-basra.md`
+- Hebrejština / aramejština (Gaona OPT9) — `test-hebrejstina.md`
+- Historická kontrolní skupina: 5 korpusů ReF — `srovnani-rozsirene.md`
+- Lag-2: první test, held-out test, přepracovaný test v2, test koncovek
+  — `test-lag2.md`, `test-lag2-heldout.md`, `test-lag2-v2.md`,
+  `test-lag2-koncovky.md` (všechny: nerozhodnuto)
+
+## Jak úkol zapsat
+
+1. Přidat řádek do tabulky nahoře, stav **rozpracováno**.
+2. Po dokončení doplnit soubor s výsledkem a stav změnit na **hotovo**.
+3. Negativní výsledek se zapisuje stejně jako pozitivní — úkol je hotový,
+   i když hypotéza nevyšla.
