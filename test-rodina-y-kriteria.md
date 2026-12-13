@@ -202,6 +202,15 @@ tato společná definice, sjednaná před výpočty:
   řádky, `$L` pro Currier A/B, sekce z folií). Žádné další
   čištění; nejisté mezery se nemění, jen se evidují
   v řezu 8.
+  - **Dodatek 13. 12. 2026 (před jakýmkoli výpočtem, na
+    základě Karlovy kontroly kódu v #8):** primární čištění
+    se mění — nečitelný slot (`{...}`, `[...]`) zůstane jako
+    neprůchozí bariéra, žádná trojice přes něj nevznikne,
+    a štítky se oddělí od prózy. Staré čištění z
+    `test_lag2_v2.py` zůstane jen jako srovnávací varianta.
+    Do výstupu se přidá počet trojic, které staré čištění
+    vytvoří přes vyřazený slot. Metrika E, kontrasty ani
+    prahy se tím nemění.
 - **Trojice:** tři po sobě jdoucí tokeny uvnitř téhož řádku;
   X2 = poslední dva znaky tokenu *i*; M = přesný token *i+1*;
   Y = první znak tokenu *i+2*. Brána M ≥ 20 v tréninku.
