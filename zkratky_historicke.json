@@ -1,0 +1,1762 @@
+{
+ "source": {
+  "shelfmark": "BSB Cgm 38",
+  "work": "Konrad von Megenberg, Buch der Natur",
+  "date": "c. 1350-1375",
+  "place": "Regensburg (?)",
+  "dipl_pdf": "https://linguistics.ruhr-uni-bochum.de/ref/pub/texts/F001_dipl.pdf",
+  "anno_pdf": "https://www.linguistics.rub.de/ref/pub/texts/F001_anno.pdf",
+  "folios_header_claim": "009ra,01-018ra,37; 101va,09-109ra,19; 204rb,15-209vb,17; ca. 17 100 WF",
+  "folios_actually_in_pdf": "009ra,01-013ra,41 (693 lines, 22 PDF pages); PDF konci na 013ra,41 uprostred deleneho slova ('Ma='), bloky 101va a 204rb v stazenem PDF nejsou. Rozsah v hlavicce PDF tedy neodpovida obsahu stazeneho souboru (overeno 10. 12. 2026, md5 dipl b56d2425cfca4ae216fc13d34af0c59e)."
+ },
+ "n_lines": 693,
+ "n_dipl_whitespace_tokens": 18402,
+ "n_anno_whitespace_tokens": 17799,
+ "n_units_aligned": 16801,
+ "n_pairs_within_line": 16108,
+ "joined_across_line": {
+  "marked": 489,
+  "unmarked_fragment": 110,
+  "examples": [
+   {
+    "ref": "009ra,01",
+    "dipl": "claid",
+    "anno": "claid",
+    "marked": false
+   },
+   {
+    "ref": "009ra,02",
+    "dipl": "verhādelt",
+    "anno": "verhandelt",
+    "marked": true
+   },
+   {
+    "ref": "009ra,03",
+    "dipl": "wādelt",
+    "anno": "wandelt",
+    "marked": false
+   },
+   {
+    "ref": "009ra,04",
+    "dipl": "durch",
+    "anno": "durch",
+    "marked": false
+   },
+   {
+    "ref": "009ra,06",
+    "dipl": "beſlozzen",
+    "anno": "beslozzen",
+    "marked": true
+   },
+   {
+    "ref": "009ra,07",
+    "dipl": "ſlozz",
+    "anno": "slozz",
+    "marked": true
+   },
+   {
+    "ref": "009ra,08",
+    "dipl": "ſluͤ zzel Chain",
+    "anno": "sluezzel Chain",
+    "marked": true
+   },
+   {
+    "ref": "009ra,09",
+    "dipl": "druͤ zzel",
+    "anno": "druezzel",
+    "marked": true
+   },
+   {
+    "ref": "009ra,10",
+    "dipl": "ſprach",
+    "anno": "sprach",
+    "marked": true
+   },
+   {
+    "ref": "009ra,11",
+    "dipl": "vˢhuͤ llet",
+    "anno": "verhuellet",
+    "marked": true
+   },
+   {
+    "ref": "009ra,12",
+    "dipl": "wunderleichew",
+    "anno": "wunderleichew",
+    "marked": true
+   },
+   {
+    "ref": "009ra,14",
+    "dipl": "Geluſt",
+    "anno": "Gelust",
+    "marked": true
+   },
+   {
+    "ref": "009ra,15",
+    "dipl": "mēſchen",
+    "anno": "menschen",
+    "marked": false
+   },
+   {
+    "ref": "009ra,16",
+    "dipl": "engel",
+    "anno": "engel",
+    "marked": false
+   },
+   {
+    "ref": "009ra,17",
+    "dipl": "menſch",
+    "anno": "mensch",
+    "marked": false
+   },
+   {
+    "ref": "009ra,18",
+    "dipl": "andern",
+    "anno": "andern",
+    "marked": true
+   },
+   {
+    "ref": "009ra,19",
+    "dipl": "dˢ mensch",
+    "anno": "der mensch",
+    "marked": true
+   },
+   {
+    "ref": "009ra,20",
+    "dipl": "chraͤutern",
+    "anno": "chraeutern",
+    "marked": true
+   },
+   {
+    "ref": "009ra,21",
+    "dipl": "geſmeíd",
+    "anno": "gesmeid",
+    "marked": true
+   },
+   {
+    "ref": "009ra,22",
+    "dipl": "dˢ menſch",
+    "anno": "der mensch",
+    "marked": true
+   },
+   {
+    "ref": "009ra,23",
+    "dipl": "haízzt",
+    "anno": "haizzt",
+    "marked": true
+   },
+   {
+    "ref": "009ra,24",
+    "dipl": "geſprochen",
+    "anno": "gesprochen",
+    "marked": true
+   },
+   {
+    "ref": "009ra,25",
+    "dipl": "gelidern",
+    "anno": "gelidern",
+    "marked": true
+   },
+   {
+    "ref": "009ra,26",
+    "dipl": "allˢmaiſt",
+    "anno": "allermaist",
+    "marked": true
+   },
+   {
+    "ref": "009ra,27",
+    "dipl": "nīdert",
+    "anno": "nindert",
+    "marked": true
+   },
+   {
+    "ref": "009ra,28",
+    "dipl": "druckt",
+    "anno": "druckt",
+    "marked": true
+   },
+   {
+    "ref": "009ra,29",
+    "dipl": "chindleín",
+    "anno": "chindlein",
+    "marked": true
+   },
+   {
+    "ref": "009ra,30",
+    "dipl": "hernach",
+    "anno": "hernach",
+    "marked": true
+   },
+   {
+    "ref": "009ra,31",
+    "dipl": "haizzt",
+    "anno": "haizzt",
+    "marked": true
+   },
+   {
+    "ref": "009ra,32",
+    "dipl": "vˢnūft",
+    "anno": "vernunft",
+    "marked": true
+   },
+   {
+    "ref": "009ra,33",
+    "dipl": "chreft",
+    "anno": "chreft",
+    "marked": true
+   },
+   {
+    "ref": "009ra,34",
+    "dipl": "antwuͤ rtend",
+    "anno": "antwuertend",
+    "marked": true
+   },
+   {
+    "ref": "009ra,35",
+    "dipl": "gehoͤ rd",
+    "anno": "gehoerd",
+    "marked": true
+   },
+   {
+    "ref": "009ra,36",
+    "dipl": "vˢſuͦ chenchraft",
+    "anno": "versuochen chraft",
+    "marked": true
+   },
+   {
+    "ref": "009ra,37",
+    "dipl": "ſchatzt",
+    "anno": "schatzt",
+    "marked": true
+   },
+   {
+    "ref": "009ra,38",
+    "dipl": "vorenphangen",
+    "anno": "vor enphangen",
+    "marked": true
+   },
+   {
+    "ref": "009ra,39",
+    "dipl": "wítzigev",
+    "anno": "witzigev",
+    "marked": true
+   },
+   {
+    "ref": "009ra,40",
+    "dipl": "getríuleich",
+    "anno": "getriuleich",
+    "marked": true
+   },
+   {
+    "ref": "009ra,41",
+    "dipl": "verlevſt",
+    "anno": "verlevst",
+    "marked": true
+   },
+   {
+    "ref": "009rb,01",
+    "dipl": "hert",
+    "anno": "hert",
+    "marked": true
+   }
+  ]
+ },
+ "abbrev_density": {
+  "units_with_abbrev_mark_narrow": 1160,
+  "pct": 0.06904350931492173,
+  "units_with_diphthong_mark": 942,
+  "pct_diph": 0.05606809118504851,
+  "mark_counts": {
+   "macron_vowel": 448,
+   "sup_s": 522,
+   "us_sign": 17,
+   "macron_comb": 198,
+   "sup_other": 34,
+   "sup_a": 6,
+   "per_sign": 2
+  }
+ },
+ "position_abbrev_density": {
+  "first": {
+   "n": 693,
+   "abbr_n": 29,
+   "abbr_pct": 0.04184704184704185
+  },
+  "last": {
+   "n": 693,
+   "abbr_n": 109,
+   "abbr_pct": 0.15728715728715728
+  },
+  "middle": {
+   "n": 15415,
+   "abbr_n": 1022,
+   "abbr_pct": 0.0662990593577684
+  }
+ },
+ "lines_ending_split_marked": 490,
+ "lines_total": 693,
+ "mi_end_start_dipl": {
+  "mi_nats": 0.06344925764430656,
+  "n": 16108,
+  "perm_mean": 0.015524981827035282,
+  "perm_sd": 0.001012680546855585,
+  "perm_max": 0.01995251499597794,
+  "perm_p95": 0.01708241964895317,
+  "ratio_vs_perm": 4.08691348893019
+ },
+ "mi_abbrflag_start_dipl": {
+  "mi_nats": 0.0017780565170500409,
+  "tvd_abbr_vs_full": 0.09107105653132748,
+  "n_abbr": 1051,
+  "n_full": 15057,
+  "perm": {
+   "mean": 0.0007607452086244344,
+   "sd": 0.0002122739555261124,
+   "max": 0.0014266960538225856,
+   "p95": 0.0011348858498717374
+  }
+ },
+ "mi_end_start_dipl_prev_abbr": {
+  "mi_nats": 0.22088216384822382,
+  "n": 1051,
+  "perm_mean": 0.15948308620670024
+ },
+ "mi_end_start_dipl_prev_full": {
+  "mi_nats": 0.06820271334447775,
+  "n": 15057,
+  "perm_mean": 0.016504880788421793
+ },
+ "mi_end_start_anno": {
+  "mi_nats": 0.06287901315444028,
+  "n": 16108,
+  "perm_mean": 0.015466595922845168,
+  "perm_sd": 0.0009853098501666098,
+  "perm_max": 0.018874348307802293,
+  "perm_p95": 0.017198450206470442,
+  "ratio_vs_perm": 4.065472031991467
+ },
+ "mi_abbrflag_start_anno": {
+  "mi_nats": 0.0017671682996194928,
+  "tvd_abbr_vs_full": 0.0910710565313275,
+  "n_abbr": 1051,
+  "n_full": 15057,
+  "perm": {
+   "mean": 0.0007582180430622238,
+   "sd": 0.00021226311635596945,
+   "max": 0.001421035180797335,
+   "p95": 0.0011469803506879315
+  }
+ },
+ "mi_end_start_anno_prev_abbr": {
+  "mi_nats": 0.17049804318224707,
+  "n": 1051,
+  "perm_mean": 0.12882911351442228
+ },
+ "mi_end_start_anno_prev_full": {
+  "mi_nats": 0.06702811295324862,
+  "n": 15057,
+  "perm_mean": 0.016476977049433565
+ },
+ "next_start_dist_dipl_prev_abbr": {
+  "d": 0.209,
+  "s": 0.138,
+  "v": 0.092,
+  "a": 0.087,
+  "i": 0.082,
+  "w": 0.06,
+  "h": 0.059,
+  "m": 0.041,
+  "e": 0.04,
+  "g": 0.027,
+  "t": 0.027,
+  "n": 0.027,
+  "c": 0.022,
+  "p": 0.021,
+  "l": 0.019,
+  "z": 0.014,
+  "f": 0.01,
+  "o": 0.01,
+  "r": 0.009,
+  "b": 0.005,
+  "j": 0.002,
+  "k": 0.001
+ },
+ "next_start_dist_dipl_prev_full": {
+  "d": 0.195,
+  "s": 0.107,
+  "v": 0.103,
+  "a": 0.087,
+  "i": 0.062,
+  "w": 0.053,
+  "g": 0.052,
+  "e": 0.051,
+  "m": 0.051,
+  "h": 0.05,
+  "n": 0.026,
+  "p": 0.025,
+  "l": 0.025,
+  "c": 0.024,
+  "z": 0.021,
+  "t": 0.016,
+  "f": 0.015,
+  "o": 0.012,
+  "r": 0.011,
+  "b": 0.008,
+  "j": 0.002,
+  "k": 0.002,
+  "y": 0.002,
+  "u": 0.001
+ },
+ "mi_by_position_dipl": {
+  "early": {
+   "mi_nats": 0.0754996266720581,
+   "n": 8566
+  },
+  "late": {
+   "mi_nats": 0.07987924378355347,
+   "n": 7542
+  }
+ },
+ "mi_by_position_anno": {
+  "early": {
+   "mi_nats": 0.07453117189073508,
+   "n": 8566
+  },
+  "late": {
+   "mi_nats": 0.07913591467768143,
+   "n": 7542
+  }
+ },
+ "top_prev_dipl": [
+  "vnd",
+  "daz",
+  "der",
+  "dem",
+  "iſt",
+  "den",
+  "von",
+  "ín",
+  "die",
+  "an"
+ ],
+ "mi_end_start_dipl_no_top10prev": {
+  "mi_nats": 0.055202761339049354,
+  "n": 12580,
+  "perm_mean": 0.019889746232647575
+ },
+ "mi_end_start_anno_no_top10prev": {
+  "mi_nats": 0.054225264348319514,
+  "n": 12580,
+  "perm_mean": 0.0198516465470799
+ },
+ "macron_pairs_top": [
+  {
+   "dipl": "vn̄",
+   "anno": "vnd",
+   "n": 80,
+   "refs": [
+    "009ra,23",
+    "009rb,13",
+    "009rb,18"
+   ]
+  },
+  {
+   "dipl": "dē",
+   "anno": "den",
+   "n": 29,
+   "refs": [
+    "009ra,31",
+    "009ra,34",
+    "009rb,41"
+   ]
+  },
+  {
+   "dipl": "wan̄",
+   "anno": "wan",
+   "n": 26,
+   "refs": [
+    "009va,10",
+    "009va,11",
+    "009va,13"
+   ]
+  },
+  {
+   "dipl": "ſtīm",
+   "anno": "stim",
+   "n": 26,
+   "refs": [
+    "009va,38",
+    "009va,40",
+    "010ra,14"
+   ]
+  },
+  {
+   "dipl": "wen̄",
+   "anno": "wen",
+   "n": 23,
+   "refs": [
+    "009rb,27",
+    "009va,19",
+    "009va,19"
+   ]
+  },
+  {
+   "dipl": "vō",
+   "anno": "von",
+   "n": 16,
+   "refs": [
+    "009va,08",
+    "010ra,05",
+    "010ra,07"
+   ]
+  },
+  {
+   "dipl": "wā",
+   "anno": "wan",
+   "n": 10,
+   "refs": [
+    "009rb,05",
+    "009rb,30",
+    "009vb,26"
+   ]
+  },
+  {
+   "dipl": "mā",
+   "anno": "man",
+   "n": 9,
+   "refs": [
+    "009ra,10",
+    "009rb,41",
+    "009va,19"
+   ]
+  },
+  {
+   "dipl": "dan̄",
+   "anno": "dan",
+   "n": 9,
+   "refs": [
+    "009ra,23",
+    "009vb,18",
+    "009vb,29"
+   ]
+  },
+  {
+   "dipl": "wēn",
+   "anno": "wen",
+   "n": 9,
+   "refs": [
+    "009rb,28",
+    "009rb,35",
+    "009rb,40"
+   ]
+  },
+  {
+   "dipl": "menſchē",
+   "anno": "menschen",
+   "n": 8,
+   "refs": [
+    "009rb,31",
+    "009va,11",
+    "009va,31"
+   ]
+  },
+  {
+   "dipl": "mēſchen",
+   "anno": "menschen",
+   "n": 7,
+   "refs": [
+    "009ra,15",
+    "009va,11",
+    "009va,35"
+   ]
+  },
+  {
+   "dipl": "den̄",
+   "anno": "den",
+   "n": 7,
+   "refs": [
+    "009va,05",
+    "009va,12",
+    "010rb,21"
+   ]
+  },
+  {
+   "dipl": "wān",
+   "anno": "wan",
+   "n": 6,
+   "refs": [
+    "009ra,34",
+    "010vb,02",
+    "012va,23"
+   ]
+  },
+  {
+   "dipl": "ſīt",
+   "anno": "sint",
+   "n": 4,
+   "refs": [
+    "010rb,23",
+    "010vb,04",
+    "012va,26"
+   ]
+  },
+  {
+   "dipl": "ſā",
+   "anno": "san",
+   "n": 4,
+   "refs": [
+    "011vb,19",
+    "012va,02",
+    "012va,37"
+   ]
+  },
+  {
+   "dipl": "zelateī",
+   "anno": "ze latein",
+   "n": 4,
+   "refs": [
+    "012rb,07",
+    "012va,23",
+    "012vb,11"
+   ]
+  },
+  {
+   "dipl": "vˢnūft",
+   "anno": "vernunft",
+   "n": 3,
+   "refs": [
+    "009ra,16",
+    "009ra,16",
+    "009ra,32"
+   ]
+  },
+  {
+   "dipl": "mēſch",
+   "anno": "mensch",
+   "n": 3,
+   "refs": [
+    "009rb,05",
+    "010rb,09",
+    "011rb,41"
+   ]
+  },
+  {
+   "dipl": "darv̄b",
+   "anno": "darvnb",
+   "n": 3,
+   "refs": [
+    "009rb,33",
+    "009vb,06",
+    "011ra,20"
+   ]
+  },
+  {
+   "dipl": "mannē",
+   "anno": "mannen",
+   "n": 3,
+   "refs": [
+    "009rb,38",
+    "009rb,38",
+    "009vb,08"
+   ]
+  },
+  {
+   "dipl": "habēt",
+   "anno": "habent",
+   "n": 3,
+   "refs": [
+    "009rb,41",
+    "011va,11",
+    "012vb,10"
+   ]
+  },
+  {
+   "dipl": "dēn",
+   "anno": "den",
+   "n": 3,
+   "refs": [
+    "009va,05",
+    "010va,01",
+    "010vb,14"
+   ]
+  },
+  {
+   "dipl": "augē",
+   "anno": "augen",
+   "n": 3,
+   "refs": [
+    "009va,11",
+    "009va,26",
+    "009va,26"
+   ]
+  },
+  {
+   "dipl": "aínē",
+   "anno": "ainen",
+   "n": 3,
+   "refs": [
+    "009va,35",
+    "010ra,21",
+    "010vb,31"
+   ]
+  },
+  {
+   "dipl": "ſtim̄",
+   "anno": "stim",
+   "n": 3,
+   "refs": [
+    "009va,37",
+    "012va,04",
+    "012va,04"
+   ]
+  },
+  {
+   "dipl": "einē",
+   "anno": "einen",
+   "n": 3,
+   "refs": [
+    "009va,40",
+    "010vb,38",
+    "011rb,36"
+   ]
+  },
+  {
+   "dipl": "gegē",
+   "anno": "gegen",
+   "n": 3,
+   "refs": [
+    "009vb,05",
+    "011rb,19",
+    "012vb,37"
+   ]
+  },
+  {
+   "dipl": "paînē",
+   "anno": "painen",
+   "n": 3,
+   "refs": [
+    "010rb,25",
+    "010va,31",
+    "010va,32"
+   ]
+  },
+  {
+   "dipl": "prūn",
+   "anno": "prun",
+   "n": 3,
+   "refs": [
+    "010vb,10",
+    "012rb,29",
+    "012va,05"
+   ]
+  }
+ ],
+ "sup_s_pairs_top": [
+  {
+   "dipl": "dˢ",
+   "anno": "der",
+   "n": 55,
+   "refs": [
+    "009rb,23",
+    "009rb,33",
+    "009va,09"
+   ]
+  },
+  {
+   "dipl": "andˢn",
+   "anno": "andern",
+   "n": 20,
+   "refs": [
+    "009va,14",
+    "009vb,20",
+    "009vb,29"
+   ]
+  },
+  {
+   "dipl": "hˢtz",
+   "anno": "hertz",
+   "n": 16,
+   "refs": [
+    "009rb,15",
+    "009rb,15",
+    "009rb,17"
+   ]
+  },
+  {
+   "dipl": "odˢ",
+   "anno": "oder",
+   "n": 16,
+   "refs": [
+    "009va,26",
+    "009va,35",
+    "009va,35"
+   ]
+  },
+  {
+   "dipl": "andˢ",
+   "anno": "ander",
+   "n": 14,
+   "refs": [
+    "009rb,18",
+    "010ra,02",
+    "010ra,11"
+   ]
+  },
+  {
+   "dipl": "wazzˢ",
+   "anno": "wazzer",
+   "n": 10,
+   "refs": [
+    "009rb,14",
+    "009rb,18",
+    "009vb,26"
+   ]
+  },
+  {
+   "dipl": "hˢtzen",
+   "anno": "hertzen",
+   "n": 10,
+   "refs": [
+    "009rb,15",
+    "010rb,21",
+    "010va,24"
+   ]
+  },
+  {
+   "dipl": "abˢ",
+   "anno": "aber",
+   "n": 10,
+   "refs": [
+    "010ra,11",
+    "010ra,35",
+    "010vb,03"
+   ]
+  },
+  {
+   "dipl": "groͤ zzˢ",
+   "anno": "groezzer",
+   "n": 6,
+   "refs": [
+    "009rb,30",
+    "009vb,08",
+    "010rb,21"
+   ]
+  },
+  {
+   "dipl": "nuͤ mmˢ",
+   "anno": "nuemmer",
+   "n": 6,
+   "refs": [
+    "009vb,05",
+    "010rb,13",
+    "011ra,04"
+   ]
+  },
+  {
+   "dipl": "allˢmaiſt",
+   "anno": "allermaist",
+   "n": 5,
+   "refs": [
+    "009ra,26",
+    "009vb,21",
+    "010rb,20"
+   ]
+  },
+  {
+   "dipl": "merwundˢ",
+   "anno": "merwunder",
+   "n": 5,
+   "refs": [
+    "010vb,31",
+    "011rb,40",
+    "011va,09"
+   ]
+  },
+  {
+   "dipl": "ſelbˢ",
+   "anno": "selber",
+   "n": 4,
+   "refs": [
+    "009va,05",
+    "011ra,05",
+    "011ra,05"
+   ]
+  },
+  {
+   "dipl": "vˢſten",
+   "anno": "versten",
+   "n": 4,
+   "refs": [
+    "009va,05",
+    "009va,35",
+    "010vb,03"
+   ]
+  },
+  {
+   "dipl": "vˢnūft",
+   "anno": "vernunft",
+   "n": 3,
+   "refs": [
+    "009ra,16",
+    "009ra,16",
+    "009ra,32"
+   ]
+  },
+  {
+   "dipl": "zvͦ dˢ",
+   "anno": "zvo der",
+   "n": 3,
+   "refs": [
+    "009rb,15",
+    "010ra,16",
+    "010ra,35"
+   ]
+  },
+  {
+   "dipl": "hˢ",
+   "anno": "her",
+   "n": 3,
+   "refs": [
+    "009va,35",
+    "010vb,13",
+    "012ra,09"
+   ]
+  },
+  {
+   "dipl": "vˢaínt",
+   "anno": "veraint",
+   "n": 3,
+   "refs": [
+    "010rb,12",
+    "010rb,25",
+    "010rb,27"
+   ]
+  },
+  {
+   "dipl": "waichˢ",
+   "anno": "waicher",
+   "n": 3,
+   "refs": [
+    "010rb,41",
+    "010vb,14",
+    "011vb,18"
+   ]
+  },
+  {
+   "dipl": "vˢaendert",
+   "anno": "veraendert",
+   "n": 3,
+   "refs": [
+    "010vb,33",
+    "010vb,33",
+    "011rb,19"
+   ]
+  }
+ ],
+ "n_single_single_units": 16521,
+ "macron_by_base_letter_and_added": {
+  "over_e:adds_n": 168,
+  "over_n:adds_d": 80,
+  "over_n:adds_NONE": 69,
+  "over_a:adds_n": 39,
+  "over_i:adds_NONE": 32,
+  "over_i:adds_n": 27,
+  "over_o:adds_n": 19,
+  "over_u:adds_n": 14,
+  "over_e:adds_NONE": 13,
+  "over_a:adds_NONE": 12,
+  "over_u:adds_NONE": 6,
+  "over_v:adds_n": 4,
+  "over_u:adds_ern": 3,
+  "over_e:adds_ern": 3,
+  "over_m:adds_NONE": 3,
+  "over_e:adds_rn": 2,
+  "over_e:adds_nn": 2,
+  "over_n:adds_e": 2,
+  "over_i:adds_en": 1,
+  "over_e:adds_vn": 1,
+  "over_i:adds_nn": 1,
+  "over_w:adds_n": 1,
+  "over_e:adds_en": 1,
+  "over_u:adds_nra": 1,
+  "over_o:adds_NONE": 1,
+  "over_t:adds_en": 1,
+  "over_v:adds_NONE": 1
+ },
+ "macron_examples": {
+  "e:adds_n": [
+   {
+    "dipl": "dingē",
+    "anno": "dingen",
+    "ref": "009ra,01"
+   },
+   {
+    "dipl": "gedenchē",
+    "anno": "gedenchen",
+    "ref": "009ra,09"
+   },
+   {
+    "dipl": "gemainē",
+    "anno": "gemainen",
+    "ref": "009ra,15"
+   }
+  ],
+  "a:adds_n": [
+   {
+    "dipl": "verhā=",
+    "anno": "verhan",
+    "ref": "009ra,02"
+   },
+   {
+    "dipl": "wā",
+    "anno": "wan",
+    "ref": "009ra,03"
+   },
+   {
+    "dipl": "mā",
+    "anno": "man",
+    "ref": "009ra,10"
+   }
+  ],
+  "u:adds_n": [
+   {
+    "dipl": "chūſt",
+    "anno": "chunst",
+    "ref": "009ra,04"
+   },
+   {
+    "dipl": "geleichnūg",
+    "anno": "geleichnung",
+    "ref": "009ra,31"
+   },
+   {
+    "dipl": "ſūnē",
+    "anno": "sunen",
+    "ref": "009rb,10"
+   }
+  ],
+  "e:adds_rn": [
+   {
+    "dipl": "vnuˢhawē",
+    "anno": "vnurhawen",
+    "ref": "009ra,05"
+   },
+   {
+    "dipl": "heˢtzē",
+    "anno": "hertzen",
+    "ref": "010vb,25"
+   }
+  ],
+  "i:adds_n": [
+   {
+    "dipl": "vī",
+    "anno": "vin",
+    "ref": "009ra,05"
+   },
+   {
+    "dipl": "nī=",
+    "anno": "nin",
+    "ref": "009ra,27"
+   },
+   {
+    "dipl": "enphīt",
+    "anno": "enphint",
+    "ref": "009rb,25"
+   }
+  ],
+  "u:adds_NONE": [
+   {
+    "dipl": "tūmer",
+    "anno": "tumer",
+    "ref": "009ra,10"
+   },
+   {
+    "dipl": "chrūmer",
+    "anno": "chrumer",
+    "ref": "010va,05"
+   },
+   {
+    "dipl": "prūn",
+    "anno": "prun",
+    "ref": "010vb,10"
+   }
+  ],
+  "u:adds_ern": [
+   {
+    "dipl": "vˢnūft",
+    "anno": "vernunft",
+    "ref": "009ra,16"
+   },
+   {
+    "dipl": "vˢnūft",
+    "anno": "vernunft",
+    "ref": "009ra,16"
+   },
+   {
+    "dipl": "vˢnū=",
+    "anno": "vernun",
+    "ref": "009ra,32"
+   }
+  ],
+  "n:adds_NONE": [
+   {
+    "dipl": "dan̄",
+    "anno": "dan",
+    "ref": "009ra,23"
+   },
+   {
+    "dipl": "wen̄",
+    "anno": "wen",
+    "ref": "009rb,27"
+   },
+   {
+    "dipl": "den̄",
+    "anno": "den",
+    "ref": "009va,05"
+   }
+  ],
+  "n:adds_d": [
+   {
+    "dipl": "vn̄",
+    "anno": "vnd",
+    "ref": "009ra,23"
+   },
+   {
+    "dipl": "vn̄",
+    "anno": "vnd",
+    "ref": "009rb,13"
+   },
+   {
+    "dipl": "vn̄",
+    "anno": "vnd",
+    "ref": "009rb,18"
+   }
+  ],
+  "a:adds_NONE": [
+   {
+    "dipl": "ſānet",
+    "anno": "sanet",
+    "ref": "009ra,31"
+   },
+   {
+    "dipl": "wān",
+    "anno": "wan",
+    "ref": "009ra,34"
+   },
+   {
+    "dipl": "dān",
+    "anno": "dan",
+    "ref": "009va,05"
+   }
+  ],
+  "i:adds_NONE": [
+   {
+    "dipl": "mīner",
+    "anno": "miner",
+    "ref": "009rb,21"
+   },
+   {
+    "dipl": "mīnent",
+    "anno": "minent",
+    "ref": "009va,22"
+   },
+   {
+    "dipl": "ſtīm",
+    "anno": "stim",
+    "ref": "009va,38"
+   }
+  ],
+  "e:adds_NONE": [
+   {
+    "dipl": "wēn",
+    "anno": "wen",
+    "ref": "009rb,28"
+   },
+   {
+    "dipl": "wēn",
+    "anno": "wen",
+    "ref": "009rb,35"
+   },
+   {
+    "dipl": "wēn",
+    "anno": "wen",
+    "ref": "009rb,40"
+   }
+  ],
+  "i:adds_en": [
+   {
+    "dipl": "haͤutleī",
+    "anno": "haeutlein",
+    "ref": "009rb,31"
+   }
+  ],
+  "v:adds_n": [
+   {
+    "dipl": "darv̄b",
+    "anno": "darvnb",
+    "ref": "009rb,33"
+   },
+   {
+    "dipl": "darv̄b",
+    "anno": "darvnb",
+    "ref": "009vb,06"
+   },
+   {
+    "dipl": "darv̄b",
+    "anno": "darvnb",
+    "ref": "011ra,20"
+   }
+  ],
+  "e:adds_ern": [
+   {
+    "dipl": "vͤbˢigē",
+    "anno": "vebrigen",
+    "ref": "009rb,37"
+   },
+   {
+    "dipl": "wˢdēt",
+    "anno": "werdent",
+    "ref": "009rb,39"
+   },
+   {
+    "dipl": "hˢtzē",
+    "anno": "hertzen",
+    "ref": "010vb,08"
+   }
+  ],
+  "o:adds_n": [
+   {
+    "dipl": "davō",
+    "anno": "davon",
+    "ref": "009rb,40"
+   },
+   {
+    "dipl": "vō",
+    "anno": "von",
+    "ref": "009va,08"
+   },
+   {
+    "dipl": "vō",
+    "anno": "von",
+    "ref": "010ra,05"
+   }
+  ],
+  "m:adds_NONE": [
+   {
+    "dipl": "ſtim̄",
+    "anno": "stim",
+    "ref": "009va,37"
+   },
+   {
+    "dipl": "ſtim̄",
+    "anno": "stim",
+    "ref": "012va,04"
+   },
+   {
+    "dipl": "ſtim̄",
+    "anno": "stim",
+    "ref": "012va,04"
+   }
+  ],
+  "e:adds_vn": [
+   {
+    "dipl": "schaͮffē",
+    "anno": "schavffen",
+    "ref": "009vb,29"
+   }
+  ],
+  "e:adds_nn": [
+   {
+    "dipl": "hīdē",
+    "anno": "hinden",
+    "ref": "010rb,06"
+   },
+   {
+    "dipl": "mēſchē",
+    "anno": "menschen",
+    "ref": "010rb,27"
+   }
+  ],
+  "i:adds_nn": [
+   {
+    "dipl": "hīdē",
+    "anno": "hinden",
+    "ref": "010rb,06"
+   }
+  ],
+  "w:adds_n": [
+   {
+    "dipl": "w̄chen",
+    "anno": "wnchen",
+    "ref": "010rb,27"
+   }
+  ],
+  "e:adds_en": [
+   {
+    "dipl": "machēt",
+    "anno": "macheent",
+    "ref": "011rb,01"
+   }
+  ],
+  "u:adds_nra": [
+   {
+    "dipl": "meriūchfᵃwen",
+    "anno": "meriunchfrawen",
+    "ref": "011va,21"
+   }
+  ],
+  "n:adds_e": [
+   {
+    "dipl": "Vn̄",
+    "anno": "Ven",
+    "ref": "012rb,36"
+   },
+   {
+    "dipl": "Vn̄",
+    "anno": "Ven",
+    "ref": "013ra,15"
+   }
+  ],
+  "o:adds_NONE": [
+   {
+    "dipl": "wōn",
+    "anno": "won",
+    "ref": "012va,10"
+   }
+  ],
+  "t:adds_en": [
+   {
+    "dipl": "nit̄",
+    "anno": "niten",
+    "ref": "012vb,19"
+   }
+  ],
+  "v:adds_NONE": [
+   {
+    "dipl": "crv̄m",
+    "anno": "crvm",
+    "ref": "012vb,34"
+   }
+  ]
+ },
+ "sup_s_added": {
+  "er": 332,
+  "eer": 7,
+  "ern": 6,
+  "e": 5,
+  "r": 3,
+  "erer": 3,
+  "rn": 2,
+  "re": 1,
+  "erv": 1,
+  "ereer": 1
+ },
+ "sup_s_examples": {
+  "er": [
+   {
+    "dipl": "engadischˢ",
+    "anno": "engadischer",
+    "ref": "009ra,03"
+   },
+   {
+    "dipl": "werldˢ",
+    "anno": "werlder",
+    "ref": "009ra,23"
+   },
+   {
+    "dipl": "allˢ=",
+    "anno": "aller",
+    "ref": "009ra,26"
+   }
+  ],
+  "rn": [
+   {
+    "dipl": "vnuˢhawē",
+    "anno": "vnurhawen",
+    "ref": "009ra,05"
+   },
+   {
+    "dipl": "heˢtzē",
+    "anno": "hertzen",
+    "ref": "010vb,25"
+   }
+  ],
+  "r": [
+   {
+    "dipl": "vnuˢschetet",
+    "anno": "vnurschetet",
+    "ref": "009ra,06"
+   },
+   {
+    "dipl": "grozzˢev",
+    "anno": "grozzrev",
+    "ref": "010vb,19"
+   },
+   {
+    "dipl": "laˢut",
+    "anno": "larut",
+    "ref": "012rb,31"
+   }
+  ],
+  "ern": [
+   {
+    "dipl": "vˢnūft",
+    "anno": "vernunft",
+    "ref": "009ra,16"
+   },
+   {
+    "dipl": "vˢnūft",
+    "anno": "vernunft",
+    "ref": "009ra,16"
+   },
+   {
+    "dipl": "vˢnū=",
+    "anno": "vernun",
+    "ref": "009ra,32"
+   }
+  ],
+  "eer": [
+   {
+    "dipl": "vͤbˢ",
+    "anno": "veber",
+    "ref": "009rb,15"
+   },
+   {
+    "dipl": "raͤuhˢ",
+    "anno": "raeuher",
+    "ref": "009va,31"
+   },
+   {
+    "dipl": "maͤzzigˢ",
+    "anno": "maezziger",
+    "ref": "009vb,15"
+   }
+  ],
+  "re": [
+   {
+    "dipl": "vˢen=",
+    "anno": "veren",
+    "ref": "009rb,27"
+   }
+  ],
+  "erv": [
+   {
+    "dipl": "andˢſwaͮ",
+    "anno": "anderswav",
+    "ref": "009va,05"
+   }
+  ],
+  "e": [
+   {
+    "dipl": "wˢrch",
+    "anno": "werch",
+    "ref": "009va,07"
+   },
+   {
+    "dipl": "hˢrtz",
+    "anno": "hertz",
+    "ref": "010vb,11"
+   },
+   {
+    "dipl": "andˢr",
+    "anno": "ander",
+    "ref": "010vb,15"
+   }
+  ],
+  "ereer": [
+   {
+    "dipl": "vˢaͤndˢt",
+    "anno": "veraendert",
+    "ref": "009vb,36"
+   }
+  ],
+  "erer": [
+   {
+    "dipl": "hˢwidˢ",
+    "anno": "herwider",
+    "ref": "010rb,10"
+   },
+   {
+    "dipl": "hˢtˢ",
+    "anno": "herter",
+    "ref": "010va,01"
+   },
+   {
+    "dipl": "hˢtˢ",
+    "anno": "herter",
+    "ref": "010va,08"
+   }
+  ]
+ },
+ "macron_over_final_n": [
+  {
+   "dipl": "vn̄",
+   "anno": "vnd",
+   "n": 80
+  },
+  {
+   "dipl": "wan̄",
+   "anno": "wan",
+   "n": 26
+  },
+  {
+   "dipl": "wen̄",
+   "anno": "wen",
+   "n": 23
+  },
+  {
+   "dipl": "dan̄",
+   "anno": "dan",
+   "n": 9
+  },
+  {
+   "dipl": "den̄",
+   "anno": "den",
+   "n": 7
+  },
+  {
+   "dipl": "Vn̄",
+   "anno": "Ven",
+   "n": 2
+  },
+  {
+   "dipl": "Wan̄",
+   "anno": "Wan",
+   "n": 1
+  },
+  {
+   "dipl": "chain̄",
+   "anno": "chain",
+   "n": 1
+  },
+  {
+   "dipl": "darin̄",
+   "anno": "darin",
+   "n": 1
+  },
+  {
+   "dipl": "aigen̄",
+   "anno": "aigen",
+   "n": 1
+  }
+ ],
+ "voynich_comparison": {
+  "source": "karel_rl.json (ZL3b, same-line, all endings -> first letter)",
+  "mi_all_endings_B": 0.1721,
+  "mi_all_endings_A": 0.1076,
+  "mi_all_endings_ALL": 0.1315,
+  "mi_rl_only_B": 0.08658761416980872,
+  "note": "Voynich MI je bez permutační baseline pro all-endings v karel_rl.json; porovnání je proto orientační, ne test rovnosti."
+ },
+ "us_sign_examples": [
+  {
+   "dipl": "Jeronimꝰ",
+   "anno": "Jeronimus",
+   "ref": "009ra,13"
+  },
+  {
+   "dipl": "ambroſiꝰ",
+   "anno": "ambrosius",
+   "ref": "009vb,24"
+  },
+  {
+   "dipl": "Plînîꝰ",
+   "anno": "Plinius",
+   "ref": "009vb,29"
+  },
+  {
+   "dipl": "Gallieꝰ",
+   "anno": "Gallieus",
+   "ref": "010rb,29"
+  },
+  {
+   "dipl": "Plînîꝰ",
+   "anno": "Plinius",
+   "ref": "010rb,36"
+  },
+  {
+   "dipl": "Plíniꝰ",
+   "anno": "Plinius",
+   "ref": "010vb,08"
+  },
+  {
+   "dipl": "Plíníꝰ",
+   "anno": "Plinius",
+   "ref": "010vb,20"
+  },
+  {
+   "dipl": "pliniꝰ",
+   "anno": "plinius",
+   "ref": "011ra,32"
+  },
+  {
+   "dipl": "adeliꝰ",
+   "anno": "adelius",
+   "ref": "011va,14"
+  },
+  {
+   "dipl": "Adeliꝰ",
+   "anno": "Adelius",
+   "ref": "011va,25"
+  },
+  {
+   "dipl": "yſidorꝰ",
+   "anno": "ysidorus",
+   "ref": "011va,34"
+  },
+  {
+   "dipl": "baſiliꝰ",
+   "anno": "basilius",
+   "ref": "011vb,39"
+  },
+  {
+   "dipl": "Yſidorꝰ",
+   "anno": "Ysidorus",
+   "ref": "012rb,05"
+  },
+  {
+   "dipl": "adeliꝰ",
+   "anno": "adelius",
+   "ref": "012rb,15"
+  },
+  {
+   "dipl": "Jacobꝰ",
+   "anno": "Jacobus",
+   "ref": "012rb,30"
+  },
+  {
+   "dipl": "Auguſtínꝰ",
+   "anno": "Augustinus",
+   "ref": "012va,10"
+  },
+  {
+   "dipl": "Galíenꝰ",
+   "anno": "Galienus",
+   "ref": "013ra,38"
+  }
+ ],
+ "us_sign_n": 17,
+ "per_sign_examples": [
+  {
+   "dipl": "purꝑvar",
+   "anno": "purpervar",
+   "ref": "010va,24"
+  },
+  {
+   "dipl": "ꝑſide",
+   "anno": "perside",
+   "ref": "012va,10"
+  }
+ ],
+ "per_sign_n": 2,
+ "abbrev_forms_with_multiple_expansions": {
+  "n_forms": 1,
+  "examples": {
+   "vndˢſchaiden": [
+    "vnder schaiden",
+    "vnderschaiden"
+   ]
+  }
+ },
+ "most_common_abbrev_units": [
+  {
+   "dipl": "vn̄",
+   "anno": "vnd",
+   "n": 80
+  },
+  {
+   "dipl": "dˢ",
+   "anno": "der",
+   "n": 55
+  },
+  {
+   "dipl": "dē",
+   "anno": "den",
+   "n": 29
+  },
+  {
+   "dipl": "wan̄",
+   "anno": "wan",
+   "n": 26
+  },
+  {
+   "dipl": "ſtīm",
+   "anno": "stim",
+   "n": 26
+  },
+  {
+   "dipl": "wen̄",
+   "anno": "wen",
+   "n": 23
+  },
+  {
+   "dipl": "andˢn",
+   "anno": "andern",
+   "n": 20
+  },
+  {
+   "dipl": "hˢtz",
+   "anno": "hertz",
+   "n": 16
+  },
+  {
+   "dipl": "vō",
+   "anno": "von",
+   "n": 16
+  },
+  {
+   "dipl": "odˢ",
+   "anno": "oder",
+   "n": 16
+  },
+  {
+   "dipl": "andˢ",
+   "anno": "ander",
+   "n": 14
+  },
+  {
+   "dipl": "wā",
+   "anno": "wan",
+   "n": 10
+  },
+  {
+   "dipl": "wazzˢ",
+   "anno": "wazzer",
+   "n": 10
+  },
+  {
+   "dipl": "hˢtzen",
+   "anno": "hertzen",
+   "n": 10
+  },
+  {
+   "dipl": "abˢ",
+   "anno": "aber",
+   "n": 10
+  },
+  {
+   "dipl": "mā",
+   "anno": "man",
+   "n": 9
+  },
+  {
+   "dipl": "dan̄",
+   "anno": "dan",
+   "n": 9
+  },
+  {
+   "dipl": "wēn",
+   "anno": "wen",
+   "n": 9
+  },
+  {
+   "dipl": "menſchē",
+   "anno": "menschen",
+   "n": 8
+  },
+  {
+   "dipl": "mēſchen",
+   "anno": "menschen",
+   "n": 7
+  }
+ ]
+}

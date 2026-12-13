@@ -1,0 +1,111 @@
+Nezavisly italsky slovnik: 60404 slov
+Pozitivni kontrola (Wikipedia IT): 2057 tokenu
+
+== POZITIVNI KONTROLA (skutecna italstina) ==
+{'n': 2057, 'cov_lex': 0.721, 'cov_marland': 0.144, 'func_rate': 0.269, 'repeated_bigram': 0.218, 'top': [('e', 85), ('di', 62), ('la', 48), ('piante', 37), ('il', 36), ('in', 36), ('a', 26), ('della', 25), ('per', 24), ('che', 24), ('delle', 20), ('l', 17)]}
+  prvnich 200 tokenu: {'n': 200, 'cov_lex': 0.825, 'cov_marland': 0.17, 'func_rate': 0.36, 'repeated_bigram': 0.045, 'top': [('e', 11), ('di', 7), ('il', 7), ('piante', 6), ('in', 6), ('a', 5), ('la', 4), ('per', 4), ('che', 4), ('l', 3), ('da', 3), ('c', 3)]}
+
+== f34r (ZL3b) n=149 radku=15 ==
+  pokryti nezavisly slovnik: 0.134  Marland slovnik: 0.329  funkcni slova: 0.06
+  opakovane bigramy: 0.0  (zamichano: 0.0)
+  vety-podobne radky (>=50% slov v nezav. slovniku): 0/15 = 0.0
+  TOP dekodovano: [('oe', 9), ('pea', 5), ('doe', 4), ('toele', 4), ('one', 4), ('pele', 4), ('lo', 4), ('loe', 3), ('l', 3), ('pdoe', 3), ('done', 3), ('quaoe', 3)]
+    EVA: pcheoepchy olar yl yfody okedody shod ololdy dar ytey
+    DEC: ? loe se ? noedlle pld lolele doe ste
+    EVA: ytar sheody o lam octhedy otedy chdain oltey kchy ty
+    DEC: stoe pelle l ? ? toele pdoe lote acca ta
+    EVA: qotedy chyty chdaly dar chd otedy qotol okedy dody ody kam
+    DEC: qutele psta pdoe doe pd toele qutle noele dlle lle ?
+    EVA: ytedy daiin chey aiin shy chckhy oltchedy otedy dam checthy
+    DEC: stele done pe one pa ? lotccele toele ? ?
+    EVA: qoteedy shedy shedy ol okes ar ykeed l chedy otey okaiin
+    DEC: quteele pele pele lo noel oe saeed e pele toe none
+
+== f99r (ZL3b) n=194 radku=52 ==
+  pokryti nezavisly slovnik: 0.108  Marland slovnik: 0.33  funkcni slova: 0.036
+  opakovane bigramy: 0.036  (zamichano: 0.012)
+  vety-podobne radky (>=50% slov v nezav. slovniku): 4/52 = 0.077
+  TOP dekodovano: [('noele', 9), ('done', 8), ('ple', 7), ('pele', 5), ('noee', 5), ('oe', 4), ('gole', 4), ('goe', 4), ('e', 4), ('nole', 3), ('doe', 3), ('lone', 3)]
+    EVA: okaradag
+    DEC: ?
+    EVA: okar y
+    DEC: noe ?
+    EVA: darar
+    DEC: doroe
+    EVA: oky
+    DEC: no
+    EVA: salo
+    DEC: loel
+
+== f78r (ZL3b) n=295 radku=47 ==
+  pokryti nezavisly slovnik: 0.146  Marland slovnik: 0.366  funkcni slova: 0.088
+  opakovane bigramy: 0.108  (zamichano: 0.096)
+  vety-podobne radky (>=50% slov v nezav. slovniku): 3/47 = 0.064
+  TOP dekodovano: [('pele', 18), ('quaele', 15), ('quaoe', 13), ('le', 12), ('lo', 12), ('doe', 9), ('toe', 7), ('aele', 7), ('done', 7), ('quaeele', 6), ('dle', 5), ('noe', 5)]
+    EVA: okchdldlo
+    DEC: noccdedel
+    EVA: okchdy
+    DEC: noccle
+    EVA: tshedor shedy qopchedy qokedy dy qokol oky
+    DEC: deedle pele ? quaele le quale no
+    EVA: qokeedy qokedy shedy tchedy otar olkedy dam
+    DEC: quaeele quaele pele deele toe loaele ?
+    EVA: qckhedy cheky dol chedy qokedy qokain olkedy
+    DEC: ? pea dle pele quaele quaoe loaele
+
+== f68r (ZL3b) n=251 radku=90 ==
+  pokryti nezavisly slovnik: 0.104  Marland slovnik: 0.219  funkcni slova: 0.016
+  opakovane bigramy: 0.0  (zamichano: 0.009)
+  vety-podobne radky (>=50% slov v nezav. slovniku): 7/90 = 0.078
+  TOP dekodovano: [('pele', 6), ('noccle', 4), ('ple', 4), ('nole', 4), ('noe', 4), ('l', 4), ('done', 4), ('tole', 3), ('pe', 3), ('dele', 3), ('no', 3), ('pelle', 3)]
+    EVA: shokchy chteey choteey cphol cheor opcheeol otor choctheeey okchoal
+    DEC: placca ptee pltee vole pele ? tole ? noccloe
+    EVA: tochso otchl qokeeedy cheey cheeteey yteody chpor cheokorchey chod
+    DEC: tlccll tocce quaeeele pee peetee stelle ? pelalrcce pld
+    EVA: ykor shey qocheey chokal okeey ror eckhear daram
+    DEC: sale pe quccee plaoe noee rle ? ?
+    EVA: dchor okaiiin
+    DEC: dele nonne
+    EVA: yky
+    DEC: sa
+
+== f101r (ZL3b) n=226 radku=10 ==
+  pokryti nezavisly slovnik: 0.173  Marland slovnik: 0.451  funkcni slova: 0.106
+  opakovane bigramy: 0.058  (zamichano: 0.087)
+  vety-podobne radky (>=50% slov v nezav. slovniku): 0/10 = 0.0
+  TOP dekodovano: [('pele', 12), ('done', 12), ('lo', 10), ('ple', 10), ('pe', 9), ('le', 9), ('noele', 8), ('l', 6), ('dle', 6), ('one', 5), ('peele', 4), ('doe', 4)]
+    EVA: pcheol sheol ol shey qockhol shor yteol sheockhey qpol chear s aiin oleeey qkeey chopcheey checkhey cpheocthy ykchy cheey chekeey dal chey
+    DEC: peele pele lo pe ? ple stele ? ? peoe l one loeee ? ? ? ? sacca pee peaee doe pe
+    EVA: dol chokeey chkey cthey okalchol kol o keey r or ol okol ol olchey qok chal okey qokeol kar shey teol or oiiin chol daiin
+    DEC: dle plaee pae coe noeccle ale l aee e le lo nole lo locce qua poe noe quaele aoe pe tele le lnnne ple done
+    EVA: oleol okeor r sheol qokol shey dol shey okeey ctheey yteeoldy kchol ol sheody or ol sheor qotoiir otol sheey s sheo tchey ol dar am
+    DEC: loele noele e pele quale pe dle pe noee coee steelele accle lo pelle le lo pele qutlnne tole pee l pel dee lo doe ?
+    EVA: ycheeo or sheeol daiin sheeol okeol ctheol keeo qockheol daiin shy chol okeeor dy chkchol dateody okeol dairin okeey okeey dairin
+    DEC: scceel le peele done peele noele coele aeel ? done pa ple noeele le paccle dotelle noele dorne noee noee dorne
+    EVA: daiin ctheol cheol okor or aiin cheol cho keeodchey okol okeol dor chol ch r aiin oteol or aiin ol chey oteeod sheol okeol chosaiin sheam
+    DEC: done coele pele nole le one pele pl aeeldcce nole noele dle ple p e one toele le one lo pe toeeld pele noele pllone ?
+
+== f72r (ZL3b) n=379 radku=84 ==
+  pokryti nezavisly slovnik: 0.087  Marland slovnik: 0.272  funkcni slova: 0.021
+  opakovane bigramy: 0.085  (zamichano: 0.037)
+  vety-podobne radky (>=50% slov v nezav. slovniku): 5/84 = 0.06
+  TOP dekodovano: [('oe', 20), ('toe', 13), ('one', 12), ('pele', 10), ('l', 10), ('tone', 7), ('noe', 7), ('toee', 6), ('ple', 6), ('lone', 6), ('none', 5), ('noee', 5)]
+    EVA: oteeo cthey chlol cheol olcheor al oteey chedal oteedy okeodaly chol chokeol okaiir okeedy sheoltey cheor aiin ydal okochey sho okalshey shol chalaiin chekeol kol otos ar aiin otam otam chotam sal okeo dar ar aal dar okeeas aiin oteey okaiin
+    DEC: toeel coe pele pele loccele oe toee pedoe toeele noeldoe ple plaele none noeele pelete pele one sdoe nolcce pl ? ple poeone peaele ale toll oe one ? ? ? loe noel doe oe ooe doe noeeol one toee none
+    EVA: oshoddy
+    DEC: ?
+    EVA: chdaiirdainy
+    DEC: pdonrdoe
+    EVA: oaiin ar ary
+    DEC: lone oe ora
+    EVA: okalam
+    DEC: ?
+
+== CELY KORPUS ZL3b ==
+{'n': 38817, 'decoded': 33341, 'cov_lex': 0.107, 'cov_marland': 0.313, 'func_rate': 0.049, 'repeated_bigram': 0.469, 'top': [('pele', 1406), ('ple', 1106), ('doe', 936), ('oe', 917), ('done', 880), ('pe', 721), ('le', 674), ('quaoe', 674), ('lo', 638), ('toe', 596), ('l', 557), ('noe', 552)]}
+Nahodny klic f34r: pokryti nezav. slovnik prumer 0.140 max 0.201; funkcni slova prumer 0.049 (realny klic: lex 0.134, func 0.06)
+Nahodny klic f101r: pokryti nezav. slovnik prumer 0.150 max 0.261; funkcni slova prumer 0.070 (realny klic: lex 0.173, func 0.106)
+
+Pozitivni kontrola: vety-podobne 'radky' (7 slov): 246/294 = 0.837
+
+Ulozeno: vety_ZL3b.json
