@@ -1,0 +1,877 @@
+{
+ "seed": 42,
+ "sources": {
+  "aramejstina": "Sefaria API Daniel 2-7 + Ezdras 4-7 + Targum Onkelos Genesis 1-50 (biblicka/targumska aramejstina)",
+  "hebrejstina": "Sefaria API Genesis 1-50",
+  "arabstina": "AlQuranCloud API quran-uthmani (6236 versu)",
+  "italstina": "italian_60000.txt (60444 slov)",
+  "nemcina": "Cgm 38 diplomaticky text (F001_dipl.txt)"
+ },
+ "voynich_counts": {
+  "ZL3b": {
+   "tokens": 38286,
+   "lines": 5451
+  },
+  "IT2a": {
+   "tokens": 37759,
+   "lines": 5440
+  }
+ },
+ "lexicons": {
+  "aramejstina": {
+   "size": 74,
+   "acbr": 0.10150891632373114,
+   "forms_sample": [
+    "AbA",
+    "Abn",
+    "Aby",
+    "Ahy",
+    "AmA",
+    "Amh",
+    "Amr",
+    "Amy",
+    "AnA",
+    "Anh",
+    "Ans",
+    "ApA",
+    "Aph",
+    "Apy",
+    "Arm",
+    "Ary",
+    "Asb",
+    "Asr",
+    "Asy",
+    "bAr"
+   ]
+  },
+  "hebrejstina": {
+   "size": 39,
+   "acbr": 0.053497942386831275,
+   "forms_sample": [
+    "Aby",
+    "Ahs",
+    "Anh",
+    "ApA",
+    "Apy",
+    "Asp",
+    "bhs",
+    "bmn",
+    "bnh",
+    "bnn",
+    "bsp",
+    "hsA",
+    "hsb",
+    "hsn",
+    "mhA",
+    "mhb",
+    "mhn",
+    "mhs",
+    "mnh",
+    "msA"
+   ]
+  },
+  "arabstina": {
+   "size": 111,
+   "acbr": 0.1522633744855967,
+   "forms_sample": [
+    "Aby",
+    "Ahb",
+    "Ahm",
+    "Ahs",
+    "AmA",
+    "Amm",
+    "Amn",
+    "Amr",
+    "AnA",
+    "Anh",
+    "Any",
+    "Apy",
+    "Arm",
+    "Ary",
+    "Asb",
+    "Asr",
+    "Ass",
+    "Ayh",
+    "Ayn",
+    "bAn"
+   ]
+  },
+  "italstina": {
+   "size": 126,
+   "acbr": 0.1728395061728395,
+   "forms_sample": [
+    "bbb",
+    "bbm",
+    "bbn",
+    "bbr",
+    "bmb",
+    "bnn",
+    "bnr",
+    "brb",
+    "brm",
+    "brn",
+    "brr",
+    "brs",
+    "bsm",
+    "bsn",
+    "bsr",
+    "bss",
+    "hnn",
+    "mbr",
+    "mmm",
+    "mmn"
+   ]
+  },
+  "nemcina": {
+   "size": 48,
+   "acbr": 0.06584362139917696,
+   "forms_sample": [
+    "bbr",
+    "bbs",
+    "bhn",
+    "bnm",
+    "bnp",
+    "bns",
+    "brn",
+    "brs",
+    "hbn",
+    "hbr",
+    "hhn",
+    "hhs",
+    "hmn",
+    "hrb",
+    "hrn",
+    "hrs",
+    "mbr",
+    "mmn",
+    "mnn",
+    "mns"
+   ]
+  }
+ },
+ "T1_OPT9_W3": {
+  "ZL3b": {
+   "glyph_RTL": {
+    "n_evaluable": 16357,
+    "n_tokens": 38286,
+    "aramejstina": {
+     "hits": 5132,
+     "rate": 0.31374946506083023,
+     "acbr": 0.10150891632373114,
+     "enrichment": 3.0908562166127735,
+     "hits_even_folia": 2717,
+     "n_even": 8622,
+     "hits_odd_folia": 2415,
+     "n_odd": 7735
+    },
+    "hebrejstina": {
+     "hits": 178,
+     "rate": 0.010882191110839396,
+     "acbr": 0.053497942386831275,
+     "enrichment": 0.20341326461030565,
+     "hits_even_folia": 97,
+     "n_even": 8622,
+     "hits_odd_folia": 81,
+     "n_odd": 7735
+    },
+    "arabstina": {
+     "hits": 6886,
+     "rate": 0.4209818426361802,
+     "acbr": 0.1522633744855967,
+     "enrichment": 2.764826696232211,
+     "hits_even_folia": 3572,
+     "n_even": 8622,
+     "hits_odd_folia": 3314,
+     "n_odd": 7735
+    },
+    "italstina": {
+     "hits": 1460,
+     "rate": 0.08925842147092988,
+     "acbr": 0.1728395061728395,
+     "enrichment": 0.5164237242246658,
+     "hits_even_folia": 723,
+     "n_even": 8622,
+     "hits_odd_folia": 737,
+     "n_odd": 7735
+    },
+    "nemcina": {
+     "hits": 1914,
+     "rate": 0.11701412239408204,
+     "acbr": 0.06584362139917696,
+     "enrichment": 1.7771519838601209,
+     "hits_even_folia": 978,
+     "n_even": 8622,
+     "hits_odd_folia": 936,
+     "n_odd": 7735
+    },
+    "null_random_bijection": {
+     "mean": 0.1009663141162805,
+     "p99": 0.32787247050192575,
+     "max": 0.4556459008375619,
+     "p_value": 0.013
+    },
+    "null_random_lexicon": {
+     "mean": 0.1043616188787675,
+     "p99": 0.28234517332029097,
+     "max": 0.4281958794399951,
+     "p_value": 0.004
+    },
+    "named_roots": {
+     "bnA": 2056,
+     "mnA": 349,
+     "AnA": 453,
+     "Amn": 411,
+     "myA": 218,
+     "byA": 1063,
+     "bbA": 25,
+     "ArA": 59,
+     "mmn": 925,
+     "nAy": 14,
+     "Asr": 0,
+     "Abh": 67,
+     "Amh": 43,
+     "msh": 0
+    }
+   },
+   "glyph_LTR": {
+    "n_evaluable": 16357,
+    "n_tokens": 38286,
+    "aramejstina": {
+     "hits": 1986,
+     "rate": 0.12141590756251146,
+     "acbr": 0.10150891632373114,
+     "enrichment": 1.196110765041498,
+     "hits_even_folia": 1044,
+     "n_even": 8622,
+     "hits_odd_folia": 942,
+     "n_odd": 7735
+    },
+    "hebrejstina": {
+     "hits": 429,
+     "rate": 0.026227303295225286,
+     "acbr": 0.053497942386831275,
+     "enrichment": 0.4902488231338265,
+     "hits_even_folia": 237,
+     "n_even": 8622,
+     "hits_odd_folia": 192,
+     "n_odd": 7735
+    },
+    "arabstina": {
+     "hits": 2648,
+     "rate": 0.16188787675001529,
+     "acbr": 0.1522633744855967,
+     "enrichment": 1.0632095689257761,
+     "hits_even_folia": 1402,
+     "n_even": 8622,
+     "hits_odd_folia": 1246,
+     "n_odd": 7735
+    },
+    "italstina": {
+     "hits": 933,
+     "rate": 0.05703979947423122,
+     "acbr": 0.1728395061728395,
+     "enrichment": 0.3300159826723378,
+     "hits_even_folia": 444,
+     "n_even": 8622,
+     "hits_odd_folia": 489,
+     "n_odd": 7735
+    },
+    "nemcina": {
+     "hits": 140,
+     "rate": 0.008559026716390536,
+     "acbr": 0.06584362139917696,
+     "enrichment": 0.12999021825518126,
+     "hits_even_folia": 70,
+     "n_even": 8622,
+     "hits_odd_folia": 70,
+     "n_odd": 7735
+    }
+   },
+   "letter_RTL": {
+    "n_evaluable": 22923,
+    "n_tokens": 38286,
+    "aramejstina": {
+     "hits": 4840,
+     "rate": 0.21114164812633598,
+     "acbr": 0.10150891632373114,
+     "enrichment": 2.0800305605959313,
+     "hits_even_folia": 2553,
+     "n_even": 12018,
+     "hits_odd_folia": 2287,
+     "n_odd": 10905
+    },
+    "hebrejstina": {
+     "hits": 866,
+     "rate": 0.03777865026392706,
+     "acbr": 0.053497942386831275,
+     "enrichment": 0.7061701549334057,
+     "hits_even_folia": 476,
+     "n_even": 12018,
+     "hits_odd_folia": 390,
+     "n_odd": 10905
+    },
+    "arabstina": {
+     "hits": 7094,
+     "rate": 0.30947083715046025,
+     "acbr": 0.1522633744855967,
+     "enrichment": 2.032470633177347,
+     "hits_even_folia": 3725,
+     "n_even": 12018,
+     "hits_odd_folia": 3369,
+     "n_odd": 10905
+    },
+    "italstina": {
+     "hits": 2085,
+     "rate": 0.09095668106268813,
+     "acbr": 0.1728395061728395,
+     "enrichment": 0.5262493690055527,
+     "hits_even_folia": 1074,
+     "n_even": 12018,
+     "hits_odd_folia": 1011,
+     "n_odd": 10905
+    },
+    "nemcina": {
+     "hits": 1771,
+     "rate": 0.07725864851895477,
+     "acbr": 0.06584362139917696,
+     "enrichment": 1.1733657243816253,
+     "hits_even_folia": 918,
+     "n_even": 12018,
+     "hits_odd_folia": 853,
+     "n_odd": 10905
+    }
+   },
+   "letter_LTR": {
+    "n_evaluable": 22923,
+    "n_tokens": 38286,
+    "aramejstina": {
+     "hits": 1645,
+     "rate": 0.07176198577847577,
+     "acbr": 0.10150891632373114,
+     "enrichment": 0.7069525355744437,
+     "hits_even_folia": 855,
+     "n_even": 12018,
+     "hits_odd_folia": 790,
+     "n_odd": 10905
+    },
+    "hebrejstina": {
+     "hits": 2193,
+     "rate": 0.09566810626881299,
+     "acbr": 0.053497942386831275,
+     "enrichment": 1.7882576787170428,
+     "hits_even_folia": 1151,
+     "n_even": 12018,
+     "hits_odd_folia": 1042,
+     "n_odd": 10905
+    },
+    "arabstina": {
+     "hits": 2086,
+     "rate": 0.09100030537015225,
+     "acbr": 0.1522633744855967,
+     "enrichment": 0.5976506541877566,
+     "hits_even_folia": 1082,
+     "n_even": 12018,
+     "hits_odd_folia": 1004,
+     "n_odd": 10905
+    },
+    "italstina": {
+     "hits": 3259,
+     "rate": 0.14217161802556386,
+     "acbr": 0.1728395061728395,
+     "enrichment": 0.8225643614336196,
+     "hits_even_folia": 1608,
+     "n_even": 12018,
+     "hits_odd_folia": 1651,
+     "n_odd": 10905
+    },
+    "nemcina": {
+     "hits": 82,
+     "rate": 0.0035771932120577587,
+     "acbr": 0.06584362139917696,
+     "enrichment": 0.054328621908127206,
+     "hits_even_folia": 33,
+     "n_even": 12018,
+     "hits_odd_folia": 49,
+     "n_odd": 10905
+    }
+   }
+  },
+  "IT2a": {
+   "glyph_RTL": {
+    "n_evaluable": 16567,
+    "n_tokens": 37759,
+    "aramejstina": {
+     "hits": 5179,
+     "rate": 0.3126094042373393,
+     "acbr": 0.10150891632373114,
+     "enrichment": 3.0796250768786533,
+     "hits_even_folia": 2742,
+     "n_even": 8750,
+     "hits_odd_folia": 2437,
+     "n_odd": 7817
+    },
+    "hebrejstina": {
+     "hits": 177,
+     "rate": 0.010683889660167803,
+     "acbr": 0.053497942386831275,
+     "enrichment": 0.19970655287852124,
+     "hits_even_folia": 101,
+     "n_even": 8750,
+     "hits_odd_folia": 76,
+     "n_odd": 7817
+    },
+    "arabstina": {
+     "hits": 6923,
+     "rate": 0.4178789159171848,
+     "acbr": 0.1522633744855967,
+     "enrichment": 2.7444480153479973,
+     "hits_even_folia": 3617,
+     "n_even": 8750,
+     "hits_odd_folia": 3306,
+     "n_odd": 7817
+    },
+    "italstina": {
+     "hits": 1462,
+     "rate": 0.08824772137381541,
+     "acbr": 0.1728395061728395,
+     "enrichment": 0.5105761022342178,
+     "hits_even_folia": 735,
+     "n_even": 8750,
+     "hits_odd_folia": 727,
+     "n_odd": 7817
+    },
+    "nemcina": {
+     "hits": 1892,
+     "rate": 0.11420293354258465,
+     "acbr": 0.06584362139917696,
+     "enrichment": 1.7344570531780041,
+     "hits_even_folia": 968,
+     "n_even": 8750,
+     "hits_odd_folia": 924,
+     "n_odd": 7817
+    },
+    "null_random_bijection": {
+     "mean": 0.09334447999034223,
+     "p99": 0.2895726444135932,
+     "max": 0.3519043882416853,
+     "p_value": 0.005
+    },
+    "null_random_lexicon": {
+     "mean": 0.10289050522122291,
+     "p99": 0.2879881692521277,
+     "max": 0.40290939820124344,
+     "p_value": 0.004
+    },
+    "named_roots": {
+     "bnA": 2032,
+     "mnA": 352,
+     "AnA": 505,
+     "Amn": 421,
+     "myA": 214,
+     "byA": 1078,
+     "bbA": 23,
+     "ArA": 64,
+     "mmn": 903,
+     "nAy": 17,
+     "Asr": 0,
+     "Abh": 76,
+     "Amh": 47,
+     "msh": 0
+    }
+   },
+   "glyph_LTR": {
+    "n_evaluable": 16567,
+    "n_tokens": 37759,
+    "aramejstina": {
+     "hits": 2085,
+     "rate": 0.1258525985392648,
+     "acbr": 0.10150891632373114,
+     "enrichment": 1.2398181666908654,
+     "hits_even_folia": 1093,
+     "n_even": 8750,
+     "hits_odd_folia": 992,
+     "n_odd": 7817
+    },
+    "hebrejstina": {
+     "hits": 426,
+     "rate": 0.025713768334641153,
+     "acbr": 0.053497942386831275,
+     "enrichment": 0.4806496696398308,
+     "hits_even_folia": 234,
+     "n_even": 8750,
+     "hits_odd_folia": 192,
+     "n_odd": 7817
+    },
+    "arabstina": {
+     "hits": 2732,
+     "rate": 0.1649061387094827,
+     "acbr": 0.1522633744855967,
+     "enrichment": 1.0830322082811972,
+     "hits_even_folia": 1429,
+     "n_even": 8750,
+     "hits_odd_folia": 1303,
+     "n_odd": 7817
+    },
+    "italstina": {
+     "hits": 931,
+     "rate": 0.056196052393312004,
+     "acbr": 0.1728395061728395,
+     "enrichment": 0.3251343031327338,
+     "hits_even_folia": 444,
+     "n_even": 8750,
+     "hits_odd_folia": 487,
+     "n_odd": 7817
+    },
+    "nemcina": {
+     "hits": 157,
+     "rate": 0.009476670489527373,
+     "acbr": 0.06584362139917696,
+     "enrichment": 0.14392693305969698,
+     "hits_even_folia": 82,
+     "n_even": 8750,
+     "hits_odd_folia": 75,
+     "n_odd": 7817
+    }
+   },
+   "letter_RTL": {
+    "n_evaluable": 23306,
+    "n_tokens": 37759,
+    "aramejstina": {
+     "hits": 4880,
+     "rate": 0.20938814039303183,
+     "acbr": 0.10150891632373114,
+     "enrichment": 2.0627561398178407,
+     "hits_even_folia": 2588,
+     "n_even": 12232,
+     "hits_odd_folia": 2292,
+     "n_odd": 11074
+    },
+    "hebrejstina": {
+     "hits": 885,
+     "rate": 0.037973054149146146,
+     "acbr": 0.053497942386831275,
+     "enrichment": 0.709804012172501,
+     "hits_even_folia": 493,
+     "n_even": 12232,
+     "hits_odd_folia": 392,
+     "n_odd": 11074
+    },
+    "arabstina": {
+     "hits": 7149,
+     "rate": 0.306745044194628,
+     "acbr": 0.1522633744855967,
+     "enrichment": 2.014568803764719,
+     "hits_even_folia": 3780,
+     "n_even": 12232,
+     "hits_odd_folia": 3369,
+     "n_odd": 11074
+    },
+    "italstina": {
+     "hits": 2139,
+     "rate": 0.09177894104522441,
+     "acbr": 0.1728395061728395,
+     "enrichment": 0.5310067303330841,
+     "hits_even_folia": 1117,
+     "n_even": 12232,
+     "hits_odd_folia": 1022,
+     "n_odd": 11074
+    },
+    "nemcina": {
+     "hits": 1748,
+     "rate": 0.07500214537029092,
+     "acbr": 0.06584362139917696,
+     "enrichment": 1.1390950828112931,
+     "hits_even_folia": 907,
+     "n_even": 12232,
+     "hits_odd_folia": 841,
+     "n_odd": 11074
+    }
+   },
+   "letter_LTR": {
+    "n_evaluable": 23306,
+    "n_tokens": 37759,
+    "aramejstina": {
+     "hits": 1781,
+     "rate": 0.07641808976229297,
+     "acbr": 0.10150891632373114,
+     "enrichment": 0.7528214518474537,
+     "hits_even_folia": 922,
+     "n_even": 12232,
+     "hits_odd_folia": 859,
+     "n_odd": 11074
+    },
+    "hebrejstina": {
+     "hits": 2187,
+     "rate": 0.09383849652450013,
+     "acbr": 0.053497942386831275,
+     "enrichment": 1.7540580504195025,
+     "hits_even_folia": 1152,
+     "n_even": 12232,
+     "hits_odd_folia": 1035,
+     "n_odd": 11074
+    },
+    "arabstina": {
+     "hits": 2152,
+     "rate": 0.09233673732086158,
+     "acbr": 0.1522633744855967,
+     "enrichment": 0.6064277613234963,
+     "hits_even_folia": 1109,
+     "n_even": 12232,
+     "hits_odd_folia": 1043,
+     "n_odd": 11074
+    },
+    "italstina": {
+     "hits": 3291,
+     "rate": 0.14120827254784177,
+     "acbr": 0.1728395061728395,
+     "enrichment": 0.8169907197410845,
+     "hits_even_folia": 1626,
+     "n_even": 12232,
+     "hits_odd_folia": 1665,
+     "n_odd": 11074
+    },
+    "nemcina": {
+     "hits": 91,
+     "rate": 0.0039045739294602247,
+     "acbr": 0.06584362139917696,
+     "enrichment": 0.059300716553677156,
+     "hits_even_folia": 42,
+     "n_even": 12232,
+     "hits_odd_folia": 49,
+     "n_odd": 11074
+    }
+   }
+  }
+ },
+ "T2_decomposition": {
+  "voynich_ZL3b_n": 36841,
+  "bhattacharyya_ZL3b": {
+   "aramejstina": 0.06728591257709987,
+   "hebrejstina": 0.1209312396168767,
+   "arabstina": 0.0839104206310858,
+   "italstina": 0.4498085675437764,
+   "nemcina": 0.15748785344092703
+  },
+  "bhattacharyya_IT2a": {
+   "aramejstina": 0.07346802317417345,
+   "hebrejstina": 0.12873050267353023,
+   "arabstina": 0.08956585816877931,
+   "italstina": 0.4416759534727683,
+   "nemcina": 0.16856631369202538
+  }
+ },
+ "T3_sukhotin": {
+  "voynich_ZL3b": [
+   [
+    "o",
+    0.5654286162043567
+   ],
+   [
+    "y",
+    0.4343363109230528
+   ],
+   [
+    "h",
+    0.41545212349161575
+   ],
+   [
+    "__2nd__",
+    0.5009015506671475
+   ],
+   [
+    "__n_rest__",
+    16638
+   ]
+  ],
+  "voynich_IT2a": [
+   [
+    "o",
+    0.5778489896448529
+   ],
+   [
+    "y",
+    0.43865038798697
+   ],
+   [
+    "h",
+    0.4278185333298022
+   ],
+   [
+    "__2nd__",
+    0.5124843161856963
+   ],
+   [
+    "__n_rest__",
+    15940
+   ]
+  ],
+  "aramejstina": [
+   [
+    "י",
+    0.45693709582598474
+   ],
+   [
+    "א",
+    0.37643298059964725
+   ],
+   [
+    "ו",
+    0.3451278659611993
+   ],
+   [
+    "__2nd__",
+    0.4472936400541272
+   ],
+   [
+    "__n_rest__",
+    14780
+   ]
+  ],
+  "hebrejstina": [
+   [
+    "י",
+    0.391422928618452
+   ],
+   [
+    "ו",
+    0.35831844258440704
+   ],
+   [
+    "א",
+    0.3576601147371391
+   ],
+   [
+    "__2nd__",
+    0.39414309998454644
+   ],
+   [
+    "__n_rest__",
+    12942
+   ]
+  ],
+  "arabstina": [
+   [
+    "ل",
+    0.4007955758222567
+   ],
+   [
+    "ن",
+    0.31387649170466675
+   ],
+   [
+    "م",
+    0.30657562821383527
+   ],
+   [
+    "__2nd__",
+    0.3704663212435233
+   ],
+   [
+    "__n_rest__",
+    49408
+   ]
+  ],
+  "italstina": [
+   [
+    "a",
+    0.7250347429025213
+   ],
+   [
+    "i",
+    0.6689166832109059
+   ],
+   [
+    "e",
+    0.5730924492091853
+   ],
+   [
+    "__2nd__",
+    0.7232851985559566
+   ],
+   [
+    "__n_rest__",
+    16620
+   ]
+  ],
+  "nemcina": [
+   [
+    "e",
+    0.3587001921309832
+   ],
+   [
+    "n",
+    0.31872859410241416
+   ],
+   [
+    "a",
+    0.2577896583409907
+   ],
+   [
+    "__2nd__",
+    0.3156832095870783
+   ],
+   [
+    "__n_rest__",
+    15354
+   ]
+  ]
+ },
+ "T4_alphagram": {
+  "voynich_ZL3b": {
+   "n_words": 9609,
+   "alphabet": 25,
+   "lower_bound_per_word": 1.5644708086169217,
+   "greedy_min_per_word": 1.6493911957539806,
+   "expected_per_word": 5.6065667603288585,
+   "ratio_expected_min": 3.3991734494289862
+  },
+  "voynich_IT2a": {
+   "n_words": 9806,
+   "alphabet": 20,
+   "lower_bound_per_word": 1.651233938405058,
+   "greedy_min_per_word": 1.7470936161533754,
+   "expected_per_word": 5.685498674281052,
+   "ratio_expected_min": 3.254261031986925
+  },
+  "aramejstina": {
+   "n_words": 9827,
+   "alphabet": 26,
+   "lower_bound_per_word": 2.163223771242495,
+   "greedy_min_per_word": 2.228350463010074,
+   "expected_per_word": 3.384501882568434,
+   "ratio_expected_min": 1.5188373367430819
+  },
+  "hebrejstina": {
+   "n_words": 9763,
+   "alphabet": 26,
+   "lower_bound_per_word": 1.9252279012598585,
+   "greedy_min_per_word": 2.0088087677967836,
+   "expected_per_word": 2.882310765133668,
+   "ratio_expected_min": 1.4348358148072609
+  },
+  "arabstina": {
+   "n_words": 9420,
+   "alphabet": 32,
+   "lower_bound_per_word": 1.5650743099787685,
+   "greedy_min_per_word": 1.6983014861995753,
+   "expected_per_word": 3.3538216560509553,
+   "ratio_expected_min": 1.974809351168896
+  },
+  "italstina": {
+   "n_words": 9995,
+   "alphabet": 29,
+   "lower_bound_per_word": 10.57208604302151,
+   "greedy_min_per_word": 10.66703351675838,
+   "expected_per_word": 14.723061530765383,
+   "ratio_expected_min": 1.3802395490400217
+  },
+  "nemcina": {
+   "n_words": 7750,
+   "alphabet": 27,
+   "lower_bound_per_word": 1.7676129032258066,
+   "greedy_min_per_word": 1.8868387096774193,
+   "expected_per_word": 3.107806451612903,
+   "ratio_expected_min": 1.6470970389113042
+  }
+ }
+}

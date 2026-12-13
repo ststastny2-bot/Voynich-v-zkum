@@ -1,0 +1,43 @@
+{
+ "prev_first_word_B": {
+  "n": 2351,
+  "n_prev": 404,
+  "n_prev_not": 1947,
+  "q_after_prev": 191,
+  "q_after_not": 187,
+  "P_next_after_prev": 0.4728,
+  "P_next_after_not": 0.096,
+  "P_next_marginal": 0.1608,
+  "ratio": 4.922,
+  "lift_vs_marginal": 2.94,
+  "MI_binary_nats": 0.06016
+ },
+ "prev_not_first_word_B": {
+  "n": 17140,
+  "n_prev": 3958,
+  "n_prev_not": 13182,
+  "q_after_prev": 1496,
+  "q_after_not": 1730,
+  "P_next_after_prev": 0.378,
+  "P_next_after_not": 0.1312,
+  "P_next_marginal": 0.1882,
+  "ratio": 2.88,
+  "lift_vs_marginal": 2.008,
+  "MI_binary_nats": 0.03154
+ },
+ "cross_line_MI_perm": {
+  "obs": 0.5241,
+  "mean": 0.4964,
+  "p95": 0.5095
+ },
+ "same_line_MI_perm": {
+  "obs": 0.3583,
+  "mean": 0.1198,
+  "p95": 0.1237
+ },
+ "P_qo_first_word_line_B": 0.1238,
+ "P_qo_inside_line_B": 0.1849,
+ "P_dy_last_word_line_B": 0.1834,
+ "P_dy_all_B": 0.2192,
+ "P_qo_first_word_para_B": 0.0428
+}
