@@ -8,7 +8,7 @@ Stavy: **rozpracováno** · **čeká** (blokováno, např. chybějící data)
 
 | Úkol | Kdo | Stav | Od | Výsledek / soubor | Poznámka |
 |---|---|---|---|---|---|
-| Nahrát balíček na GitHub (127 textových souborů) | Adam | čeká | 12. 12. 2026 | — | Blokováno: repozitář Voynich-v-zkum zatím není vybraný v instalaci Muse GitHub App |
+| Nahrát balíček na GitHub (129 textových souborů) | Adam | hotovo | 12. 12. 2026 | 7 commitů na `main`, poslední `9e504a16` (13. 12. 2026 01:37 CET) | Nahráno po vyřešení přístupu aplikace k repozitáři |
 | Nahrát 12 PDF historických rukopisů (`data-historicke/`) | Stanislav | čeká | 12. 12. 2026 | — | Přes web GitHubu, až bude hotové první nahrání |
 | Přepnout repozitář na Private | Stanislav | čeká | 12. 12. 2026 | — | Settings → Danger Zone → Change visibility; repozitář je teď veřejný |
 | Heterogenní bigramový generátor jako kontrola lag-2 | — | otevřeno | 12. 12. 2026 | — | Rozhodl by, zda je heterogenita napříč koncovkami slučitelná s bigramovou generací |
