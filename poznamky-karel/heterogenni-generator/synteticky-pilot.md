@@ -2,7 +2,7 @@
 
 **Výsledek:** Heterogenita odstavců mění kalibraci nulového modelu. Pevné γ=0,25 v tomto pilotu zvýšilo schopnost zachytit vloženou vazbu, ale při slabých dávkách není citlivost přesvědčivá. **Nejde o výsledek na Voynichovi.**
 
-Metoda a počty byly uloženy [před výpočtem](synteticky-pilot-kriteria.md) v commitu `32c14f044a84fed41d75072073b56840271e2582`. Všechna data se generují ze seedu 8122026. Tři tisíce a více nezávislých umělých korpusů, každý 32 listů a 3 840 překrývajících se trojic, žádný rukopisný vstup. [Kód](synteticky-pilot.js), [plný JSON](synteticky-pilot.json), spuštění `node synteticky-pilot.js > vysledek.json` bez závislostí.
+Metoda a počty byly uloženy [před výpočtem](synteticky-pilot-kriteria.md) v commitu `32c14f044a84fed41d75072073b56840271e2582`. Všechna data se generují ze seedu 8122026. 3 091 nezávislých umělých korpusů, každý 32 listů a 2 560 překrývajících se trojic, žádný rukopisný vstup. [Kód](synteticky-pilot.js), [plný JSON](synteticky-pilot.json), spuštění `node synteticky-pilot.js > vysledek.json` bez závislostí.
 
 | Kontrola (rodinná chyba dvou kontrastů) | Volba γ v tréninku | Pevné γ=0,25 |
 |---|---:|---:|
