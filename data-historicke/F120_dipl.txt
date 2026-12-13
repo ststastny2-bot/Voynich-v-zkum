@@ -1,0 +1,1875 @@
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
++H
+corpus: ReF.MLU
+language-area: schwäbisch
+language-region: westoberdeutsch
+language-type: oberdeutsch
+genre: P
+medium: Handschrift
+time: 15,2
+reference: Hs.: Blatt (r/v), Kolumne (a/b), Zeile
+corpus-sigle: F120; III-Bc-P2,H
+text: Ulmer Wundarznei
+text-author: Magnus Bengger (Bl. 179v)
+text-type: RE (Realientexte: Wundarznei)
+assignment_quality: Z2
+hoffmann_wetter_nr: library: Stadtbibliothek Schaffhausen
+library-shelfmark: Cod. Gen.26
+date: 4. V. 15. Jh.
+place: text-place: printer: Schreiber: Magnus Bengger
+edition: Jürgen Martin, Die Ulmer Wundarznei. Einleitung, Text, Glossar zu einem Denkmal deutscher Fachprosa des
+15. Jahrhunderts (Würzburger medizinhistorische Forschungen 52), Würzburg 1991
+size: language: fnhd
+literature: notes-transcription: Allgemein:; -Schriftbild in Blocksatz verfasst; -Blattzählung durchgehend vorhanden; -Überschriften
+immer rubriziert und zentriert; Ausnahme:; 86v,08 Überschrift steht in selber Zeile mit dem Fließtext des vorangegangenen Themas, ist nicht zentriert aber nach; wie vor rubriziert; -Oberlängen werden weit nach oben gezogen,
+wenn der Platz dazu vorhanden ist; -‹ü›, ‹ä›, und ‹ö› werden auf 2 Weisen realisiert.; -entweder mit geraden parellelen
+dünnen Strichen, in diesem Fall transkribiere ich ü,ä,ö; -andernfalls werden mittels dickerer, kürzerer, nicht paralleler
+Striche superskribierte ‹e› angedeutet, ich transkribiere ae, ue, oe; -in der Handschrift werden ‹i› und ‹j› mit und ohne
+Punkt geschrieben, ich berücksichtige das ‹i› entsprechend der festgelegten Konventionen, das ‹j› wird nicht; weiter
+differenziert und in jedem Fall mit “j” umgesetzt; -das ‹p› wird auf 2 verschiedene Weisen geschrieben. Ich setze p_ zur
+Verdeutlichung des graphischen Unterschiedes, wenn; waagerechter Strich durch die Unterlänge geht. Wahrscheinlich
+keine Kürzung in den betreffenden Fällen vorhanden!; -Zahlenangaben unregelmäßig durch rubrizierte Punkte gerahmt,
+beziehungsweise Zutaten durch diese abgegrenzt.; -Editor übernimmt mit vorangehendem Dekobogen geschriebenes
+“z” aus Handschrift mit “cz”, ich transkribiere “z”; -gleicher Schmuckbogen ist unregelmäßig vor anderen Buchstaben
+vorhanden, ich kommentiere mit Abkürzung +K Anker: SB vor [Buchstabe] @K; Dieser Kommentar ausschließlich auf
+Schmuckbögen der im vorherigen Stichpunkt beschriebenen Art bezogen; -geringfügig verschiedenartige Realisationen
+des großen ‹I› in beispielhaft 50v,09 “In” und 51r,01 “In”. Ich transkribiere beides mit ‹I›; -in der Handschrift kommt die
+Abkürzung ‹lib› bzw. ‹lb› vor, welche manchmal mit Superskript ähnlich eines Nasalstriches versehen ist; Das Superskript
+verläuft manchmal nicht über, sondern mitten durch die Oberlänge. Die Abkürzung ist lateinischen Ursprungs (libra)und
+bedeutet “Pfund”.; Ich transkribiere: flib\{}&10; -eine weitere Abkürzung ist ‹f› welchem ein Kürzungszeichen in Form
+eines ‹l› folgt.; Abkürzung steht vermutlich für “vierdung”, also “Viertel” Ich trankribiere f\{}&3.; -wenn das Rezept
+nach der Überschrift mit dem Wort “ITem” beginnt; (hierbei variiert die Umsetzung des Anfangsbuchstaben zwischen
+I/i/J/j), ist das T, unabhängig von seiner Lombardisierheit, mit einem Schmuckbogen versehen.; sollte dies nicht der
+Fall sein, kommentiere ich: +K Anker: Kein SB vor T @K; -Wenn in der Überschrift das Wort “Item” vorkommt (auch
+hierbei ist die Schreibweise variierend),; so ist das ‹I› stets mit einem Schmuckbogen versehen, sollte dies nicht der Fall
+sein kommentiere ich analog zum vorherigen Stichpunkt.; -Kommentarklammern zur Markierung von Leerzeilen sind
+nach folgendem Schema abgekürzt:; +K Anker: 1 LZ @K = “es folgt eine Leerzeile”; +K Anker: 2 LZ @K = “es folgen
+2 Leerzeilen” etc.; zu: “fenum grecum”; -wird unregelmäßig abgekürzt, die Kürzungen weisen kein konventionalisiertes
+Zeichen auf, sind allerdings in der Handschrift mit einem halbhohen,in roter Tinte; geschriebenen Punkt versehen.
+Vermutlich ist dies ein Abkürzungspunkt, Beispiel siehe: 72r,02; -es kommt dabei vor, dass das abgekürzte “fenum” von
+rubrizierten Punkten gerahmt ist, daher werden die Punkte an das “fenum” herangezogen; -zu 50r: -Verzierungen alR,
+die den 1. Absatz (01-05) rahmen; -Zeilen 01-05 in roter Farbe unterstrichen; -Oberlängen in Zeile 01 münden beim
+Wort ‹stat› und ‹volget› in Gesichtszeichnungen. Bei ‹stat› ähnelt die Zeichnung einem Gesicht mit Bischhofsmütze und
+Hörnern bzw. langen, spitzen Ohren. Bei ‹volget› einem Gesicht,das einen Narrenhut trägt und die Zunge herausstreckt;
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+1
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+-am unteren rechten Rand finden sich weitere, lombardisierte, wellenförmige Verzierungen; zu 52r: -Zeile 18, die
+Unterlänge von ‹$$› im Wort ro$enwa$$er mündet in eine verschlungene Zeichnung von 3 ineinander übergehenden,
+sich gegenüber liegenden Bögen mit einem Stern im Hintergrund; zu 53v: -Zeile 07 “zu” scheinbar hochgestelltes c oder
+Dekoelement, da in Überschrift vorkommend; zu 54r: -am unteren rechten Rand der Seite befindet sich eine in normaler
+Tinte geschriebene und eine rubrizierte, wellenförmige Verzierung; zu 56r:; -ab 56r verwende ich sehr kleinschrittige
+Lateinklammern. Grund dafür ist das Schriftbild der Handschrift.; Die 1. L-Klammer umfasst eine durchgehende
+Aufzählung von Zutaten und einer eindeutigen Zuordnung von Maßeinheiten.; Ab der unteren Hälfte von 56r geht der
+Schreiber dazu über, mehreren Zutaten die gleiche Maßeinheit zuzuschreiben, diese Maßeinheit schreibt er jedoch nur;
+einmal auf die rechte Hälfte der Seite in Höhe des Zwischenraumes der zugehörigen Zutaten hin.; Die entsprechenden
+Zutaten sind durch rubrizierte Striche mit dieser Maßeinheit verbunden; Ab der 2. L-Klammer steht innerhalb dieser
+immer ein Paar von Zutaten mit auf dargelegter Weise verbundener zugehöriger Maßeinheit.; Dies soll dazu dienen,
+mithilfe der L-Klammern eindeutige Abgrenzungen der zusammengehörigen Paare besser nachzuvollziehen.; Um den
+Lesefluss möglichst genau darzustellen, setze ich die Maßeinheit jeweils an das Ende der zugehörigen Zutaten, sodass
+die Maßeinheit öfter transkribiert wird; als sie in der Handschrift steht.; Beispiel:; F120-56v,01 +L ‹v›ngentí ‹a›ragon
+an\{}&10. z. %ííj%.(,); F120-56v,02 ‹V›ngentu- ‹a*›gríff an\{}&10. z. %ííj%.(,) @L; -es liegt eine stark gehäufte
+Verwendung von o/ vor. Die Virgeln sind rubriziert und werden mit den kreisähnlichen ‹o›s als Einheit gesehen, deshalb
+werden voranstehende Virgeln an die ‹o›s herangezogen; Festlegung von Abkürzungen:; $_z\{}&7; bzw. ß\{}&7: - steht
+immer für lateinische Abkürzung “Semis” (Hälfte), der Bedeutung nach zu unterscheiden von sonstigem $_z (bzw. ß),
+graphisch identisch; z\{}&5: -steht immer für lateinische Abkürzung “Unziam” (Unze). Entspricht graphisch einem
+halbhohen kleinen z mit geradem Strich darunter der; vermutlich für ein kleines j steht; z\{}&6: -gleiche Abkürzung
+für “Unziam” (Unze), jedoch stehen kleines z und gerader Strich nebeneinander. In 56r,03 besitzt das vermutete kleine
+j; einen Punkt, ist sonst aber innerhalb von +L und @L durchgehend punktlos dargestellt. Gleiches gilt für das kleine
+i; p\{}&8: -steht immer für lateinische Abkürzung “plus”. Graphisch ähnlich einem “pl”’,; wobei dem ‹l› die sonst
+durchgehend schwungvoll geschriebene Schleife der Oberlänge fehlt; z\{}&9: -Graph ähnelt zweiübereinandergesetzten
+“z”, steht laut Editor für “unciam”, was laut Ref-Treffen als fraglich anzusehen ist; w\{}&12: -Kürzung ähnelt einem
+hochgestellten “r”; zu 56v: -alleinstehendes kleines z auf rechter Hälfte der Seite (nach den rubrizierten Strichen) ist hier
+lateinische Abkürzung für drachmas (drachme); zu 63r: -es wird ein neues Abkürzungszeichen eingeführt, laut Editor
+steht es für “unciam”. Das Zeichen ähnelt 2 übereinander gesetzten “z”.; Ich transkribiere z\{}&9; -AUSNAHME zu
+Regelung 56v; -dasselbe Schema (einmalig geschriebene Maßeinheiten werden durch rote Striche mit den jeweiligen
+Zutaten verbunden); wird auf 63r erneut verwendet. Hierbei bilden 63r,21 und 63r.22 eine Ausnahme. Es kann keine
+Lateinklammer verwendet werden, da; in Zeilenmitte deutschsprachige Anmerkungen stehen. Dennoch wird sowohl
+der Z.21 als auch der Z.22 jeweils die zugehörige Maßeinheit am Zeilenende; hinzugefügt.; zu 65r: -letzter Eintrag des
+ersten Buches der Wundarznei. Ab 65v folgt ein Nachtrag von anderer Handschrift, der nicht transkribiert wird.; der
+Nachtrag endet auf 67r. Daran schließen sich Leerseiten bis einschließlich 69v an. Ab 70r beginnt der ursprüngliche
+Schreiber mit dem; 2. Buch der Wundarznei.; zu 70r: -Ausschweifende Verzierung in roter Tinte alR oben; -Oberlänge
+des ‹h› in ‹noch› mündet in Zeichnung es Kopfes aus Profilansicht, wobei innerhalb des Kopfes, oberhalb des Auges viele
+miteinander; verbundene Wellenlinien sichtbar sind, die vermutlich Haare, oder die Gehirnstruktur darstellen.; -Aus
+dem Mundareal geht ein langer, in roter Tinte geschriebener Strich hervor,; der für eine herausgestreckte, übertrieben
+lange Zunge stehen könnte.; zu 81r: -letzter Eintrag des zweiten Buches der Wundarznei. Ab 81v folgt ein Nachtrag von
+anderer Handschrift, der nicht trankribiert wird.; -der Nachtrag endet bei 84v, anschließend folgen leere Seiten bis 85v;
+-Wundarznei wird bei 86r fortgesetzt; zu 86r: -Verzierungen alR in roter Tinte; -Zeilen 01-03 rot unterstrichen; zu 86v:
+-in Zeile 19 “pater noster” abgekürzt. Ich verwende \{}&10 zur Markierung; zu 90r: -letzter Eintrag des 3. Buches der
+Wundarznei.; -90v ist komplett leer, darauf folgt ein Nachtrag von anderer Handschrift, der nicht transkribiert wird von
+91r-91v; -92r ist erneut komplett leer, 92v liegt nicht in digitalisierter Form vor, ich vermute ebenfalls leer; -der nächste
+Eintrag der ursprünglichen Handsschrift beginnt auf 93r; zu 93r: -Verzierung am oberen linken Rand in roter Tinte;
+-Zeilen 01-03 rot Unterstrichen; zu 96v: -zwischen Zeile 10 und 11 befindet sich die Zeichnung eines Brennofens.;
+-diese Zeichnung erstreckt sich über die Länge von ca. 10 Zeilen, ist zentriert und zweifarbig gezeichnet.; -Grundriss
+in normaler Tinte gezeichnet, einzelne Areale mit roter Tinte hervorgehoben; -unter dem eigentlichen Brennofen sind
+3 Reihen roter Ziegel vermutlich als Standbefestigung gezeichnet; zu 97r: -im Anschluss an Zeile 06 werden 5 Zeilen
+freigelassen. Danach schließt sich eine weitere Zeichnung eines Brennofens an; -die Zeichnung ist direkt neben Zeile
+07 - 13 gezeichnet und rückt diesen Textabschnitt dadurch ein; -im Gegensatz zur vorherigen Zeichnung wird hierbei
+nur auf leicht schraffierende Weise auf bedeutend weniger Fläche mit; roter Tinte gearbeitet, als bei 96v; zu 98v: -in die
+Zeilen 09-13 ist eine zentrierte Zeichnung in normaler Tinte eingefügt; -die Sätze beginnen links von der Zeichnung
+und werden rechts von ihr fortgesetzt; -die Zeichnung erstreckt sich noch über eine länge von 5 weiteren Zeilen nach
+13, ohne Text im Schriftbild zu beeinflussen; -dem Text nach soll eine “gluot#huott” dargestellt werden; -ab Zeile 14
+bis 17 ist auf dieselbe Weise eine weitere Zeichnung eingefügt; -dem Text nach soll ein “bu$chel ode’ fet_z” dargestellt
+werden; -die Zeichnung ähnelt der Optik nach einem runden Sack, der oben verschnürt ist; zu 99r: -Zeile 2-4 werden
+durch 2 Zeichnungen auf der linken Seite eingerückt; -die Zeichnungen sind einfarbig, eine wird vom Autor als “kachol”
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+2
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+kommentiert; -in Zeile 5-8 wird auf selbe Weise die Schrift einrückender Kolben mit Gasentwicklung in Form einer
+Wolke dargestellt; -Text endet auf Zeile 07, es folgt ein Nachtrag in anderer Handschrift, der nicht transkribiert wird;
+-Nachtrag erstreckt sich von 99v auf 100r Zeile 03, es folgen leere Seiten bis 104r; -auf 104r beginnt das Arzneibuch; zu
+104r: -Beginn des Arzneibuches; -Verzierungen in roter Tinte am oberen linken Rand; -Zeilen 01-06 in normaler Tinte
+verfasst, aber rot unterstrichen; zu 106v: -f$acmtí\{}&10–› \{}&10 da Abkürzung für Sacramentium laut Editor; zu
+110v: -lateinische Kürzung \{}&10 in Zeile 12 an dieser $telle fver\{}&10 ausgeschrieben “verum”; zu 124v: -lateinische,
+in roter Tinte geschriebene Worte in Rubrizierungsklammern von in roter Tinte gezeichneten Kreuzen gerahmt; zu 125v:
+siehe zu 124v; zu 143r: -letzter Eintrag der zu transkribierenden Handschrift, es folgt ein Nachtrag von 143v bis 144r der
+nicht transkribiert wird
+abbr_ddd: BenUlm
+extent: FnhdC: -; compl: extent-size: FnhdC: -; compl: 18.564 WF
+@H
+F120-050r,01
+HIenauch ſta͗ t vnnd volget aín nutzlich matery von menígerlay vſſer=
+F120-050r,02
+weltn̄ koſtlíchn̄ ſalben wíe man díe nützen vnd bruchen ſol zu. allerlaý wunden wíe díe gu͗t ſínd Ain
+ſalb zu fulen vnd ſchníeckenden loͤ chern WIlt du machen· aín eDel guͦ t ſalb So ným aín krut das hayſſet wín=
+F120-050r,03
+troͤ pff Desſelben ſafftz nym. víij. lot vnD. vííj. lot hong vnd. íj. lot gloríet Díe dreẃ ſtuck nym vnd
+ſüd ſy bis das es díck wírt alſo hauſt du aín ſalb díe uaſt guͦ t vnD wol bewert iſt Itm̄ wílt Du wíſſen wa͗ rzuͦ ſy guͦ t íſt vnd
+wie du ſy bruchen ſolt zu allen den ſchaden die fulent darzuͦ bruch ſy vnd íſt gar offt vnd dick bewert zu vlme Aín guͦ t
+Salb zuͦ den fyltzLýſen DIe mach al͗ſo Nym níeſwürtzbuluˢ vnd vnzerlauſſen ſchmaltz vnd glo=
+F120-050r,04
+riet vnd temꝑirs alles vnDeraínander ſo hauſt Du aín guͦ ttē ſalb für díe fyltzlýs aín ſalb für den Crebs
+vnd füſtel íTem Nym. j. líb⑩ drýer f③ míndeˢ raín
+F120-050r,05
+bergín ſpeck vnD lauß In· ix· odeˢ x̲. tag ſta͗ n vnd halb als uil ge=
+F120-050r,06
+ꝑrantz alands vnd ſtoß es zuſamē ín aíneˢ morſer vnd behalt dz ſchon Itm̄ ain gu͗t ſalb für das
+ſchwínen dIe mach alſo Nym mayenancken vnd mertzenancken Der da͗ vn=
+F120-050r,07
+gelüttret ſy yedz glích uíl Vnd ným belden ꝑroſſen gepolln̄ Vnd thuͦ Das zuſamē In aín keſſel vnd
+Lauſz es ſíeden aín klaíne wyle vnd nyme Dan̄ maſtíx vnd thurrís darJn lütz=
+F120-050r,08
+el oder uíl na͗ chdem vnd der ſalbe machen wílt Aín Salb für geſchwulſt íTem Nym Gamíllen vj Lot
+wachs ííj. quíntlín Enttenſchmaltz huͤ n=
+F120-050r,09
+erſchmaltz yedz. j. lot das Lauſz zer=
+F120-050r,10
+gan vnderaínander vnd ſíche es. Durch aín tuͦ ch vnd behalt es gar ſchon vnD wol Des künges Salb
+vo͗n Engelland íTem aín andeˢ guͦ t ſalb haýſſet Dz küngs von Engelland Salb raínígt all wunden Nym wýſz wachs vnd
+hartz yedz glich. j. f③ roßoͤ l. íííj. lot Gloríet· ij· lot maſtíx vnd wýrouch geſtoſſen. j. lot Das Lauß vnderaínder zerga͗ n ob
+aín̄e feür vnD thuͦ denn den maſtíx vnD wyro͗ch wol geſtoſſē darunder vnD temꝑir e͗ s mít bomoͤ l Ain wíße Salb zuͦ altn̄
+ſchaden ITem darzu Nym blywíſz bomoͤ l vnd eſſích· íj· lot roſenwaſſer. ij· lot wíſſen. maſtíx· ij· lot hyrſze vnſchlýt. íj· lot
+ruͤ re es ín aínē beckín vnDeraina͗ nder ain Salb fur ruden AIn Tubenkroͤ pff vnd Schellwurtz Scabíoſen yedz. j. hanDuol
+Truck Das ſafft Daruß vnd thuͦ ín ain ſubeˢ beckín Vnd nym. íj. líb⑩ geluͤ ttrett ancken vnd thuͦ es ẃber das feẃr mit
+Dem ſafft vnd ným vítríol vnd Lebenden ſchwebel vnd roßoͤ l vnd leb=
+F120-050r,11
+enden kalch vnd wínſtaín yedz. íííj. lot/ thuͦ es in Das zerlauſſen becken vnd Lauſz es ſieden vnd ruͤ re
+es vnderaín=
+F120-050r,12
+anDer vnD heb es dan̄ ab dem feẃr vnD ruͤ r es vntz es kalt werd ſo iſt es dan̄ beraýtt Aín ſalb zu
+bainbríchn̄ WIlt du aín guͦ tte ſalb machn̄ zu bainbríchn̄ díe geſchwolln̄ ſínd vnd zu allen gelídern So ným alt ſchmer vnD
+ſꝑeck vnd zerlauß das vnderaínanDer vnD nym vnge=
+F120-050r,13
+ꝑrucht wachs vnD hartz vnD ſüDe Des alles underaínaDer, mít aín we=
+F120-050r,14
+níg ſayffenvnſchlýt Aín ſalb für díe füſtel íTem Nym j lib⑩ wyro͗ch vnd j̲ lot blywíſz vnD íííj lott
+glettí vnd eſſích vnD zwaýma͗ l als uíl roſ=
+F120-050r,15
+enwaſſer zwayma͗ l aluíl bomoͤ l vnd mach das vnderaínander alſo ha͗ ſt Du aín guͦ t edel ſalb für Díe
+füſtel vnd für Díe fLyß vnd Lauß ſy Sta͗ n íx tag Iſt ſach Dz waſſer daruß gaut ſo netz es mít bomoͤ l vnd ruͤ r es dan̄ Salb
+für den brand íTem ain guͦ t ſalb für den brand wie uaſt ſích Der menſch vˢprent So nym Díſe ſtuck ſo Du ye geſchríbn̄
+víndeſt vnD zerlauſz vnDeraínander, vnd güß es durch aín ſuber tuͦ ch So es wol zergangē íſt Du ſolt nemē. j· líb⑩ wachs
+vnd. j. lb⑩ wíder vnſchlýt vnd. j· lb⑩ ſchwíníſꝑeck dz aínes baͤrges ſy vnd. j. lb⑩ mayen
+F120-050r,16
+ancken vnd v. knoͤ llín wíro͗ch vnd j. lb⑩ wíß hartz Salb zu dem grínd íTem Nym Mayenancken vnd
+wechholdˢ
+F120-050r,17
+bere vnd lorboné die grín ſyen vnD ſüds vnderaínander vnd truck es duˢch aín tuͦ ch alſo ha͗ ſt ain guͦ t
+ſalb zu dē grínd ain Salb zuͦ m zagel dIe mach alſo Nym kalt waſſeˢ· vnd aͤſchn̄ vnd ným aýr wíe uíl Du wílt vnd ſüD ſy Im
+waſſer vnd aͤſchn̄ Vnd das díe aýr recht hert we=
+F120-050r,18
+rdent Darna͗ ach ným den totter aín das wíſz vnD zerpren̄ Den ín aíner pfa=
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+3
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+F120-050r,19
+nnē Díe ſuber ſy vnd bren̄ In vntz es ſchmaltz geb vnd ruͤ r das allweg Das es nít anbrýnn ſo wirt
+die ſalb deſter beſſer wan̄ Das ſchmaltz gýt ſo truck es Durch aín tuͦ ch den̄ ſo ným blywíß vnd ſtoß es claín vnd ruͤ r es
+durchaínandeˢ ſo íſt es gerecht vnD uaſt guͦ t uˢ Aín ander ſalb zum zagel DIe mach alſo Ným Bylhartz ab dē wißtannē
+vnd mayenan͗cken glich uil vnd Lauſz das vnderaínander ſieDen vnd wírff Den ſchom dauō vnd ſích es Durch aín tuͦ ch So
+hauſt du aín guͦ tt ſalb zu Dem zagel Aín guͦ t ſalb zu den ruden Darzuͦ Nym. íj. lot bomoͤ l vnd. j̲. lb⑩ Silberglettín vnd.
+j̲. lb⑩ ancken Das temꝑír als vnderainandeˢ mít eſſích ſo wír es ain guͦ t daruſz vnd wenn Du Den geꝑreſtn̄ ſalbn̄ wílt ſo
+waͤſch jn uor mít wín ć Vngentū albū Ungentū allbū die mach alſo Du ſolt wíſſen was hytz=
+F120-050r,20
+iger ſchadn̄ ſýen Díe kuͤ lt es Nym iiij. lot blywíß Vnd. íííj. lot mar=
+F120-050r,21
+malſꝑatt dem marmel ſetz vff aín gluͦ t vntz das er nít mer durchfü=
+F120-050r,22
+chtn̄ ſye vnd leg es vff ainē rybſtaín zu Dem blywiß vnd rib es uaſt claín Dan̄ ſo ným íj lot maſtíx der
+geríbn̄ ſýe vnD thuͦ es zu dem bulueˢ vnd j̲. lot glettín díe auch geríbn̄ odˢ geſtoßen ſýe vnd thuͦ es zu dem vordnˢ ꝑulue͗
+Vnd nym Dan̄. ij· lot Gumí arabícō vnd thuͦ es In aín lydlín vnd eſſich daran Vnd Lauſz es ſta͗ n darJnn· íj· naͤcht Vnd ſo
+du aín ſalb wílt machn̄ ſo güſz den eſſ=
+F120-050v,01
+ích vnd das ꝑulueˢ vnD Lauß den gumí arabícō híeuſzen vnd ruͤ re es in aínem beckín bis es zu aínē
+muͤ ſlín werd So Nym. j. nuſſchaln̄ uol gloríet vnd ſchlýt es DarJn vn̄ nym. j̲· f③ roßoͤ l/ thuͦ es o͗ch daran Vnd ruͤ r es. j·
+ſtund Vnd ným hírß̄
+F120-050v,02
+vnſchlýt als groſz als aín aýe vnd ZerLa͗ uß es vnd ſchýtt es Jn dz beckín vnD ruͤ r es aber. j̲· ſtund
+Dan̄ behaltz ſchon vnd wol bedeckt aín ſalb haýſſet vngentū albū íTem aín Salb haýſſet vngentū albū díe haýſt alſo aín
+wíſſe ſalb Díe mach alſo Nym ꝑegula.. íííj· lot wachs ij lot míníe. íííj. lot oͤ l. zerſchmeltz ꝑegula by aíner gluͦ t vnd dz
+wachs vnnd thuͦ das oͤ l darunder vnd mach die andre díng zubuluer Vnd ruͤ r es dar=
+F120-050v,03
+under by dem feuͤ r Vnd ſiche es Den̄ mít ſtro. Ditz haílt ſchon vnd bald. aín orenſalb ć Aín guͦ tte
+orenſalb die mach alſo Nym katzn̄galln̄ vnd honíg vnd. Staínbyſſenaýr vnd ſchellwurtz mü=
+F120-050v,04
+ſche Das zuſamē vnd troͤ ýff es ín Die oren aín ſalb z͗ u ſtínckenden Loͤ chnˢ WEr aín Edel koſtlich
+Salbe wöll machn̄ für ſtínckend② baín vnd Loͤ cheˢ der mach ſy alſo Nym Dz erſten gerſtenmel odˢ habermel· vnd
+hußwurtzū yedz. j̲. lb⑩ vnnd Víchte aͤſchn̄ vnd fryſch raínbergín
+F120-050v,05
+ſꝑeck oder ſchmer yedz vííj lot Dz ſüD zuſamē zu aíneˢ ſalb vnd ſolt es alltag neẃern ć ain guͦ t gel
+Salb WEr aín guͦ t gelSalb machen woͤ lle Der ſol nýmē alberbroſt vnd mayenancken. íj· lb⑩ vnd. j. lb⑩ hartz zum eˢtſtn̄
+vnd dz alberbroß ouch Vnd Lauſz die zway ſíeden aín wyle vnd thuͦ Den den ancken darJn vnd la͗ ß zerga͗ n ain Salb zͧ den
+glaychn̄ Aín guͦ tt Salb zuͦ den gelaichen Nym wílden Saníggel vnd den zamen gunſel díe klainē vnd die groſſē Seuenbon
+Garwē vnd fenchel. ber=
+F120-050v,06
+wurtzn̄krut vnd ſꝑitzigwégrích Von dem zamē fenchel díe wurtzn̄ Vnd nym ſchmaltz vnd gumí Díſe
+kruͤ ttˢ ſtoß alln̄ ſafft Daruß vnd nym ſy glich uíl yedz ſafftz, vnd ſüd es vntz es díck wírt ſo iſt es guͦ t vnd gerecht Diſz Salb
+iſt guͦ t vnd hayſſet vng⑪ fuſcū vnd haͤlt all wundn̄ NIm pínguedo de uítellís ouorū dz iſt ayrſchmaltz Vnd roſíū roſa=
+F120-050v,07
+cíū Das iſt Roſoͤ l yettlíchs ij lott vnd müſche es vndeaínander vnd beſtrich dich damítt ſo haílt es
+Ga=
+F120-050v,08
+lienꝰ der ſchribt Das díe fíge wachſē von trubn̄ vnd gríenē ops ć aín oͤ l vnd ſalb zu den glaich̄ REcipe
+Oleū Roſarū/ o/ o/ or j. j. Oleū Lílíarū/ o/ o/ o/ lib⑩· ſz⑦ Caſtí/ o/ o/ o/ o/ oo/ z⑥/ ij/ lib⑩ Vrtící o/ o/ o/ o/ o/ o/
+z⑥· j· p⑧ Víricítū o/ o/ o/ o/ o/ z⑥· j. p⑧ ꝑiperis Longí o/ o/ o/ o/ o/ z⑥· j/ p⑧ adips Caſtrorū o/ o/ o/ o/ z⑥· j/
+p⑧ Salis Camílís o/ o/ o/ o/ z⑥· j· Vnnd müſche es vnderaínandeˢ vnd ſetz es ẃber aín claín für dz hell íſt vnd thuͦ es I͗n
+aín kantē wnd ſetze es in aínē keſſel mit waſſer vnnd Lauß es ſíeden. ííj. ſtundn̄ vnd ſuch es Den̄ Darab Das wírt aín oͤ l zuͦ
+oͤ l ć aín ander Salb zu den gelaích̄ REcipe Oleí Conſtíuí. z⑤. ij. Oleí euforbio an⑩· z⑤. j. Oler mardíní an⑩· z⑤. j·
+Oleū lilíj an⑩· z⑤· ͥj· Oleū lauríní an⑩· z⑤· ͥj· vngentí aragon an⑩. z. ͥíj· Vngentū agríff an⑩. z. ͥíj· oleū volꝑíní an⑩/
+z· íj. Oleū Camíllar③ an⑩/ z· íj. Oleū rutí z. vj· oleū lín̄díctí an⑩· z. j· Oleū petᵒLeū an⑩· z. j· Oleū Iuníꝑí z. j. Víní
+nr⑩ díſtíllatí an⑩. z⑤. j· Maytíacē an⑩. z⑤. j· dyaltee z⑤ ß⑦· alſo hauſt Du es aín wundSalb íTem Nym haydíſch
+wundkrut vnnd buchſpeck. díe gríen guntzeln daz claín wundkrut vnD den wílden̄ mangold VnD. j. vncía alioꝑaticū j.
+lot maſtíx. fenchel bomoͤ l gloriet bülhartz Die krüttˢ thuͦ all vnder
+F120-050v,09
+aínander Vnd ſtoß ſy zuſamē vnd ſüd den-die In dem ſchmaltz Vnnd ín dem gloriet vnd bomoͤ l vnd
+ſich es den̄ durch aín tuͤ chlin ſo iſt es gerecht aber ain Edel Salb íTem Nym ybſchn̄ wurtz. j. lb⑩ línſat vnd fenū gᵉcū
+yettweders j̲ líb⑩. ſtílle das íſt merzwíbel. j. f③ bolay íj lb⑩ wachs. íj· lb⑩,. j. lb⑩ terꝑentín. gumí. edrí galbanū
+yettlíchs. ij. lot Colofo=
+F120-050v,10
+miū. j. f③ Ettlich nemē ancken vnd hundſſchmaltz. j̲. lb⑩ berenſchmaltz j. f③ genſzſchmaltz. j·
+f③ Dachſen=
+F120-050v,11
+ſchmaltz. j. f③ vnd mach ſy als vß ybſchn̄ wurtz̄ ſol͗ mā waͤſch̄ vnd ſtoſſen vnd ſol ouch den Línſat
+fenū gᵉcū ſtílle Dz iſt Dˢ merzwib=
+F120-050v,12
+el ſol mā als ſtoſſen vnD Legē ín vj líb⑩ waſſer vnd am. íííj. tage ſol mā es ſíeden ſtaͤtlích vntz es
+begynnet dick zu werdn̄ vnd ſol es den̄ ſíchn̄ durch aín ſack mít aín weníg ſiedíg waſſeˢ das es deſteˢ gerneˢ durchgang
+Vnnd dz ſafftes ſol man nemē.. j. lb⑩ Vnd ſol das thuͦ n vnDer. íj. líb⑩ bomoͤ l vnd ſol das ſíed② vntz Das ſafft vˢſchwíne
+Darna͗ ch tuͦ darín Das wachs ſo das zergat͗ ſo legs ín terꝑentín galbanū gumí Edrí vnd zu iungſt legs In daz Colofomíū
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+4
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+vnD wíß hartz wol geſtoſſen yedtweders. j. f③ Vnd ſo man es ſüdet vntz es gnuͦ g íſt· ſo ſol mā es den̄ aber ſíchn̄ vnd
+Lauſſen̄ erkalt③ vnd darna͗ ch wol Laußē erkaltn̄ ć Aín guͦ t ſalb zu alln̄ wundn̄ vnd aller geſchwulſt waruf man ſy ſtríht Dv
+ſolt nemē. íj. lb⑩ garbn̄ vnd aín͗ vierdentail aíns/ pfund aland· Salber Saníggel· fünffíngerkrut vnd wínttˢgrín Díſe kruͦ ttˢ
+ſolt du alle ſtoſſen mítaínanDer vnd ſolt nemē íííj. lb⑩ ſchmer. ij· lb⑩ ancken Lauſz dz alles mitaínander ſíedn̄ vnD ruͤ r
+es mit aínˢ ſꝑatula vntz Dz ſich die krafft der kruͤ tteˢ mit dem ſchmer getemꝑír Darnach ſo maͤmg es alles mítaínander
+durch aín tuͦ ch Darna͗ ch thuͦ das krut híen vnnD thuͦ zu dem ſchmaltz. j̲· lb⑩ hartz daz gelüttret ſy vnd. j· f③ ains lb⑩
+wachs vnd wyro͗ch vnd mírre fenū gᵉcum maſtíx yettlíchs. j. lot dz alles claín
+F120-050v,13
+geſtoſſen ſy als mel vnd thuͦ es zuͦ
+F120-050v,14
+ſamē Díß wrgeſchribn̄ ſalb haylt all wund② vnD iſt guͦ t zu aller ge
+F120-050v,15
+ſchwulſt ob mā ſy daruff ſtrícht. bulueˢ ín die Salb ć itm̄ wíltu machn̄ aín buluer ín Díe ſalb dz Da͗
+macht flaýſch zu wachſen So nym aín ſtuck In der appotegk haíſt Sarcocelle Vnd mach das claín zu buluˢ vnd kíchern
+yettlích. íííj. vntz Vnd nym holwurtz. j· lot vnD blaw gílgū wurtzn̄ vnD wíro͗ch. j· lot rot roſen. j. lot ſtoß díe ſtuck
+allen zuſamē claín Vnd das iſt für
+F120-050v,16
+wa͗ r guͦ t wa͗ aín flaýſch nit her=
+F120-050v,17
+na͗ ch wachſn̄ wíll. vnD. j̲. lb⑩ regē=
+F120-051r,01
+würm Thuͦ ſy ín aínē neẃn̄ hafen vn̄ brenn ſy zu buluer den̄. j. quíntlín oder. j̲. maſtíx wolgepüluert
+vnd alio ꝑatícū ouch In das buluer das íſt aín guͦ ttín kunſt ain Salb zu dem ho͗pt WEm Staͤttígͨ lich In dem houpt wee íſt
+das Im die orē ſuſen Díe ougen rot ſínd vnd Im den ſch=
+F120-051r,02
+lauff beným̄et das komet̄ von der Co=
+F120-051r,03
+lera ꝑaſſíone von dem ẃbrígn̄ bluͦ tt Dafür mach ain ſalb Ným Baeln oder holderſafft vnD muͤ ſoͤ rlin
+die vff den müſoͤ rlín odˢ murē wachſn̄ roſol výel vnD ſalb das ho͗ꝑt damít ain ſalb für den brand SO Ným ayrcla͗ r nít aber
+nym den totter vnd bren̄ In vntz er ſch=
+F120-051r,04
+maltz geb vnD muſchē dan̄ anck=
+F120-051r,05
+englettín terpentín vnd wyro͗ch vn̄ ſüd das vnderaínandeˢ recht wol vnd ným aín beckín uol kalck vnd
+tuͦ es ín aínē ſubern zuber mít waſſeˢ vnd ným Den ſchom obn̄ herab vnd wírff In· in díe ſalbn̄ vnd blywýß ruͤ r die ſtuck
+alle zuſamē ain ſalb zu der Rudn̄ AJn guͦ t ſalb zu den Rudn̄ Nym zum erſtn̄ ſchwebel vnd ſaltz Spa͗ ngrín vnd vngeleüttretē
+anckn̄ vnd ruͤ r es durchaínander Stoß vor den ſch͗webel vnd díe ſpa͗ ngrín ć ain ſalb für flüſz íTem nym altbergín ſchmer
+vnd thuͦ das ín aínen neẃen hafen vnd alltag. ííj fryſch Laugen dar=
+F120-051r,06
+an vnd thuͦ das vííj tag vnd ſchýtt íj tag fryſch waſſeˢ darüber als du vor hauſt geta͗ n Den̄ nym Das
+ſchmer vnD leg es vff aín ſchoͤ n brett Das es wol ertruckne vnD nym x̲vj. d② kelkſilber vnd toͤ t es vnd ným ſylber aͤſchn̄
+aín guͦ t taýl vnd ouch nit zeuíl vnd ſtoß es vndˢ=
+F120-051r,07
+aínander ſo hauſt du aín guͦ tte ſalb aín ſalb zu alln̄ vˢſert③ díngē WJlt du aín ſalb mach̄ zu alln̄
+vˢſertn̄ Díngn̄ vnnd hailſam wíe die wíſz ſalb íſt Vnnd machet̄ ſy díe barbíereˢ gemaínlích zu Rorm Nym Roſol. ííj. f③
+wachs íííj. lot blywiß. íj. lot vnd glettí rot menge díe da Díe ma͗ ler bruch̄ yedz. j. lot Gauffer. j. quíntlín vnd von. ííj·
+aýrn das wyß/ vnD mach ſy alſo Nym das oͤ l vnd das wachs zerlauß ob aínē feẃr vnd die andnˢ ſtuck ſtoß gar claín Jn aínē
+morſeˢ vnd ruͤ re es wol vnderainandeˢ vnd zertryb den gauffer mit aínwe=
+F120-051r,08
+níg oͤ ls Darundr vnd zum leſt③ Dz wyß von den aýrē vnd temꝑír das vnderaínandeˢ zu aín̄ glichen
+muſchun͗g vnd behalt ſy Dan̄ ſchon Itm̄ ain ſalb zu baín=
+F120-051r,09
+bríchn̄ vnd geaͤder íTem wilt du aín guͦ t ſalb machē zu dem geaͤder vnd zu baínbrích̄ oder ſo aínē
+wund íſt itm̄ aín glide Das er na͗ ch dem hailen wíll vnD nít wírt híncken Sy waicht· uaſt vnd ſtercket die glídeˢ/ vnd
+díe audrē vnd iſt ſo aín guͦ ttē ſalbe Das Du nym̄eˢa͗ n ſolt ſín Itm̄ nym Darzuͦ vngeſaltzn̄ ſchwíníſchmaltz ííj· lot. vnd
+gaýſſinſchmaltz vnd enttn̄ſchmaltz vnD huͤ nerſchmaltz yedz. j. lot wachs vnd gloríet yedz j. lot Roſenoͤ l. íj· lot Bibergeloͤ l
+Gamíll̄
+F120-051r,10
+oͤ l yedz· j· lot maſtýx wíro͗ch debellū vnd aonatū yeDz· j̲. lot fenū gͤcū
+F120-051r,11
+mel línſammel yedz. j· lot Das mach alſo Nym Das bedellū vnd aonatū vnd Leg das ẃber nacht
+ín guͦ tten eſſích das der eſſích darüber gang vnd zerſtoß vnd rib In recht wol ín aínē morſer vnd ſích es wol Durch aín
+tuͦ ch vnd ným den̄ díe fayſtínē vnd díe oͤ leˢ wachs gloríet fe· gᵉ· vnd Línſa͗ men vnd das lauß Durchga͗ n ob aínē füre vnd
+lauß ſíedn̄ vnderaínander vnd ſíche den̄ Das Durch aín tuͦ ch vnd hab es den̄ wolgeſtoſſn̄ den wýro͗ch vnd maſtíx Das ruͤ r
+darunder Darna͗ ch das bedellū vnd apponatū vnd ruͤ r es vnDeraínandeˢ bys es erkalt vnd behalt ſy dan̄ mít vlýs vnd wen̄
+du aínē menſchn̄ damítt ſalbn̄ wílt Das thuͦ ín aíner wuͤ =
+F120-051r,12
+rmý Ouch wíe du In badn̄ ſolt zuͦ der ſalben gehort dítz bad zuwaíchē Díe gliDer díe erhoͤ rttet ſínD
+ín den gelaichn̄ dz geſchechn̄ iſt von wund② vnd ouch von baínbríchn̄ vnd die· gelaích vßaínander ſínd gewachſen itm̄ zu
+Dem bad Nym Roſenbletter Gamíllenbluͦ men Staínkle fenū gᵉcū krut vnd ſa͗ mē vnd ybſchen wurtz yedz. j. guͦ t handuol
+vnd. j. ha=
+F120-051r,13
+nduol línſa͗ mē das ſüde alles vndeˢ
+F120-051r,14
+aínander mít waſſer. Vnd bad ín dan̄ wa͗ Im we ſy vnD troͤ ff es warm Daruff bys das es waich wírt
+vn̄ waͤſch den ſchadn̄ Damít vnd ſalb In mít der ſalb gegn̄ dem füre vaſt Vnd die ſalb haiſſet die vngn͗t von bedelln̄ vnd
+apponatū ć aín guͦ t ſalb zu dem geaͤdeˢ WIlt du ain guͦ t ſalb machen wächt díe audren vnd díe gelideˢ Díe Da glich zuſamē
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+5
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+hebet̄ vnd Dz wilt machn̄ wachſen die von ſtoͤ ſſen von wunden von faͤlln̄ vnd uō baínbríchn̄ odeˢ die gelyder vſz
+F120-051r,15
+aínander ſínd gewíchn̄ vnd erhert ſínd Díe ſterckt ſy vnd bríngt ſy wídˢ vnd Dz tuͦ t man ouch gemaínē
+luͤ tt③ Itm̄ Nym Dyalteā. íííj. lot vnd die vngu͗t agape. íj. lot vnd vngeſaltzn̄ mayēancken· ij. lot Das müſche alles
+vnderaínander vnd mach aín ſalb ẃber den gepreſt③ wa͗ Im we ſy mít ybſchen wurtzn̄ die geſott③ ſínd vnd zerſtoß ſy
+wol vnd muͤ ſch darunder guͦ ttn̄ raínbaͤrgín ſꝑeck oDˢ ſchmaltz odˢ ſchmer das da͗ ge=
+F120-051r,16
+lüttret ſy, mít derſelbn̄ ſalb bedellū vnd apponatū vnd mach allweg uoˢ aínē tampff mít tufftſtaín oder
+mít mílſtaín vnd troͤ yff eſſích· Daruff vnd ſalb In Dan̄ darna͗ ch vnd Lege Im dan̄ das ꝑflaſter dar=
+F120-051r,17
+ẃbeˢ ſo macht es das wíder Línd ain ſalb ſenfttet vnd Líndret WElcheˢ nun aín koſtlích guͦ t ſalb woͤ ll
+Die den ſchmertzn̄ der ſch=
+F120-051r,18
+ultern des buchs vnd der níerē der lendín Díe muͦ tter der wýbe vnd zuͦ allen ſtettn̄ der ſpanaudrē
+mínDert Der nym darzu mayēſchmaltz dz vngeſaltzn̄ íſt· ííj· f③ vnd vyeloͤ l. íj̲· f③ Enttenſchmaltz Rínderſchmaltz Dz
+fryſch ſye yedz· ij. lot vnd müſchen wachs Darundeˢ als uíl dich duncket Das es gnuͦ g ſy vnd ſalb damít díe ſtatt da Im we
+ſý So hailt Im der ſiechtag vnd gaut Im hínweg aín ſalb zuͦ m houpt íTem Nym Roſenoͤ l· íj. loͤ ffel uol, aýr=
+F120-051v,01
+cla͗ r aíns ayes Roſenwaſſer. j· loͤ ffel uol eſſích aín weníg vnD. j· loͤ ffel uol terꝑentín gewaͤſchn̄ mít
+roſen
+F120-051v,02
+waſſer Das alles wol durchaín=
+F120-051v,03
+ander gemuſt vnd geclo̲fft werd dz iſt aín. guͦ tte ſalb zuͦ m houpt ć Vngentū albū. in. Io· Stockar
+JTem Nym Ceruſe Das iſt blýwýß Líta=
+F120-051v,04
+gírū Das íſt Sílber glet odˢ blyglettí Teˢa ſígíllata Das íſt wiß hundstreck vnd geleſtn̄ kalck yedz glích
+uíl vnd aýrclar Roſoͤ l. Vnd Ruͤ re es ín dínē blyē morſer vnD ríb es bis es ſchíer gruͤ =
+F120-051v,05
+locht werd ſo Iſt es gerecht vnd guͦ t wílt du aber wíſſen wa͗ rzuͦ ſy guͦ t iſt/ zu altn̄ vˢſert③ ſchadn̄ Ouch
+wen̄ ſich aín vˢꝑrent hett es waͤr mít dē fuͤ re oder waſſeˢ Dz hell bla͗ ttrn̄ vff wíſtn̄ ſo nym aín ſcher vnd ſchníD díe blautern
+all vff vnd nym dan̄ díe ſalb vnd ſtrích ſy vm̄ vnd vff den ſchadn̄ wílt du aber gern So nym zu der ſalb ditz ſtuck Nȳ íj̲·
+lb⑩ blly by aínē kanttengíeſſeˢ vnd bren̄ es zu buluer vnD weſch das bulueˢ mít Roſenwaſſer oder nachtſchatt③waſſer
+Vnd müſchen es o͗ch In díe ſalb vnd nym blý
+F120-051v,06
+glett. íj̲· lb⑩ vnd mach es In aíner glu͗t zu. víííj· ma͗ l gluͤ ent̄ vnd loͤ ſch mít Roſenwaſſeˢ Vnd rýb es
+wol als uorgeſchríbn̄ ſta͗ t Itm̄ dítz Iſt aín gaͤlvnd koſtLíchn̄ ſalb In Díe fryſche wunden dz ra=
+F120-051v,07
+íníget ſer ć íTem Díſzna͗ chgeſchríbn̄ gaͤl waích ſaͤlb=
+F120-051v,08
+lín· ſol man vff ſchLyßlin vnd an maý=
+F120-051v,09
+ßel tuncken wan̄ gehoͤ rt aller baſeſt zu frýſchn̄ wundn̄ vnd loͤ chnˢ vnd íſt koſtlích vnd vaſt guͦ t wan̄
+es ha͗ t gemacht doctoˢ zuͦ vlme Vnd darzu nym Radis yezos. z⑨. j. ij. Dz iſt vyelwurtz fa⑩ fe· gᵉcí· z⑨. ij. Das iſt fenū
+gᵉcūmel Thuˢis an⑩ z iij Maſtix an⑩ z iij Sarccocolle an⑩ z iij Mirre an⑩ z iij Vitella iiij an⑩ z iij Terpentíne Das Iſt
+gloriet. lb⑩· j· ij· fa· or· Das iſt bonomel an⑩. z⑨. ij· fa· fa· Das iſt wichn̄mel an⑩. z⑨. ij· Díſe ſtuck thuͦ alleſampt In
+aínen morſer vnD ruͤ r ſy vnDeraínander ſo Iſt es dan̄ gerecht vnd uaſt guͦ t Vngentū albū DIe mach alſo Sý kuͤ let vnd ſtíll=
+F120-051v,10
+et Nym. íííj· lot blýwíß/ vnD íííj. lot marmelſpat Den marmel ſetz vff aín gluͦ t vntz er nit mer ſafftz
+hab vnD tuͦ es zu Dem blýwíß vff den ríbſtaín vnd rib es claín vnd nym Dan̄· ij. lot geríbn̄ maſtíx vnD tuͦ das zu Dem
+buluˢ vnd. j̲. lot glettí Díe ouch geríbn̄ ſý vnD thuͦ ſy zu dem vorgntn̄ bulueˢ Nym. ij. lot gumí arabícō thuͦ den̄ In ain
+lidlín uol eſſích vnd Lauß es DarIn̄ ſta͗ n íj tag So Du den̄ aín ſalb wilt machn̄ ſo müſch Den eſſích vnder Das bulueˢ
+vnd Lauß Den gumí heruß vnD ruͤ r es ín aínē morſeˢ bís es zu aínē muͤ ſlín werde dan̄ nym aín muſchel uol gloríet vnD
+ſchýtt es darIm vnd· j̲. f③ roſwaſſeˢ oder oͤ l/ thuͦ es ouch darzuͦ vnd ruͤ r es ouch vnDeraínander. j̲. ſtund Dan̄ nym hyrßn̄
+vnſchlit als groß als aín aý zerlauß es vnd ſchutz o͗ch ín dz beckín vnd ruͤ re es aber. j̲· ſtund ſo iſt es gerecht Vngentū
+fuſtū Ungentū fuſtū mach alſo Ným bomoͤ l íj̲ lb⑩· wachs viij lot ꝑic③ naualís Dz geſígn̄ ſý vnd gumí Edrí yedz· íííj· lot
+vnd coloſomíū íííj lot vnd maſtíx galbaní. alibani vnd gloríet yedz ij lot· thuͦ das oͤ l vff aín gluͦ t bis es ſíed Darna͗ ch tuͦ Das
+wachs darín vnd ſo das o͗ch zerga=
+F120-051v,11
+ngn̄ ſy So tuͦ den colofomíū vnd ꝑegula vnd den̄ den gumí vnd gloríet o͗ch DarIn VnD zum leſt③
+Das buluer maſtíx vnd alíobaní vn̄ ruͤ r es uaſt wol mít ainer ſpatula ob dem feür bis es wol getemꝑírt. werd Dan̄ behalt es
+vnd iſt guͦ t vn̄ raíníget all wund② vnd haílt aín guͦ t ꝑꝑopulíū Mach alſo Nym ꝑeldenzapffen vnd ſtoß Díe gar wol vnd nym
+íííj lb⑩ raínbergín ſpeck vnd ſtoß den ouch mit den beldn̄ zapff③ vnd Lauß es ij odˢ iij tag ſta͗ n vnd ným ſchwartzwauge
+Ochſenzung③ nachtſchattn̄· bilſen huſwurtz muͤ r=
+F120-051v,12
+ꝑfeffeˢ· Vyelkrut. Latích wílde mur=
+F120-051v,13
+ruttn̄ vnd ſtaínfarn yedz vj lot Díe ſtoß zuͦ m erſtn̄ vnD müſche vndˢ Das vorgn̄t ſalb vnD Lauß Den̄
+ſta͗ n v· tag vnd am vj tag nym j lb⑩ guͦ tz wíns vnd ſüd Díe ſalb vntz ſýe Inſíed vnd ruͤ r es mit aíner ſꝑattel Darna͗ ch behalt
+es vnd ſích es durch aín tuͦ ch odˢ ſack ain Dyalteeí Das mach alſo Nym maýenanckē wachs hartz· hirßín vnſchlít fe· grecū
+vnd aín weníg bomöl Vnd temꝑir Das vnderaínander ſo iſt es gerecht/ HIena͗ ch uolget noch mer aín· nutzlich materín
+Von menígerlaý vßerweltn̄ pfLaſſtrˢn wie man die ma=
+F120-051v,14
+chn̄ nützn̄ vnd bruchn̄ ſol zu der wunDErtzný ain guͦ t gelpflaſteˢ zu den wund② JTem wíLt du aín
+guͦ t gelꝑflaſteˢ machn̄ So nym vnſchlýt vnd hartz vnd wachs vnd alberbroſt darInn ge=
+F120-051v,15
+ſott③ vnd wan̄ Du das machen wílt So ným aín weníg bomoͤ l dar=
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+6
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+F120-051v,16
+In es wurd ſunſt zu hert vnd wen̄ du das ꝑflaſter guͦ t wilt machen· So nym maſtíx vnd wýro͗ch darIn
+So hauſt du aín guͦ t ꝑflaſteˢ zu alln̄ wunden Brun pflaſteˢ Mach alſo Nym íj lb⑩ ſchwínís ſchmaltz vnd j lb⑩ glettí Lauſz
+es vnderaínandeˢ ſíeden wan̄ es ſíed ſo ſchýtt allweg íííj tropff③ eſſíchs dar=
+F120-051v,17
+In bís das du lecht j̲ glas uol dar
+F120-051v,18
+In goſſen hauſt· ſo íſt es gerecht ć Graw plaſteˢ íTem ain guͦ t Graw pflaſteˢ mach alſo Nym glett· íj·
+lot kalmís. íííj· lot· blywíß. ij· lot· maſtíx wyro͗ch vnd mírrē yedz· j. quíntlín vnd ſtoſz das zuſamen ín aínē morſerſtaín·
+vnd thuͦ eſſích darzuͦ vnd Lauſz es ẃbˢ nacht ſta͗ n vnd ſüd den eſſích vnd Lauß es ẃbernacht ſta͗ n vnd Den̄ thuͦ dz bomoͤ l
+darzuͦ vnd Lauſz es aber ſíedn̄ vnd vˢſuͦ ch es wan̄ es zu Dick odˢ zu Línd ſín ć ć/ Rot pflaſteˢ íTem wílt du aín guͦ t Rot
+ꝑflaſteˢ machn̄ So nym hartz wachs honíg Schwíníſchmaltz eſſích vnd Roͤ ttelſtaín yedz glich uíl vnd Lauſz es ſíeden vff j̲
+ſtund ſo íſt es beraýt Graw ꝑflaſteˢ ITem aín graw ꝑflaſteˢ mach alſo vnd iſt uaſt guͦ t vnd haýlt all alt· wunDen an den
+ſchínbaínē oder wa͗ boͤ ſe loͤ cher ſínd itm̄ Nym dz erſtn̄ aín ſtaín hayſſet kalmísſtain den zerſtoß zebuluer vnd dz nym j̲ lb⑩
+vnd glettín die zeˢibn̄ ſy j̲ f③ dar=
+F120-051v,19
+under thuͦ die íj ſtuck ín ain glaſírtes becherlín das ſtarck vnd nym bomoͤ l mít Dem andern ſo du es
+ẃber ſetzeſt ſo es vˢſchamet vnd dícket ſo ſetz es Den̄ ẃber den herd da͗ ſol kaín kol by ſín Es ſellet̄ guͦ t koLn ſin vnd kaín
+flam̄ vnd ným ain krýſlín mít ſtarckem Eſſích vnd tuͦ das vnder dz bulueˢ vnD wíder ẃber die gluͦ t vnd Lauß es erwalln̄
+vnd den̄ darundeˢ als groß als aín nuß gewaſchn̄ hartz vnd als uíl wachs vnd lauſz es ſíedn̄ mitaínander gemaͤchlýt Wan̄ du
+es vˢſuͦ chn̄ wilt ob es gnuͦ g habe oder nít, ſo troͤ ff ain tropff③ vff aín kaltn̄ ſtaín der ſuber ſý Vnd wen̄ es Dích hert guͦ g
+duncket ſo heb es den̄ ab dem füre Vnd ber es zuſamen als wachs mit bomoͤ l ſo iſt es gere=
+F120-052r,01
+cht ć Rott ꝑflaſteˢ íTem wílt du aín guͦ t Rott ꝑflaſteˢ mach̄ So nym· j· f③ wachs vnd· j. f③ ſchaͤff③
+vnſchlýt/· ííj· lot ſuber hartz zer
+F120-052r,02
+Lauß das vnderaínander ob aínē fuͤ re vnd ruͤ r der bamínícā DarIn vnd Lauß es dan̄ kalt werdn̄ ſo
+hauſt du aín uaſt Rot ꝑflaſter ain guͦ t appoſtolícū ITem das mach alſo Nym. j̲· lot bom=
+F120-052r,03
+oͤ l. j̲. lot glettí. íj. Lot terꝑentín· j̲. lot fe· gᵉ· j̲· lot hyrſzín vnſchlýtt Da Lauß alles vnderaínander
+zerga͗ n In aínˢ ꝑfannē vnD Lauß ſyeDen Vnnd nym aín beckín uol waſſer vndla͗ ß aín troꝑff③ darín ualln̄ ſo ſícheſt du ob
+es gerecht iſt odˢ nít ć wund pflaſteˢ ITem wilt du ditz ꝑflaſteˢ machn̄ So nym roſzhoníg· j̲· lb⑩ Thuͦ Darzuͦ gerſtn̄mel
+oDer mülſto͗b. fe. gᵉ.mel vnd mach daruß aín pflaſter zu alln̄ frýſchn̄ wund② Brun pflaſteˢ JTem ain brun ꝑflaſteˢ mach
+alſo Nym. j. lb⑩ glett· íj· lb⑩ bomoͤ l. j· f③ wachs v. lot gloriet. íííj. lot ga=
+F120-052r,04
+lbaní temꝑírs alles vnderaínander ain pflaſteˢ zu alln̄ ſchadn̄ jTem Nym darzuͦ Roſoͤ l vnd gloríet yedz
+glích vnd ruͤ r es vnder fenū gͤ cū=
+F120-052r,05
+mel yedz glích vnd mach aín ꝑflaſtˢ thuͦ Darzuͦ íj lot mírrā· j lot fír=
+F120-052r,06
+nís Dz claín gepuluert das iſt guͦ t zu alln̄ ſchaDn̄ ć aín ꝑflaſteˢ haíſt auícenā íTem Nyˢm aín wyſz
+Línítuͤ chLín dz ſuber ſy Das ſtoß zu buluˢ klaín· Dan̄ nym Roſoͤ l vnd leg darín galba=
+F120-052r,07
+nū vntz er zerſchmeltz vnd geꝑrant holwurtz ouch geꝑuluert mach daruß aín ꝑflaſteˢ ain grín ꝑflaſeˢ
+íTem aín grín ꝑflaſteˢ das mach alſo Ným wegrichſafft yettlích, vff ain ſydel Garbn̄ſaft/ ouch vff j ſídel j̲· lb⑩ hartz· j̲· f③
+wachs. j. f③ vnſchlýt Dz hirßin ſy· j̲· f③ terꝑentín vnd. íj. lot maſtíx alſo ha͗ ſt du das grín ꝑflaſtˢ aín Gelꝑflaſteˢ WIlt du
+aín guͦ t gelꝑflaſtˢ mach̄ zu fryſchn̄ wunden So ným Boͤ ckín vnſchlytt hemlíng vnſchlytt vnd hyrßín vnſchlýtt yedz glích
+wíß hartz· íj̲· f③ wachs. j̲· f③· fe· gᵉ· ge=
+F120-052r,08
+ſtoſſen gar klaín ín aínē morſeˢ vn̄ glettín· j̲· f③· thuͦ die ſtuck alle In aín ꝑfannē vnd ſüd vnD ruͤ r es·
+wol vnd ſchýt dan̄ ẃber aín wíl Roßhoníg darín ſo wirt ſy Línd bís ſy gnuͦ g geſott③ ſy ſo thuͦ ſy dān ab Dem füre vnd ruͤ r
+es mít aínē bríg=
+F120-052r,09
+el vntz es kalt werd Dz du aínē fíngˢ wol darInn habn̄ magſt So Nym Dan̄ ger͗ ſtn̄mel wíckenmel vnd
+bonomel yedz glích vnd ſchütt=
+F120-052r,10
+el es wol durchaínander vnd ſaͤge es den̄ darín vnd ruͤ r es wol Durch
+F120-052r,11
+aínanDer bis es an Díe ꝑfannē woͤ ll hertn̄ ſo ſchýtt es Dan̄ ín ain Irdín büchs VnD thuͦ vor Lang aín
+weníg ſaffrā Darunder ſo es ſíedn̄ woͤ ll ob Dem füre ſo iſt es gerecht aín andeˢ brun ꝑflaſteˢ NIm xxíííj· Lot bomoͤ l xx Lot
+eſſích Glettí. xvííj. lot wachs. íííj. lot· mírrē· j. lot maſtíx. j̲. lot wírouch j̲. lot Nym das bomoͤ l zuerſt③ ín Die ꝑfannē
+vnd thuͦ den eſſích vnD glettí darIn Vnd ruͤ r das vndeˢ=
+F120-052r,12
+aínanDer In dem keſſel bys es díck· werde als aín brý Vnd Lauß es den̄ alſo ſta͗ n bis du den maſtíx
+vnd wý=
+F120-052r,13
+ro͗ch geſtoſſen̄ hauſt vnd ſo thuͦ den̄ yettlichs buluˢ ſondˢ ín aín bríeflín· vnd ſetz den̄ Díe ꝑfannē
+wíDˢ vff Die gluͦ t vnd Lauß es ſíedn̄ bis es bla͗ =
+F120-052r,14
+ttren gewýnnet vnd vff gewílt, ſo tuͦ Den̄ darIn Dz wachs vnnd Lauß ſíedn̄ bis dz es kaín blauttrē
+gewýnnē So ſchýtt darIn· maſtíx· mírrē vnd den wíro͗ch Den̄ ſo er=
+F120-052r,15
+ken̄ es ín aínē waſſer ob es zu hert odˢ zu Línd ſýe Dan̄ ſo bere es vß mit bomoͤ l ain Rot ꝑflaſteˢ ẃbeˢ
+baínbrích② jTem aín guͦ t Rot ꝑflaſteˢ ẃber baín=
+F120-052r,16
+brüch Nym aín weníg hýrßín vnd ſchaͤffín vnſchlýt vnd aín weníg Ríndermarck aín weníg hartz vn̄
+wachs vnd terꝑentín Lauſz es alles ín aíneˢ ꝑfannē wol ſíedn̄ aín guͦ t wýl vnd mach dan̄ aín· buluer vß aínē ſtaín haíſſet
+beˢa=
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+7
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+F120-052r,17
+míní vnd ruͤ r das buluer DarIn vnd walwurtzbuluˢ, vnd íj̲ f③ rotz wachs ſo wírt es rot Das íſt dz
+ꝑflaſter von der hochē ſýnne Vnd íſt aín guͦ t ho͗ꝑtſtuck vnd wol bewert Ditz pflaſteˢ haiſſet gra⑩ dei WIlt du aín guͦ t
+pflaſteˢ mach̄ das hayſſet Gra⑩ Dei das· haut Den namē Darum̄ dz man nit bald ſins glíchs Víndet alſo bald hailt ſy vnD/
+alſo uil tugenden haut es an Im vnd iſt guͦ t zu alln̄ ſchadn̄ Ným wiß wachs hartz vnd gumi arabícū yedz. j̲· f③ gloríett j̲·
+f③· maſtix mírren vnD wíro͗ch yedz j lot Dz ſol zu bulueˢ geſtoßē ſin vnd ſchýtt es in wiſſen wín vnd DarInn geſottn̄ ſy
+bethonicū Verbenē Centa͗ r· bibínellkrut Roß
+F120-052r,18
+míntzn̄ Saníggel Garbn̄ Spítzíg
+F120-052v,01
+wegrich agrímoniē vnd fenchel yedz j· hanDuol vnd darna͗ ch nym es Daruß vnd machs wol grín
+Netz Din hend mít frown̄mílch vnd bere es Den̄ vff zu zapff③ ſo iſt es Den̄ guͦ t vnd gerecht Des hertzogn̄ grín ꝑflaſteˢ
+iTem wilt Du machn̄ ain guͦ t grín ꝑflaſteˢ das haut o͗ch gemachet maiſteˢ peteˢ dz hertzogn̄ wundartzt wan̄ ſy haílt gar
+uaſt macht flayſch wachſen ín allen ſchaden Nym Spitz=
+F120-052v,02
+ígwegrích· Wallwurtzkrut brunellen· bethonien̄· bibínelln̄· verbena· müſoͤ rlín
+F120-052v,03
+krut· Garbn̄· hundſzungn̄ oder och
+F120-052v,04
+ſenzungē· Vnd katzn̄zagelkrut yedz· j· handuol Die kruͤ tteˢ ſtoß alle wol vnd ſüd ſy den̄ ín zway lb⑩
+vnd· j· f③ hemlíngs vnschlýt gar wol Darna͗ ch ſich es durch ain tuoch Vnd nym Dan̄ darzuͦ wachs hartz Vnd galbanū yedz·
+j̲· lb⑩ vnd íj lot vnd nym dan̄ aín gumí hayſſet ſac͛ cͦ elle. j̲· f③ vnd gloríet. íj̲· f③ dz tuͦ darzuͦ vnd erlauſz es vnDeraín=
+F120-052v,05
+andeˢ bys das ſy zerſchmeltz ſo ha͗ ſt Du aín guͦ t ꝑflaſteˢ Ditz ꝑflaſteˢ waícht vnd zyttíget Darzu nym
+ybſchn̄ wurtzn̄ als uil Du den̄ dz ꝑflaſters machē wilt. ſchníd ſy claín vnd ſüd ſy In aíner ꝑfannen mít waſſer bis Das es
+línD vnd Díck wírt vnd ruͤ r es mít aíner ſpattel vntz vff aín wýl Das es mít anbrýn̄ Ouch wilt du gern ſo ným margat
+oͤ ꝑffel ſchoͤ lff③ vnd ſud es ouch darbý aber wíltu gern Du bedarfftz der ſchoͤ lff③ nütz vnd ſo Du aín geſchwaͤr hauſt ſo
+nym Dz tailglinS vnD ſtrích es vff aín tuͦ ch vnd bínd es Darüber ſo Líndret vnd zýttiget es· Dan̄ ſo· ſchníd vnd thuͦ es vff
+darna͗ ch aín maíßel Darin vnd· j· gelꝑflaſteˢ Darüber Aín guͦ t iudenpflaſteˢ WIlt du machn̄ ain Judn̄pfla
+F120-052v,06
+ſter So nym hußwurtz na=
+F120-052v,07
+cht③ waſſeˢ Staínꝑfeffer Saniggel haídíſch wundkrut vnd Garwē· Die groß vnd klaínē walwurtz yſ=
+F120-052v,08
+enkrut ſchwartz bethoníē Den guld② ſaníggel vnd bibínell yedz. íj· hand=
+F120-052v,09
+uol. vnd ným. j· lb⑩ terpentín vnd j̲· lb⑩ maýenhartz wiſſen wyro͗ch· vnd maſtix yedz. j. f③ die
+zwaýe ſol man claínſtoßen vnd· j· f③ wiſzwín Dz allerbesſt③ ſo man In geha͗ n mag vnd frown̄mílch w̄ aínē knaben Du
+ſolt dz erſt③ Den ſafft vnd den wín mítaínander ſíeden vntz es halb íngeſied· thuͦ dan̄ die mílch ouch Darín vnd Lauß
+o͗ch ſiedn̄ tuͦ Dan̄ den maſtix vnd wiro͗ch o͗ch darIn Dan̄ Dz wachs vnd terpē=
+F120-052v,10
+tín vnd Dz hartz o͗ch darín vndla͗ ß es ſiedn̄ vntz es díck vnd klotzet wírt So würck es den̄ mít den·
+hendn̄ als uaſt du kanſt vnd magſt/ aber ain iudenpflaſteˢ WIlt du machn̄ ain guͦ t Judn̄
+F120-052v,11
+pflaſteˢ So ným huſwurtz nachtſchattn̄ Buggen Staínꝑfeffeˢ Saniggel haidiſch wundkrut· garwē
+Spitzigenwegrich Verbena bethoníen haſelwurtz oͤ pffelkern agrímoníen margat oͤ pffel buchſpeck Der krutn̄ ným glích uíl
+darna͗ ch du machn̄ wílt Den̄ ſo nym vnꝑrucht wachs vnd mach den̄ vß den yetzge=
+F120-052v,12
+meltn̄ ſtucken kügelín vnd trückne es an der ſunnē bis es wíß werd Ným dan̄· j̲· lb⑩ loroͤ l· j̲· lb⑩
+bomoͤ l vnd· j̲· lb⑩ gloríet vnd· j· glas uol prantzwín Díe ſtuck zerlauſz In aíneˢ ꝑfannē vff koln vnd krutz ſafft Lauß heruß
+Vnd thuͦ das ſafft in aín keſſel vnd ſüd es vntz es ſcha͗ men werd Den ſchom ſchoͤ ppff von den kruͤ ttˢ in die pfannē vnd
+erlauß es vnderainander vnd tuͦ ain glas uol frown̄mílch dar
+F120-052v,13
+zuͦ Die ainē knabn̄ ha͗ t geſuͤ get· vnd Lauß es ſiedn̄ bis es Dickwírt vnd thuͦ es den̄ herab Vnnd ným·
+ȷ͗ · ſchifflín uol frowēmílch vnd ſchoͤ pff das pflaſter darIn vntz es Dick werd ſo balle es vß vnd bere es als wachs vnd das Im
+keſſel belib dz ſuͤ de es bis es díck werd Den̄ ſo ſchoͤ pff abeˢ In die milch als du vor geth͗an ha͗ ſt das iſt das recht pflaſteˢ vnd
+iſt guͦ t zu allen̄ wunDen vnD ſch=
+F120-052v,14
+adn̄ Die alt ſínd vnd zu den füſtel vnd krepß vnd iſt a͗ n alln̄ zwífel guͦ t vnD gerecht aín guͦ t ſtarck
+ziechꝑflaſteˢ wen̄ aíner mít aín ꝑfyl geſchoſſen wirt od mit aínˢ büchſenkugel jTem ſo aíneˢ geſchoſſen wírt mít aínē ꝑfýl
+oDˢ büchſenkugel vnD das der ꝑfýl oder kugel noch In Im ſtecket oDer lýt So mach aín ſtarck pflaſteˢ alſo Ným agrímoníē
+vnd guͦ t ſtaínfarn Die íj ſtuck ſolt u wol vnderaínander ſtoſſen vnd aín guͦ ttē handuol zyttloſen wurtz ſtoß ouch damít
+VnD nym ij lot magnetē
+F120-052v,15
+ſtaín den magnetn̄ſtaín ſtoß In zu buluˢ vnD thu es zu den vorgentn̄ ſtucken vnD temꝑir es wol
+Durch
+F120-052v,16
+aínander Darnach nym Raínbergín ſchmer vnD haſenſchmer vnd gumi arabicō vnd ſo es beraýt iſt
+ſo mach aín ꝑflaſter Daruß vnd leg es ẃber das loch da͗ der ꝑfýl oder kugel In gangn̄ íſt So vindeſt du den pfyl odˢ kugel
+an morgens vor Dem Loch Ob aber Das nít geſchech̄ ſo Leg aín ander neẃ ꝑflaſteˢ Darübˢ Vnd geſchicht das· dz du es
+vor dem Loch víndeſt So mach Im aín· tranck vß wechaltuˢwurtz vnd erwoͤ ll Die In fryſchm̄ waſſer Vn̄ gíb Im das zu
+tríncken Darnach ſüde agrímoníe ín wín vnd waͤſch im Das Loch damít ć ditz pflaſteˢ hayſt dyalteí jTem ditz pflaſteˢ
+haíſſet Dyalteí· wz du bald wilt haíln̄ dz Lege· daruff Ným wiß hartz j lb⑩ vnd ſüde es vntz es numē ſieden woͤ ll vnD
+ſtillſtand So ným Dan̄ aín beckín uol kaltz waſſer vnD nym aínen neẃen beſem vnd güß das hartz DarDurch ín dz waſſer
+ſo werdent Dan̄ zeꝑfflín Die leg dan̄ das ſy wol trucknet̄ vnd rib es den̄ vff aín=
+F120-052v,17
+em Ribſtaín zubuluer vnd thuͦ es in aín meſſínpfannē vnD thuͦ dar
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+8
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+F120-052v,18
+zu íííj lot bomoͤ l j Lot geribn̄ ma=
+F120-053r,01
+ſtíx· iiij· Lot wachs vnD thuͦ es ẃbˢ aín gluͦ t vnD lauß es ſieDn̄ vnd wan̄ die ꝑfan̄ vol woll werden ſo
+heb es herab vnd Lauß es wíder níDer ſitzn̄ vnd tuͦ dan̄ j nuſſchal uol Eſſich darín vnd Lauß es ſíttlich̄ ſiedn̄ bys Das es
+Durch ga͗ t vnnD ſtíllſta͗ t Dan̄ ſíche es Durch aín· tuͦ ch ẃber aín beckín uoll waſſeˢ VnD bere es Dan̄ vß mít bomoͤ l zu
+zolggn̄ vnd behaltz Dítz ꝑflaſteˢ haiſſet Eroníū jTem ditz pflaſter haiſſet Eroníū vnd iſt guͦ t zu allen ſchaDen ſonderlích zu
+baínbríchn̄ Itm̄ Nym Schífflech Das von Dem mer lomet vnd ſtoße Das wol vnd wachs· íííj· lot armo=
+F120-053r,02
+níacū terpentín Colofomíū vnd ſaff=
+F120-053r,03
+ran yeDz· ij· lot vnd ſtoß ííj quíntlí aloe Eꝑatícū vnd wíro͗ch vnd mírrē yedz ij lot apponatū vnd
+glabanū· ſtorax maſtíx· aland· fe· grecū· holwurtz vnd gumí· arabicū yedz· vj· quíntlín· bedellū vnd hyrßhorn yedz iij
+quíntlin· ſílbˢ glett ij̲ quíntlin mach dz glich als Das apponatū ain Rot ꝑflaſteˢ JTem Nym· j̲· mauß eſſích· j̲· lb⑩ bom=
+F120-053r,04
+oͤ l· j̲· lb⑩ ſchwínís ſchmaltz Thuͦ zuſamē in aín ꝑfannē vndlaß es zerga͗ n vnd nym Dan̄· ij· lb⑩ rote
+glettín wolgeꝑuluert vnd ſchyt es DarIn vnD· íííj· Lot bolū armenícū gebuluert thuͦ es ouch darín vnd ruͤ r es uaſt wol
+durchaínander vnd ným dan̄ aín weníg bock vnſchlýt vnd thuͦ es o͗ch darzuͦ ſo iſt es gerecht vnd guͦ t aín ander ꝑflaſteˢ
+deßglích Darzuͦ Ným Terꝑentín vnd kuͤ
+F120-053r,05
+marck yedz j lb⑩ vnd j̲ lb⑩ wa=
+F120-053r,06
+chs ErLauß das ín aíneˢ ꝑfannen̄ Darna͗ ch ným ala͗ n vnd wiſſen ga=
+F120-053r,07
+htzn̄ſtaín yedz j lot Dan̄ ſo ným DryackerS· ſpa͗ ngrín yedz· ííj· quíntlín Die Spa͗ ngrín thu zuͦ m Leſtn̄
+darIn vnd mach Daruß ain ſalbn̄ die kompt von aínē iuden ain guͦ t deˢpflaſteˢ Das mach aſo Ným ybſchn̄ wurtzn̄ vnd
+ſchníd ſy claín Dan̄ ſo· ným margatkern vnd ſchoͤ lff③ vnd thu͗ es ín aín ꝑfannē mit waſſeˢ vnd Lauſz es ij ſtund ſíedn̄
+vnd ruͤ r es. wol Dz es nit an brynnē Darna͗ ch ſchítz ín aín morſer vnd ſtoß es wol vnD wen̄ es gnuͦ g geſtoſſen ſy So
+thuͦ Gerſtenmel bonomel yedz iij Loͤ ffel uor Darunder vnD ſtoß den̄ nach mer Vndtz du kaín mel mer ſecheſt wan̄ du
+es bruchn̄ wílt ſo werm es voˢ mit roſoͤ l vnd bínds warm ẃber aín geſchwulſt Ditz alleˢ Edelſt pflaſteˢ íſt Sant Maríē
+magDalenē ITem wilt du das machn̄ dz edel ꝑflaſter Das Lucidaríus ſant dem haydíſchn̄ maiſteˢ ariſtotilon Durch Lieb
+vnd Inn früntſchafft Des· hailt all wunDn̄ vnd all ſchadn̄ waruf mā ſy Leget vnd da͗ bedarff man kaín ſalbn̄ mer zu thuͦ n·
+wan̄ ditz ꝑflaſter thuͦ tz alles allaín Nym Roͤ ſol j f③ Loroͤ l j f③ vnd· jlot biberge͗ l Dz ſol mā zuſamē temꝑ=
+F120-053r,08
+írn Nym Dan̄ j lot maſtix aloes augſtaín miˢen· tímēta· ſerpína galba=
+F120-053r,09
+ín· achamachía aiponaij vnD guͦ tz Dryackers yeDz j lot DaS temꝑir all=
+F120-053r,10
+es vnderaínander Dz bedarff kaineˢ ſalbn̄ mer wan̄ man will Das· dz Die ſalb ſye Damít vnſern hernˢ
+mít ſalbet Darum ſo hab ſy líeb ain Doͤ ˢꝑflaſteˢ ITem ain koſtlích guͦ t doͤ ˢꝑflaſteˢ zuͦ boͤ ſen hitzígn̄ vnd geſchwolnē ſchad②
+So ným aínē laym Daruff mā brot bachn̄ hab/ zerſtoß In vnd ſchytt aín hayſſe Loug Daran vnd bínd es ſo wermeſt du es
+erlidn̄ magſt ẃbeˢ/ Den ſchadn̄ ć aín grín ꝑfalſteˢ ITem aín guͦ t grín pflaſteˢ dz raíní=
+F120-053r,11
+get all wundn̄ Nym ij lb⑩ hartz j lb⑩ vnſchlýt· j lb⑩ ſchwíníſchmaltz j̲ f③ wachs· j loͤ ffel uol
+mílchſchmaltz Thuͦ díe ſtuck all ín aín ꝑfan͗nē vn̄ Lauß es vnderainandˢ zerga͗ n wan̄ es zergn̄ ſy ſo Lauß es ẃberſchlach̄ vn̄
+thuͦ darIn ſpa͗ ngrín bis dich gruͤ ne gnu͗g Dunck ſo ha͗ ſt du es guͦ t ain gelpflaſteˢ ITem aín gelꝑflaſteˢ das mach alſo Nym. ij̲.
+lb⑩ hartz. j̲. lb⑩ vnſchlytt íj loͤ ffel uol ſchwiniſchmaltz j f③ wachs j· lot mílchſchmaltz Tuͦ die ſtuck alle In ain pfannē
+vnd Lauß zerga͗ n vnd wan̄ es zergang③ ſy ſo Lauß erkaltn̄ Doch dz es nit gar geſtand So nym den̄ vj ayr vn̄ ruͤ r es darundˢ
+mit ainē brügel ſo iſt es den̄ guͦ t ć ſchwartz pflaſteˢ ITem ain Schwartz ꝑflaſteˢ mach alſo Nym. ij. lb⑩ gLettín· íj· lb⑩
+altberg③ ſchmer· j· f③ wiß eſſich· j· f③ bom=
+F120-053r,12
+oͤ l vnd aín weníg kuꝑfeˢaͤſchn̄ vnd ain weníg terpentin Dz temꝑir vndˢaínandˢ ob aínˢ gluͦ t vn̄ Lauß
+ſiedn̄ vntz es brun wirt vnd vˢſuͦ chs vff ainē ſta͗ n Laut es ſich bern̄ ſo ha͗ t es gnuͦ g vnD iſt gut zu aiſßn̄ vnd geſchwern̄
+HIena͗ ch ſta͗ nd geſchribn̄ Die vſſer=
+F120-053r,13
+weltn̄ koſtlichn̄ buLueˢ zu Der wund
+F120-053r,14
+ertzný wie man Die nützē vnd bruch̄ ſol ain buluˢ zu alln̄ wund② WIlt Du ain edel guͦ t bulueˢ
+machn̄ zu allen wunden Das hailt vnd macht flaíſch wachſen Vnd für all ſchütz Vnd ſtích vnD geſchwulſt So nym aloes
+vnd trackenbluͦ t· Sarcocelle vnd wegrích
+F120-053r,15
+ſa͗ mē yeDz glich vnd ſtoß, das vnd=
+F120-053r,16
+eraínander zu bulueˢ vnd Leg es in díe fryſchn̄ wundn̄ ſo haílt es a͗ ne zwífel ain Etzbulueˢ iTem ain
+etzbulueˢ mach alſo Nym íiíj lot blaw augſtaín· tuͦ In· In ain lauſz=
+F120-053r,17
+becheˢ vnd bren̄ In bis es rot werd Vnd ným j̲ lot geríbn̄ ſolmat Dar=
+F120-053r,18
+under· ſo ha͗ ſt du aín guͦ t edel· etzbulueˢ ain bulueˢ Das bluͦ t vˢſtellet ITem Nym wiſſē wiro͗ch·
+trackebluͦ t bo=
+F120-053r,19
+lū· armenū· aloe· eꝑaticū vnd haſē
+F120-053r,20
+ha͗ r claíngeſchnittn̄ oder gepuluert Vnd müſch Des alles vnDerainandˢ mit ayrcla͗ r vnd werck vnd
+lege es den̄ ẃber die wunden vnd ſpr=
+F120-053r,21
+ich Díſen ſegen̄ ain Segn̄ Allmechtiger ewigeˢ barmhertzígeˢ gott ich bítt dich Durch Dín grund
+F120-053v,01
+Loſen Barmhertzígkaít durch Dínē hailígn̄. v· wunden Das ich das bluͦ t vnd die, wundn̄ vˢſtell mít
+krafft díneˢ hylff Raíne muͦ tter magt maría bytt dín hertz hebs kind Durch Dinˢ. v. laidn̄ wílln̄ Das er ſín bitters lidn̄ vnD
+ſterbn̄ an vns armē ſínder nit lauß vˢderbn̄ Vnd ſprích· ííj· pr⑩ nr⑩ vnd· ííj· aue maría ain bulueˢ dz bluͦ t vˢſtellet ITem
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+9
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+ain ander guͦ t bulueˢ Das dz bluͦ t vˢſtellet In flaíſchendn̄ wund② vnd vß alln̄ wunden vnd audren Nym bolu⑩ armenū
+Sanguís Dra=
+F120-053v,02
+conís· Lebenden kalch· giꝑs vítríol aloe eꝑaticū vnd haſenOͤrlin claín
+F120-053v,03
+geſchníttn̄ vnd geꝑuluert yedz glich uíl Vnd büttel es Durchaínander Vnd Leg es In die wundn̄ Vnd
+ſprích ouch Den uorgeſchríbn̄ ſeg③ Darzuͦ allmechtíger ewigeˢ ć ain bulueˢ zuͦ m zagel ITem wilt Du machn̄ aín bulueˢ
+zu Dem zagel Nym muſtatnuſz vnd bren̄ ſy an aínē meſſer ſꝑýtz vnd ným geꝑrantn̄ alanD ouch als uíl als Der muſtartnuß
+vmd ſtoß alles vnderaínander zuͦ buluˢ ſo iſt es gerecht vnd guͦ t aín bulueˢ dz trücknet jTem wilt du ain bulueˢ machen
+Das trücknet vnd hut zücht vn̄ macht wachſen So kouff In der a̲ o=
+F120-053v,04
+tegg odˢ Lauß dizs von fenedíg bríngē gríno blettlín mit ſchwartz̄ beren Die haíſſet̄ wͬ welſchn̄
+haidelberblettˢ Die ſtoß zu buluer vnd leg es in die wundn̄ ain bulueˢ für dz fig ITem aín guͦ t bulueˢ für Das fíg Nym
+nußbombluͤ ſt Das mach zu bulueˢ Vnd Leg Das vff die figwartz̄ Vnd Lauß es aín tag lígn̄ vff der figwartz̄ ſo vallet ſy herab
+aín buluˢ ITem aín guͦ t bulueˢ zu vˢhownē wundn̄ Nym Regenwürm vnd· bren̄ Die ín aínē neẃē hafen zuͦ buluˢ Das leg ín
+Den ſchadn̄ Das hillffet vaſt wol ain buluˢ trücknet ITem wilt Du aín guͦ t bulueˢ mach̄ Das trücknet vnd hailt all wund②
+Nym holwurtz maſtíx vnd gletí vn̄ rottn̄ fiſt vnd geꝑrantn̄ aland Díe nym aller glich vnd ſtoß buluer dar
+F120-053v,05
+uſz ſo ha͗ ſt aín guͦ t buluˢ aín buluˢ für fulflaíſch iTem̄ wilt Du machn̄ aín bulueˢ ín ful flaíſch In
+wundn̄ oder andnˢ Díngn̄ So ným wild kartn̄ vnnd bren̄ ſy mít ſengel vnd mít krut Vnd ſa͗ ý Dz buluer darín ſo weret
+es uaſt ain buluˢ zu flieſzendn̄ ſchadn̄ ITem das iſt aín bulueˢ zu flíeſſenden ſchadn̄ vnd díe vmb ſich eſſent Nym j. f③
+Ougſtaín vnd leg in vff aínē neẃn̄ ſche͗ bn̄ vnd ſetz ín vff aín gluͦ t ſo zerga͗ t er vnd gib Im uaſt hýtz ſo wirt er zubuluer Dan̄
+ſo ným aín weníg eſſích darzuͦ Vnd Lauß In brýnnen bis er Rot wírt ſo iſt es gnuͦ g vnd rib es dan̄ wol vnD behaltz ſchon
+ain buluˢ dz flaiſch zücht iTm̄ Das bulueˢ mach flaiſch wachſē Vnd hailt all wundn̄ Nym alioꝑa=
+F120-053v,06
+tícū wiſſen wiro͗ch· trackebluͦ t vnd ſarcocelli vnd buluer das zuſamē vnd leg es Dan̄ ín aín wunden
+ain buluˢ zum zagel ITem wan̄ diz dz zagel fulet Dar=
+F120-053v,07
+zuͦ mach ain buluer Nym aloe· eꝑatícū Litagír/ yedz íj lot mírrē j. lot buluˢ Das claín vnd weſch Den
+zagel mít aland waſſeˢ Dar=
+F120-053v,08
+na͗ ch ſaýe Das buluer darIn Ditz buluˢ trucknet ITem Ditz buluˢ Das trücknet Vaſt wol Ným
+Granatoͤ pffel ſchoͤ lffē vn̄ bren̄ ſy zuͦ buluˢ Darna͗ ch ſaͤý Dítz buluˢ vff die fígwartn̄ oDe͗ r andnˢ geꝑreſtn̄ Dz trücknet ſer Oder
+ným Ditz buluˢ iſt o͗ch dem glích für die gepreſt③ Du ſolt nemē Dz vß den· huͤ nermaͤglin vnd ſolt es wol brennē zu
+buluer vnd leg es o͗ch vff ſo͗=
+F120-053v,09
+llích vorgemelt ꝑreſt③ Dz iſt guͦ t ć aín Etzbuluˢ iTem wilt Du machn̄ aín etzbuluˢ ín ful flaýſch vnd
+das nit we
+F120-053v,10
+thuͦ t Vnd nit biſſet Der nem aín· murwerff③ Vnd buͤ luˢ Die In aínė neẃē hafen vnD Dz ſy nít breche
+Dan̄ ſo ríb ſy zu klaínē buluer VnD ſaͤy das vff ful flaíſch Dz tuͦ t nít we vnd iſt uaſt gerecht aín buluˢ zu dˢ naſen So ſy dir
+bluͦ ttet iTem Nym wild míntzn̄ vnd bulueˢ die claín vnd Leg es darna͗ ch in Díe naſzloͤ cher ſo vˢſta͗ t Das bluͦ t zu Derſelbn̄
+ſtund ć aín buLuˢ zu dem bra͗ nd ITem ſo ſich dˢ menſch vˢꝑrent Es ſy mít für oder mít waſſer So nym Crützwurtz Die da͗
+haiſſet grínd·
+F120-053v,11
+wurtz bren̄ dz zu buluer vnd tem=
+F120-053v,12
+ꝑír es mit aýrcla͗ r vnd leg es vff Den brand ſo hailet es ain Etzbulueˢ Item aín Etzbulueˢ für dz figbaín
+Ným kalch j f③ vnd j f③ reb=
+F120-053v,13
+eſchn̄ Dz ſüd vnderaínander wol· vnd ſo es Den̄ In ſied Dz ſy gar we=
+F120-053v,14
+níg ſý· ſo netz mít bomoͤ l vnd leg es vff den ſchadn̄ ſo iſſet es hínweg Ditz buluˢ hailt all wund②
+ITem aín edel guͦ t bulueˢ hailt all wund② vnd all flüß Nym colopho=
+F120-053v,15
+níū íj lb⑩ bolu⑩ armenū· x· lot maſtíx alibaní bibernellwurtz· yeDz j Lot Sanguís Draconís vj lot
+Duˢr roſen j̲ lot Díe ſtuck buluˢ alle claín vnderaínandˢ vnd behalt es HIena͗ ch will ich ẃch vnderwíſen vn̄ leren Von
+ettlíchen͗ vßerweltn̄ guͦ ttn̄ vnd koſtlíchn̄ Oͤlern wie man die ma=
+F120-053v,16
+chn̄ nützn̄ vnd bruchn̄ ſol zu allen ſchad② zu dem Erſtn̄ von dem Roſoͤ l vnd výeloͤ l WEr aín gu͗t
+Roſoͤ l odeˢ Výel
+F120-053v,17
+oͤ l woͤ ll machn̄ Der thuͦ Im alſo Nym íííj lot Roſzblettˢ odˢ výel
+F120-053v,18
+blettˢ· ſy ſyet̄ wiß oder rott Doch dz ſy fryſch vnd grín ſyet̄ vnd lege Díe íííj lot bletteˢ ín· íj̲· lib⑩
+bomol ín aín meſſínbeckín Vnd Lauß ſy ſta͗ n· xl· tag an Der ſonnē vnd ruͤ r ſy alltag vnD thuͦ ye frýſche darIn vn̄ wen̄ Díe·
+xl· tag vßkomē· ſo ſích es Durch aín ſuber tuͦ ch vnd behalt es ín aín glas Oder thuͦ Im alſo Das iſt uíl beſſeˢ Nym íj̲ lb⑩
+bomoͤ l vnd thuͦ es ín ain ꝑfannē vnd ſetz vff aín gluͦ t vnd ſtoß die bletter vor wol Ee Du ſye ín das oͤ l thuͤ ſt vnd͗ ſüde Die
+bletter in Dem oͤ l vntz Das kaín waͤſſerLach mer vff ſchnattrē dar=
+F120-054r,01
+na͗ ch ſich es Durch aín tuͦ ch vnnd thuͦ Das oͤ l ín aín glas vnd thuͦ ouch fryſche bletter DarIn aín
+weníg So ſetz Den̄ an die Sunnē xx tag odˢ xxx tag So iſt es Dan̄ guͦ t vnd gerecht itm̄ Das Roͤ ſoͤ l Stercket alle glider Díe
+kalt ſínd Dem gýt es natürLich hýtz vnd Die haiß ſínd den gýtt es keltín vnd ſunſt zu kaíneˢ=
+F120-054r,02
+laý ſachn̄ iſt ouch guͦ t zu nützen itm̄ Das vyeloͤ l· Thuͦ t dem menſch̄ groſſen hýlff ſo es boͤ s hýtz haut
+Vnd ſtercket alle glide͗ r vnd macht für fücht itm̄ wer Da͗ nýmpt das Roſoͤ l Vnd Darzuͦ nýmpt des ſafftes Von Dem krut
+haíſſet ſelbhaíl Vnd iſt glich geſchaff③ als híener daͤrm mit den rottn̄ bluͤ mlín Vnd dar=
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+10
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+F120-054r,03
+zuͦ nym blýwíß als Die ma͗ lerhand Vnd thuͦ Das vnderaínander yedes glich uíl Das iſt die aller edleſt
+wíſz ſalb zu allen wunden für boͤ s hýtz von grund vff zu hailen all ꝑreſten ć Oleū bn̄dictū Ditz oͤ l hayſſet Oͤleū benedictum
+Das mach alſo Nym j f③ bom=
+F120-054r,04
+oͤ l Vnd thuͦ das ín aín ſuber geſchíˢ Vnd ným Dan̄ ain ziegelſtain Der erſt vß Dem ofen gang Darab
+ſch=
+F120-054r,05
+lach víííj ſtucklin yedes als groß als aín nuß vnd hab ain fryſche gluͦ t by Dír vnd leg darIn die ſtuck
+Das ſý gliegel̄ werdn̄· ſo ným ain zang vn̄ blauß die aͤſchn̄ herab Vnd wirff es Den̄ ín das oͤ l widerLaut es· ſo thuͦ es zwieret̄
+als uor an· Vnd Lauß Das ẃbernacht ſta͗ n vff den ſtaínē Den̄ ſo ným es vnd ſechnē ín aín glas vnD thuͦ Darzuͦ . íj vncíen·
+ſpícandí vnd Oríent vnd beDeck es Dann mít wachs Vnd ye lengeˢ es ín dem glas iſt ye edler es wírt aín oͤ l zu geſchwolnē
+glaich̄ WIlt Du aín koſtlích guͦ t oͤ l zu ge=
+F120-054r,06
+ſchwoln̄ vnD geſtandnē glaichn̄ machn̄ So ným. j· lb⑩ bomoͤ l vn̄ ííj̲ zaꝑffn̄ ſchwebel vnd thuͦ Im alſo
+Nym Das oͤ l vnd thuͦ es In aín ꝑfannē vff aíner gluͦ t vnd buluer Den ſchweb=
+F120-054r,07
+el vnD tuͦ ín In die ꝑfannē mit oͤ l vnd Lauß aín weníg ſiedn̄ Den̄ ſo tuͦ es In ain glas vnd behaltz wol
+Du ſolt es allweg warm anſalbn̄ GílgenOͤl iTem Das gilgenoͤ l mach alſo Ným j· lb⑩ bomoͤ l· j̲· gílgenbletteˢ Díe frýſch ſyet̄
+Das oͤ l tuͦ In ain ꝑfa=
+F120-054r,08
+nnen vnd vff aín gluͦ t vnd ſtoß die gilgn̄ vnD truck Dz ſafft vff In Die ꝑfannē mít oͤ l vnd Lauß es
+ſiedn̄ vntz es vˢbla͗ ttrē vnd vˢſchnattrnˢ· ſo thuͦ es Dan̄ In aín glas wan̄ es er=
+F120-054r,09
+kalttet ſy Vnd tuͦ aín guͦ tte handuol frýſche blettˢ in Das oͤ l Vnd ſetz es an die ſunnē vnd vˢſchopp dz
+glas wol ć Gamíllenoͤ l GAmíllenoͤ l Das mach alſo Itm̄ Nym j lb⑩ bomoͤ l vnd thuͦ dz In aín glas Vnd nym Dan̄ gamí=
+F120-054r,10
+llenꝑluͦ men Die an der ſunnē vſz trücknet ſyet̄ Doch nit zu uaſt Duˢ vnd thuͦ ſy ouch in das glas mit
+oͤ l vnd Lauß es an Der ſunnē ſta͗ n. xl. tag itm̄ ditz oͤ l iſt uaſt guͦ t wer es nýmꝑt mít ma͗ ß Es hitziget alle ſíne glideˢ. wz
+geſchwulſt In die. gelider komet vnd kaltn̄ geſíchtn̄ oder faͤllen Darzuͦ ſo íſt es guͦ t man ſol o͗ch Die gepreſtn̄ Damit ſalbn̄
+vnd ſchlach Dan̄ aín línís warm tuͦ ch darübeˢ vnD zücht ouch kaín boͤ s Díng darzuͦ vnnd iſt aín edel oͤ l Oleū de ſtto⑩
+iohannē DEs iſt/ dz alleredleſt Vnd koſtlicheſt oͤ l zu allen den wunden zu dem· zagel vnD zuͦ dem füſtel vnd kreps vnd
+rottn̄ man͗ſen odeˢ flecken· vnDer Den o͗gn̄ vnd zu allem geaͤdeˢ Vnd darzuͦ nym. íj· lb⑩ bomoͤ l vnd Sant iohanskrut mit
+den gelen bluͦ mē Díe knoͤ pff Darab j̲ lb⑩ vnd gloríet j f③ vnd· j. f③ Dz allerbeſtn̄ wíns Vnd j· handuol ruttn̄ Des mach
+alſo Thuͦ Das bomoͤ l ín aín dickn̄ ſaˢck nunnē
+F120-054r,11
+glas odˢ kolbn̄glas vnd ſtoß die knoͤ =
+F120-054r,12
+pff In die gloríet vnd thuͦ es och In Das glas Vnd die ruttn̄ ſolt du o͗ch in dem morſer erſtoßn̄ vnd
+o͗ch In dz glas zu díſen ſtucken Dan̄ den wín Vnd vˢmach das glas wol Vnd baýtz es. víííj. tag Darna͗ ch thuͦ das glas mít
+Den ſtucken ín aín keſſel uol waſſ=
+F120-054r,13
+ers vnd leg ſpa͗ n an den badn̄ Das Dz glas Daruff ſtand Dz es nít zer=
+F120-054r,14
+ſpríng Vnd mach aín ſyttlich feür darundeˢ Vnd ſüd es vff· ííj̲· ſtund Vnd wan̄ es alſo geſott③ ſy· ſo
+thuͦ das glas vß dem keſſel mit waſſeˢ vnd vergrab es ín ain kybel mít ſam̄ vnd lauſe es vˢgeren· Víííj· tag Dar=
+F120-054r,15
+nach ſich es in aín ander glas vnd behatz dan̄ ſchon vnd wol Vnd ye elter es iſt ye beſſer es wírt ć
+Aber aín guͦ t oͤ l zu den füſteln iTem aín guͦ t vſſerwolt koſtLich oͤ l zu allen wunden vnD altn̄ ſchaden Nym ín dem mayē
+Díe bletterlin ab Den wißtannē vnd ſtoß ſy In gewaͤſchneˢ gloríet Vnd aín weníg waſſeˢ an Den bodn̄ vnd wan̄ Dz geſtoſſn̄
+íſt· ſo ným aín krumb zag=
+F120-054r,16
+elglas vnd thuͦ j̲ mauß waſſers Darín vnd dz hartz In dem morſeˢ ouch Darín vnD vˢclaíb es wol
+vnd② an dem bodn̄ mít Laým oder es moͤ cht nít gantz belibn̄ von Der hytze Die es anga͗ t vnD mach Das glas wol in den
+ofen Vnd ſetz aín andeˢ glas vndˢ Den zuclaibtn̄ kolbn̄ vnd vˢmach es In
+F120-054r,17
+aínander Das kaín Dunſt Dauō müg komē vnd bren̄ es mít aíner gluͦ t vntz es Díck vnd kauttíg Im
+glas woͤ ll werdn̄ Darna͗ ch ſo thuͦ Das […]nderglas dannē Vnd ſchwoͤ m Dz oͤ l ab dem waſſeˢ ín aín ander glas Vnd behaltz
+dan̄. alſo mach aínē oͤ lofen darInn du Die oͤ ler brennen wolliſt itm̄ in diſen zwaý kolbn̄gleſeˢ ſolt Du Das hartz Inn brennē
+mít aíner gluͦ t vnd ſolt vor· Ee Du Die gleſer In ofen thuͦ ýſt als feˢ ſy rot vnD gema͗ let ſínd als feˢ ſolt Du es aíns fíngers
+Dick mít Laým klaýbn̄ Díe kolen ſond vff aínē getter lign̄ Im ofen ć Sant Iohannskrut
+F120-054r,18
+Oͤlofen itm̄ in dem ofen. Da͗ Die zwaý nunnē
+F120-054r,19
+gleſeˢ Inn ſta͗ nd In zwaý küꝑffrínen keſſel. ſolt du die Vorgntn̄ ſtuck von Sant Iohansoͤ l Inn ſiedn̄
+vnD wan̄ Lützel waſſers im keſſel ſy ſo thuͦ ýmerdar anders darín VnD Das er nít ẃber das halb tail in ſíede ſo iſt es recht
+aín oͤ l zu altn̄ ſchaden jtem Dis oͤ l iſt guͦ t zuͦ alln̄ boͤ ſen ſch=
+F120-054r,20
+aDen vnD Dz mach alſo Nym· ííj· lb⑩ gewaͤſchne gloríet· Vnd· j· f③ bymſen Der geſtoſſen ſý Das
+thuͦ In aín krumb zagelglas vnd pren̄ es als das mayē hartz oder blaͤtterLín Das iſt ín Dem erſt③ ofen͗· ſo iſt es guͦ t vnD
+ouch wol bewert aín oͤ l zu alln̄ wundn̄ ITem aín edel guͦ t oͤ l zuͦ alln̄ ſchaDen vnd uoruß vaſt guͦ t zu dem zagel itm̄ Nym·
+xx. oder. xxx· aýr na͗ chdem vnd du den̄ machn̄ wílt Süd Die alle hert vnd ným den tottˢ vnd kaín wýß vnd pren̄ Den
+totteˢ ín aínˢ pfannē vntz er ſchmaltz geb VnD wan̄ er ſchmaltz gýtt So ným aín ſtarck Lyíntuͦ ch vnd den totteˢ ín Das
+tuͦ ch Diewýl es warm ſýe Vnd trucks mít zwaý brígel vß vnD Darna͗ ch wider In die pfannē vntz er wider haýß wírt Vnd
+thuͦ Im als uor vnd behalt Dan̄ Dz Oͤl wol aín oͤ l raíníget all wunden ITem aín koſtlích guͦ t oͤ l raínígt all wunden vnd alle
+Loͤ cheˢ itm̄ nym íj· odˢ. ííj· lb⑩ wínſtaín vnD vˢſtrick ín· In aín Línítuͦ ch vnd ſtoß Dan̄ es ín aín kalt waſſeˢ vnd Leg es
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+11
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+ín aín gluͦ thuͦ t vnd Das Die koln uaſt glíeget̄ vnd das mā die buſch=
+F120-054r,21
+el nít müg ſechn̄ vor brýnnenden koln Vnd lauß das feẃr nít ab ga͗ n vnd fauch an am morgē vnd
+bren̄ bys vmb veſperZýt Dan̄ nym aín zang vnd thuͦ den wínſtaín Im tuͦ h alſo gantz heruß wan̄ der fetz vˢbrínt nít DarInn
+Dˢ wínſtaín Ligt vnd ſch=
+F120-054r,22
+lach ín vff vnd thuͦ Den wínſtaín ín aín wýtte kachel mít waſſeˢ vnd Lauß es gefalln̄ Dan̄ ſo ným aín
+end vnd thuͦ es in díe kachel mít waſſer ſo trüfft Das waſſeˢ als an dem end heruſz So nym Dan̄ Das dick am bodn̄ vnd es
+vff aínē rýbſtaín ín aín keller vnd held den ſtaín vnd Lauß erſchmeltzn̄ vnd ſetz ettwz vndˢ den ſtaín DarIn es tropffne·
+ſo iſt es Dan̄ gerícht itm̄ ditz iſt der gluͦ thuͦ tt DarInn du den wínſtaín brennē ſolt vnd alles was Du von pflaſtnˢ machn̄
+wilt itm̄ Das iſt Die buſchel odeˢ fetz mít Dem wínſtaín Den Du tuͦ ſt In den obgemalt③ gluͦ thuͦ t Dz iſt die kachel dz íſt
+dˢ ſcherbt odˢ kachol DarIn Dz waſſer loufft ab dem wínſtaín itm̄ ditz iſt der Rýbſtaín· Daruff Der gebrant wínſtaín lyt
+vnd trüfft In den angſtˢ Hienach volget aín koſtlíchē guͦ ttē matery Von allerlay hand Ertzny dem wunden vnd krancken
+menſchn̄ zuͦ gebn̄ Vnd zu hyLff komē wie man Die nützn̄ vnd bruchn̄ ſol vnd hopt ſich an zu erkennē wn erſt vom ho͗pt
+ITem Das ho͗ptˢ wirt mengˢ=
+F120-054r,23
+hand wund. als ettwā wirt die híernſchal wund. ett=
+F120-054r,24
+wa͗ n Die hutt ettwan Das híern. iſt aber ſach Das die hírnſchal wunD wírt So ſolt du mercken ob
+aín baín DarInn ſy Das ſoltu ſenfftígclích vnd hoflich Daruſz·
+F120-054v,01
+nemē Dan̄ ſo nym ain Zart ſydín
+F120-054v,02
+tuͦ chlín odˢ ſunſt ain ſubtýl línís
+F120-054v,03
+tuͦ chlín Dieſelbn̄ tuͦ cher ſolt du den̄ ſalbn̄ mít ſuberm ſchwíníſpeck das mā es an dem drýttn̄ tag
+deſter ſenfftˢ heruſz müg nemē itm̄ Darnach merck ob das hírn wund ſye So huͤ t dich das du kaín ayrcla͗ r darIn thuͦ ýſt
+wan̄ es· zug das hirn an ſich vnd ſturb der men=
+F120-054v,04
+ſch· darna͗ ch ſo merck iſt Das du es ín die wunden legſt· ſo beſtrich es mít aín weníg ſpeck Das iſt
+ín alln̄ wunden guͦ t wan̄ es macht ſy aýttrē Darna͗ ch bind es alltag íj ma͗ l vnd ſchier das ha͗ r Dauō Vnd wan̄ es begynnet
+zu haíln ſo mach aín Raínes tuͤ chlín darín Des haylt ſchon vnd weret Dem falen flayſch Dauō Itm̄ wilt du wíſſen wen̄ Du
+aínē wunDen hauſt Es ſy ouch frow oder man Er ſy ouch ſiech odeˢ wund oder er ſterb oder genes So hayß dír gen ſíns
+harnes vnd frowē
+F120-054v,05
+mílch die aínē knabn̄ ſoͤ get Vnnd ſchýt Die mílch vnder Den harn zu=
+F120-054v,06
+ſamē ín aín glas Vnd Loufft díe· mílch vnder den harn Durchaínandeˢ ſo ſtírbt der menſch· ſtoͤ llet
+ſich abeˢ Der harn vnd die mílch yettlíchs In ſondeˢ· ſo nym dich ſín an zu Ertznýē Wan er geníſet a͗ ne zwífel Von den
+ougē mengˢlaý Wilt du aín fel ín den ougen. vˢtrybn̄ das íj oder ííj Ia͗ re alt íſt So Ny͗m aín Lutter glas vnnd zerſtoß es ín
+aínē morſer vaſt wol Dan̄ ſo rýb es vff aínem rybſtaín vn̄ büttel es Durch aín ſydín tuͦ chlín dz es gar zart vnd claín werde
+vnnd thuͦ das bulueˢ díck ín Das oug mit aínē halm· Dan̄ wen̄ Du es geſechn̄ wílt· ſo thuͦ Ruttn̄waſſeˢ Darín Vnd ſo ſuͤ bret
+es das du ſech̄ magſt Vnd huͤ t dích vor dem wínd Das buluer ſol er In thuͦ n· íj· oder· ííj. tag ć Zu bluͦ tfarben ougen ITem
+Ným ayrcla͗ r vnd mýntzē vn̄ zertríb ſy mít waſſeˢ Vnd Ným Effíchſafft vnd tails vnd ſalbe· Díne ougen damít ſo vˢtribt es
+Das boͤ s bluͦ t ć itm̄ aín anders zuͦ , den ougn̄ Ným grín wermuͦ tſafft vnd Zertryb Das mít aíns wiſſes aíns aýs vnd Leg das zu
+nacht darüber ć Von den truͤ bn̄ ougen iTem Ným aíns fuchs galln̄ mít altō honíg gemüſchet vnd ſalb Die ougē Damít itm̄
+aín anders Nym kloͤ vnd zerſtoß in Vnd müſch alt honíg darunder vnd thuͦ es ín Die ougen itm̄ aín anders Ným ſaffran
+vnd aýr=
+F120-054v,07
+cla͗ r glích· fenchelſafft vnd· ſchellwurtz
+F120-054v,08
+ſafft ouch glích vnd frown̄mílch vn̄ honíg Darzuͦ vnd thuͦ es ín díe ougen ć itm̄ für dunckLen ougen
+Item für duncklen ougē vnd truͤ bn̄ oı͗ g③ So Nym aínˢ hennē gallen· aíns gírē gallen iſt guͦ t darzuͦ vnd dz towes tropffn̄
+Vnd die troꝑffn̄ Von den rebn̄ vnd ſchellwurtzſafft vnd Lutter honíg aín vntzíe vnd lauß erwarmē mít
+F120-054v,09
+aínander vnD tuͦ gauffer Darzuͦ vn̄ thuͦ es ín aín ku͗pffrín vaß vnd tuͦ Das ín Die ougen wen̄ Du wílt·
+So wiß Das nütz als guͦ t iſt Zuͦ · Den ougn̄ Das ſy lutter macht vn̄ die truͤ be vˢtríbt als das herna͗ ch geſchríbn̄ ſta͗ t· Es iſt aíns
+girē gall̄ Vnd aínˢ hennē galln̄ für Dz ougenſchwer ITem für das ougenſchwer So Nym epffichſafft oder blettˢ zertríb ſy
+ín aínē fríſch̄ kaͤs vnd thuͦ es ín díe ougn̄ Vnd trínck Bethonicā mít waſſeˢ geſottn̄ Nym agrímonē Rutt③ vnd fenchelſafft
+glích gemüſchet· Vnd ſalb Die oug③ für zechrendn̄ oug③ ITem für zechrenden ougen Nym Lunaciū vnd hirßhorn Vnd
+brenn Das zu bulueˢ thuͦ Dan̄ dítz buluˢ ín aín aýrcla͗ r· vnd ſtrích es an die ſtíernē ſo ver=
+F120-054v,10
+ſtellet es díe zaͤcheˢ vnd haýlet· ſchon für das nagen In ougn̄ ITem für Das nagen In ougn̄ So ſtoß
+ackermíntz oDer ackerbluͦ mē ſüde die ín wín vnD zwach Dínē ougē Da=
+F120-054v,11
+mít Vnd bind Dan̄ Deſſelben krutz vff Die ougn̄ ſo hylffet es Dich a͗ ne ſorg ć Die mít offen ougn̄ nít
+ſechet̄ NIm aín küpffrín vaſz Vnd thuͦ dar
+F120-054v,12
+ín aín keſſel uol honígs Saltz vn̄ eſſich Sapponerís das iſt ſa͗ cmtí⑩ vn̄ beſtrích es vleýſſígclích mit
+wachs vnd vˢgrab es. íx· tag vdner die erd Vnd troͤ yff es In díe ougn̄· ſo du ſchla͗ ff③ wilt ga͗ n zu míttemtag vnd zuͦ
+Veſperzytt vnd beſtrích Dich damít· itm̄ für dicke nebel dˢ ougn̄ itm̄ So Ným ſchoͤ llwurtz hírſzſaích odˢ aíns bockes Der
+ííj ia͗ r alt ſy vnd ným Eſſich als uíl vnd behaltz Dan̄ ín wachs Da͗ aín gantze kugel vß gemacht ſy vnd aín weníg hol vn̄ ſalb
+Díne ougn̄ Damít itm̄ aín anders ſo wírt dír ín. íx. nechtn̄ líeht vnd ſchoͤ n Ným atroment mít frow̄=
+F120-054v,13
+mílch gemíſchet ſíttlích vnd ge=
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+12
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+F120-054v,14
+ſígn̄ Durch aín tuͦ ch Damít ſalbe· die ougn̄ Die Dick ſínd vn̄ vertríbt Dz wachſent flaýſch vnd hailt
+es vnd vˢtríbt die fol in den ougē It③ aínanders Nym verbenē vnd mach kügelín daruß Das iſt kuͤ chlín vnd bind es ẃber
+díe ougē tag vnd nacht ſo hailt es vaſt wol für fínſtre ougen Item Nym fenchelſafft honíg Schellwurtz
+F120-054v,15
+ſafft gemíſchet mit aínˢ giren gallen das Das hilfft Díe truͤ bn̄ finſtern o͗g③ itm̄ zu allen felen vnd
+ougē zeluͤ ttrē ouch für truͤ be vnd za͗ chrenden ougen ć SO Ným garwē Bomwínden Schell=
+F120-054v,16
+wurtz Ruttn̄ Sunnēwírbel rínge=
+F120-054v,17
+la Saluaý vnD fenchelwurtz yedz glích uíl Stoß Die ín aínē mor=
+F120-054v,18
+ſer gar claín vnd temꝑír Das mít cla=
+F120-054v,19
+rem wín vnd ſich es Durch aín tuͦ ch Darna͗ ch nym aloe vnd ſalmoníax vnd Línueˢ oder büluˢ es vnd
+müſch es Darzuͦ vnd vˢdeck es mít aínē erēvaß VnD wen̄ diz ſín not iſt ſo tuͦ es ín Díe ougn̄ ć Ob aín oug geſchagen wírt
+das es bluͤ ttet NIm Agrímoníē Das íſt ackerbluͦ men Das krut zertríb in ayercla͗ r vnd leg es vſſerthalb vff das oug vnd ob es
+alſo geworffn̄ iſt es haílt ſchon· Itm̄ ob Die ougē blíettet̄ So Nym bach
+F120-055r,01
+myntzn̄ vnd keẃe die In dem mund vnd leg ſy Darübeˢ es haílt Zu der dickm der ougn̄ SO Nym
+alumē·honíg vnd ayrcla͗ r vnd zertríb dz vnd leg es vnder díe ougn̄ itm̄ zu den bluͦ tfarwē ougē vnd zechrendn̄ ougn̄ So ným
+frowē
+F120-055r,02
+mílch vnd gebuluertn̄ mírrē vnd müſch es vnderaínander vnd Leg es ín die o͗gn̄ zu den tunckeln
+ougn̄ ITem Ným haſengalln̄ gemüſchet mít honíg vnD thuͦ Das in die o͗gn̄ it③̄ aín anders ným aíner hennē galln̄ vn̄ Die
+ſol mā müſch mit Lawē waſſer vnd thuͦ aín weníg ho͗nígs Darzuͦ vnd tuͦ Das ín ain erín vaß vnd ſalb zunacht díe ougn̄
+Damít Das wírcket wunder=
+F120-055r,03
+baͤr daran itm̄ der mít offen ougen· ẃbelgeſícht· Der ſuͤ de ſerpíllū vnnd wüſche Die ougn̄ damít ain
+edel ougenbulueˢ Das mach alſo Nym Ottígēſtaín vnd mach Den ze víííj· ma͗ ln̄ glíeget̄ Vnd als offt vnd dick Du In gluͤ gent
+macheſt als dick loͤ ſch ín mít eſſích Vnnd wan̄ es geſchícht· ſo ným dzſelbn̄ ſtaíns. íj. lot/ Vnd rot kor=
+F120-055r,04
+alln̄ j quíntlin· berlínfín ouch aín quíntlín· ſtoß Das claín vnd büttel es Durch aín tuͦ ch Vnd nym
+Dan̄ wíß ymber vnd ſtoß in o͗ch vnd büttel in ouch Durch aín ſydíntuͦ ch Vnd wen̄ du damit wircken wílt ſo temꝑ Die
+ſtuck alle vnderaínander als ſtarck du es habn̄ wílt ć ain koſtlich ougenwaſſeˢ item Ným ííj lot lapís kalamí vnd den Drýttaíl
+aíner mauß wín vnd ayrcla͗ r vnd klopff das alles vnderaínander vn̄ ſüde es vntz es wírt· j̲· ma͗ ß· ſo ſích es ab ín aín glas
+Vnd thuͦ j̲ quíntlin ga͗ fˢ darín vnD ſtoß in vor vnd· j· lot tutía thuͦ ouch ín das glas vnd vˢſchopp es gar wol Das kaín krafft
+heruſz müge· ain ander ougenwaſſeˢ Ain koſtlích guͦ t ougn̄waſſeˢ Das mach alſo Ným kalamý· j̲· lot. j· quíntLín Ougſtaín.
+j. quítnlín Lutteˢ ſaltz Das ſol mā alles vff aínem ſtaín ríbn̄ klaín Dan̄ ſo Nym. j· f③ wíßwín vō aínˢ ma͗ ß vnd. ij. lot
+hong Die temꝑ zuſamē Vnd ſüde es ín aínē neẃn̄ hafen vnd ſcha͗ m es wol vnd Lauß erkaltn̄· ſo es kalt werd ſo ſich es
+Durch aín· tuͦ ch ín aín glas ſo hauſt Du dz waſſers ć ain koſtlich guͦ t ougēbuluˢ Jtem Ným ij lot tutía vnd thuͦ In· In aín
+yſín keſſel Vnd gluͤ In íx ma͗ l vnd Loͤ ſche in als dick ín roſwaſſer vn̄ wen̄ Das geſchícht. ſo ríb ín claín In aín gantzn̄ tag
+Vnd buͤ ttel Das Durch aín ſydíntuͤ chlín das dick iſt wan̄ Das geſchícht ſo nym j̲ quínt=
+F120-055r,05
+lín gauffer vnD ryb Den claín VnD tem=
+F120-055r,06
+ꝑír es vnderaínander ſo iſt es gerecht Itm In Der aoteg ným tutía Die Da͗ geríbn̄ vnd geleſt· ſy vß
+roſſwaſſeˢ Das ným j̲ lot vnD ným ꝑerlínmuͦ ttˢ. j. quíntlin o͗ch geríbn̄ vnd beraít vn̄ wan̄ Du Das ha͗ ſt ſo mach den ga͗ ffeˢ
+darunder als du wol waíſt ć Ougenwaſſeˢ WILtu machn̄ aín koſtlích guͦ t o͗g③
+F120-055r,07
+waſſer So ným. vííj. lot wiſſe· augſtaín Vnd vˢpren̄ den In aínem Líecht tígel bis es wírt· íííj· lot·
+calmí
+F120-055r,08
+ſtaín vnd gluͤ In zu· ix. ma͗ l vnd loͤ ſch ín als offt ín wín Vnd nym Dan̄ Dem caLmíſtaín vnd den
+ougſtaín vn̄ j̲· lot Lutters ſaltz Vnd thuͦ Das zu
+F120-055r,09
+ſamē ín aín krutſtaín vnd rýb Das zu klaínē buluˢ vnd nym dan̄ dítz· buluˢ Vnd thuͦ es ín aín ſtaínníē
+kan nē Díe aín weníg offen ſy Vnd güß daruff· j̲· quart wín der uaſt guͦ tt ſy Vnd nym ain zechn̄ ymber vnd ſch=
+F120-055r,10
+nyd die zuͦ . íííj· odˢ v ſtucken· naͤgeLín wirff o͗ch darIn Vnd ruͤ r dz iij tag na͗ ch
+F120-055r,11
+aínander alltag. ííj. ma͗ l morgens mítt
+F120-055r,12
+tag vnd zu nacht/ Ougenwaſſeˢ iTem wílt du aín guͦ t blaw oı͗ genwaſſeˢ machn̄ So nym Salmíax j lot
+vnd Leg ín In ain küpffrín geſchíˢ vnnd j gütterlin uol waſſeˢ Dz ſchüt ẃbˢ Den Salmíax Vnd deck es wol zuͦ vnd Lauß es
+ſta͗ n vj tag ſo zerga͗ t der Salmíax Darna͗ ch thuͦ es wíDer ín das gütterlín odˢ ſunſt ín aín glaͤſlín Vnd verſcho es wol· ſo iſt
+es gerecht So aínē die ougen Rynnet̄ iTem woͤ lchem menſchn̄ Díe ougē Rýnn
+F120-055r,13
+ent Der ſol Darín tuͦ n mandelkernwaſſeˢ Das hylffet uaſt wol Von tunckeln ougn̄ DEr ſtoſz bechtrā
+mít· íííj. loffel uol wa=
+F120-055r,14
+rmem waſſer Vnd trínck das uaſt Dz vˢtribtz von Den ougn̄ Eſt ver⑩ Von der ougn̄ jTem wer aýrcla͗ r
+wol klopffet Vnnd es vmb die ougn̄ ſtrícht Dz iſt für dz geſicht itm̄ wer Roſenwaſſer oder Roſenaͤſchn̄ ín die ougn̄ thuͦ t
+Das macht Díe ougn̄ trucken vnd geſund itm̄ wer wílden wegrích prent vnd Das waſſeˢ in die ougn̄ Leýt dauon zerga͗ nd
+Die fel Oder Ríngelbluͦ men
+F120-055r,15
+ſafft vˢga͗ nd ouch Dauō vnd iſt guͦ tt· itm̄ aín anders zu den ſtarcken felen· zuͦ vˢtríbn̄ Nym ain ꝑfannē
+vnd erwoͤ ll honíg darIn̄ ze víííj ma͗ ln na͗ chaínandˢ Vnd tuͦ es ye zu dem ma͗ l ſo es er=
+F120-055r,16
+walle ab dem füre vnd ſcha͗ m es ín Ruttē waſſer das zwíeret̄ als uíl ſýe Vnd ymber darzuͦ ꝑuluert vnd
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+13
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+das gebüttelt Durch aín tuͦ ch Vnd thuͦ Das buluˢ aín weníg darín Vnd ruͤ r es Durchaínander vnd thuͦ das ííj ma͗ l Dz tags
+ín die ougn̄ j tropff③ Dar=
+F120-055r,17
+na͗ ch behaltz ſchon vnD wol vˢdecket Ougenwe iTem welchem die ougn̄ an den brawē ſer ſínd Der
+ným ſílberaͤſchn̄ vnd oͤ l vnd müſche zuſamē vnd ſtrich es an díe ougn̄ ſo du ſchLauff③ woͤ llíſt Oı͗ gen trechnet̄ ITem
+woͤ lchem díe ougn̄ trechnet̄ Der nym bethoníē glích vnd ruttn̄ vnd müſch Das zuſamē mit roſoͤ l vnd ſalb Die· o͗gn̄ Damít
+ſo vˢga͗ es ć für all handgepreſt③ deˢ ougn̄ Itm̄ für aller handgeꝑreſtn̄ Der ougen Nym Rehünergalln̄ vnD Ir blauttˢ vnd
+muſche es mít balſam odˢ mít bomoͤ l vnd ſalb Die ougn̄ Damít Daz hylfft vaſt wol ć Nuͦ n wíll ích ſagn̄ Von den oren iTem
+wen̄ dír aín ſtaínlín oder kern=
+F120-055r,18
+Lín ín Díne oren gefalln̄ werē oder was es waͤre So mach von louch aín ꝑflaſter mít warmē waſſer vnd
+Leg es Dan̄ ẃber díe ore Das es wol erwaíchín Darna͗ ch ſol im aín menſch vaſt Darín aᵘtmē VnD darna͗ ch vaſt ſugn̄ was
+Dan̄ DarInn iſt dz komꝑt heruß itm̄ gaíßgalln̄ mít La=
+F120-055v,01
+tíchſafft gemüſchet vnd das In die orē troͤ yfft Das iſt gar guͦ t zuͦ dem ge=
+F120-055v,02
+hoͤ rd itm̄ wer haíſſē eſſíchtamꝑf laut In díe orē ga͗ n Das iſt guͦ t zuͦ dem gehoͤ rd itm̄ welch̄ die oren zu
+allen zyttn̄ ſínget̄ Der troͤ yff krattn̄ſchmaltz oder kreſſichſafft Darín Itm̄ wer ín den orē ſiech íſt von keltn̄ Darzuͦ iſt guͭ
+brantwíldoͤ l. odˢ Das oͤ l Da͗ zwíbel oder rettích Ingeſottn̄ íſt Vnd ſo ſol er die orē Damít ſalbn̄ Itm̄ wer würm In den orē
+hab odˢ· wachſe Der thuͦ wermuͦ t odˢ ꝑfefferloub· So dir aín Erling in aín or komꝑt Wenn dír ain Oroͤ l in aín or kopt So
+güß du eſſich ín Das ander or Das geſund íſt ſo ſtírbt ſy vnD ſo Du ettwílang vff dem ſiechn̄ or lígſt So Leg Dich Dan̄ vff
+Das geſund or Das Der eſſich daruß rýnne wan̄ es íſt nít guͦ t Das man nütz ín Díe oren thuͦ oder Lauſſe itm̄ So dir dínē
+orn rýnnet̄ vnd vnderwilē bluͦ ttent vnd ẃbel gehoͤ ríſt So nym gloriet vn̄ mache íj maíſſel vnd ducke die In Díe gloríet vnd
+thuͦ ſy in Die orē ẃber=
+F120-055v,03
+nacht· íj· odˢ. ííj. tag na͗ chaínandeˢ· ſo zücht es die vˢſto̲oung Der orē hín
+F120-055v,04
+weg Dan̄ ſo nym wermuͦ t vnnd· gamílln̄ vnd ſüde díe In wín vnd tuͦ aín trachtˢ ẃber Den hafn̄ vnd
+ver=
+F120-055v,05
+mach es wol an den Oͤrtn̄ Darna͗ ch ſo thuͦ Das aín or in das Roͤ rlin Dz trachters Da͗ der tampff vß
+ga͗ t vnd Lauß den tampff ín Das or gan So warm Du es erlidn̄ mügeſt Das tuͦ xij. odˢ· xiiij. tag na͗ chaínander· ć Wem die
+zen wee thuͦ nd DEr nem aínē tott③ menſchn̄zan vnd beruͤ re dínē zan mit dem tottē zan Welches tags mā Die zen mít
+zwibelſafft beríbt Dz tags thuͦ nd ſy Im nit we weſch o͗ch dinē mund mít eſſích da͗ bilſenſa͗ mē ín geſo=
+F120-055v,06
+ttn̄ ſy· ſo vˢga͗ t vn Das ſtíncken itm̄ wer hirßha͗ r brennet bis es wíß wírt· Vnd Dan̄ die zen damít ríbt
+die geſch=
+F120-055v,07
+wulſt vnd der wetag der zen ga͗ t hín=
+F120-055v,08
+weg itm̄ der aíns Re̲huͦ nes hiern ín Díe zen let Dem falln̄ ſy vff a͗ ne we itm̄ wer Raͤttích nuͤ chtˢ keẃt
+odˢ wíß ymber ſüdet ín wín iſt o͗ch guͦ t vnd die zen damít waſchet Odˢ ným garwē. ſtoß die In hennēſchmaltz odˢ ſchmer
+vnD leg dz darübeˢ Oder Ným haſelwurtz ſüde die mit wín vn̄ bind es Darübˢ ſo vˢga͗ t es aín ander zanwe· iTem̄ Nym
+ymbeˢ ſchníd es claín vnd ſüde es ín wín Vnd heb es in dem wund aín wýl dir wirt víl deſter baS an den zenen̄ Itm̄ wem
+díe zen we thuͦ nd Der ným gílgenſtengel vnd ſtoß die wˢbˢ vnder honíg vnd ſalb Dan̄ din zen da=
+F120-055v,09
+mít itm̄ Das Dir aín boͤ ſer zan vff fall a͗ ne ſchmertzn̄ ſo nym j rott③ Corallen ſtoß in zubulueˢ
+vnd tuͦ das bulueˢ ín Den zan ſo fellet er heruß Von der kelen iTm̄ zu der kalen Ným düˢ fígan vnd wíſſer hundſtreck
+zuſamēgeſtoſſn̄ vnd es ín der keln laut vmb louffn̄ vnd Dan̄ vff ſpeẃen Dz vˢtríbt Die haíſrín Vnd bewínd ſy mít taíg vnd
+wirff dz ín aín ofen bys Das der taýg wol=
+F120-055v,10
+gebachn̄ ſý So nym Dan̄ Des ſafftz Das vff der kürbßē Rýnnet vnD gib ín Das zu trínckē haut er Dan̄
+kain gepreſtn̄ von der bruſt der wírt Im mit Dem ſafft vˢtríbn̄ Darna͗ ch eſſe íj· tag ſuͤ ſſe Spýs vntz der lyb Inwe=
+F120-055v,11
+nDíg wíder gelibet ć itm̄ fur den huͦ ſtn̄ Der von hýtz kom̄et ć ITm̄ für den huͦ ſtn̄ Der von hytz
+komꝑt Der ſol erkennē bý dem warmē harn vnD bý Der Duˢe vnd ríeche Der ke=
+F120-055v,12
+len von tuͦ nſt Darzuͦ gehert Loquarí=
+F120-055v,13
+cíen mít waſſeˢ geſott③ von gerſtn̄. Darzuͦ iſt ouch guͦ t der haſelnuſz ſchaln̄ vnd ſüd ſy mít honíg.
+vndˢ eſſen Das ee der huͦ ſt komē itm̄ So er von keltn̄ komꝑt ſo thuͦ das vor geſchribn̄ mít den haſelnuſſen So Dˢ huͦ ſt kom
+VonkeLte Daz erken̄ Dabý dem blaíchn̄ harne· den ſol man buͤ ſſen mít mírrē ta͗ glíchē genoſſē aLs aínˢ bonē groß Dz
+vˢtríbt es Von der ſchultˢ DEm ín den ſchultnˢ we iſt Der ným bolayēſa͗ mē· ſtoß ín vnd trínck es mít wín vnd mit Ruttn̄
+bletter vnnd eſſe die Darna͗ ch ſo wírt Im bas ć Itm̄ aín anders für Das blat Nym ka=
+F120-055v,14
+Luſtíca Vnd gauffeˢ mach Das zuͦ bulueˢ Das iſt guͦ t für Das blatt· Itm̄ wer ſchellwurtz ín wín ſüdet
+vn̄ in Dem mund vm̄ laut gorglen Das Doͤ rret Das blat vnd Lüttret das ho͗pt Eng vmb das hertz jTem ſo aínē menſchn̄
+Eng vm̄ das hertz iſt von dem huͦ ſtn̄ Der Ným Ruttn̄· Bolayē· feldmýntzn̄ VndE̲=
+F120-055v,15
+hoͤ w daruß mach aín tranck vnD trínck Das vaſt Dz morgens vn dz aubentz Dz iſt guͦ t vnd fürbet
+Das· ho͗ꝑt vnd Die bruſt/ itm̄ ob dír dín leber fule/ ſo ſüde wegríchwurtzn̄ vnd/ trínck Dz ſo wirt ſy widerumb frýſch vnd
+geſund itm̄ für das ſtech̄ Im hertz· ſo trínck· yſoꝑen mít wín Der wíß ſy· Das iſt guͦ t da͗ für ć Wem die wurtzn̄ geſchweln̄
+iTem wem die düttlín geſchwelln̄ ſo ſy Der knýtt ſuget So Ným wachs vnd bomoͤ l yeDz glich uíl vnd zer=
+F120-055v,16
+Lauß zuſamē vnD ſalb dích damít Dz hýlfft So aínē der buch geſchwílt jTem dem der buch geſchwílt
+Der trínck Das waſſer DarInn Bethoníē geſottn̄ ſy Oder ſüde wegrích in bomoͤ l vn̄ ſtrích es vff Den buch Das hilffet gar
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+14
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+vnd wírt Dír der buch wider claín itm̄ wer würm oder ſchlangn̄ Im buch hab Der trínck atroment ſo ſterbet̄ ſy ć itm̄ für
+die waſſerſucht iTem wer die waſſerſucht hab Der/ trínck gaýßn̄bluͦ t alſo warm Oder ným wegríchſafft vnd fülle ain hafn̄
+vnd bínD darüber aín tuͦ ch vnd leg Daruff aͤſchn̄ vnd ſetz den hafen ín aín gluͦ t vnD lauß wol ſíedn̄ vnd trínck Das alle
+morgn̄ ſo wirſt du ge=
+F120-055v,17
+ſund ODer ſüd ſeuenbom vnd trínck Das waſſer itm̄ gib dem waſſeˢſích=
+F120-055v,18
+tígn̄ fenchelwaſſer zu tríncken ſo entſchwilt er ć HoDengeſchwulſt item wen aínē die hoden
+geſchwolln̄ ſínD Der Nym aín krut haiſſet wulli Dz ſüde ín wín vnd ſchlach aín warm tuͦ ch daruber als ers lidn̄ mag vnd
+ſchlach Dan̄ aín menígfaltíg tuͦ ch dar=
+F120-055v,19
+über Dz Die hitz bý Dem belib ſo iſt es gerecht vnd guͦ t itm̄ ain and=
+F120-056r,01
+ers zu Dem gemaͤcht Du ſolt nemē Dz míeß Das wachſet an den hagen=
+F120-056r,02
+dornē vnd ſolt es ſied② ín mílch vff j̲· ſtunD oder Lengˢ vnD ſolt Den̄ nemē Diß ſalbn̄ von den íííj
+olíen vnd gamílln̄bluͦ mēoͤ l vnd ſol ſich Damít ſalbn̄ Da͗ Im wee iſt vn̄ uorhín ee er Das míeß Darübeˢ bíndt Darna͗ ch ſol er
+Das míeß vs Der/ mílch nemē vnD ſol es ẃber díe geſchwulſt bíndn̄ als warm ers er=
+F120-056r,03
+Lidn̄ müge vnd ſich darna͗ ch abeˢ ſalbe ſo geníſt er vnd tuͦ es zuͦ m tag· íj· odˢ· ííj· ma͗ l itm̄ aín ge=
+F120-056r,04
+wiſſe kunſt für allgeſchwulſt Ným Ruttn̄ hírßmarck vnD mach dz warm vnd legs ẃber aín geſchwulſt
+für die Ruͦ r des buͦ chs item für die ruͦ r dz buchs Ným byrobemy
+F120-056r,05
+rínden vnd ſüd die ín guͦ ttem wín Daz der wín ííj ma͗ l erwalle vnd tríncke das alſo warm itm̄ aín
+anders für das ruͦ r wer ain ay nympt vnd des vff ſchlecht vnd dz cla͗ r Dauō thuͦ t vnd er den tottˢ darín Laut Vnd geſtoſſen
+ꝑfeffer darín tuͦ t/ vnd den̄ ſol man es zu bulueˢ brennē vnd ſol das vff aller ſꝑýs níeſſen Das iſt ain gewiſſe ertz=
+F120-056r,06
+niý vnd hylfft von alleˢ ruͦ r vnd iſt bewert. Oder nym wegrích vnd ſüd ín In eſſich vnd trincke es dz
+ſtillet o͗ch vaſt Dar ruͦ r ain ſtuͦ lgang machn̄ iTem wilt du aín ſtulgang machn̄ So Ným aín aý Das an aínē dornſtag geleýt
+ſy wordn̄ vnd bren̄ Das vff aínē ſuberm ſtaín zu buluˢ an aínem frýtag, vnD gib im es· íj ma͗ l zu tríncken In. ííj· tagn̄ dz
+buluers In wín oder waſſeˢ an aínē morgē fruͤ Von der figbLauttˢ ITm̄ von der fígblauteˢ die da͗ fulet odˢ flüßt So nym
+ſtaínfarnwurtzn̄ vn̄ ſüde die mít waſſeˢ bis es wiß werd vnd ſtoß ſy dan̄ mit ſchwínennſchmaltz Vnd Leg es warm ẃber ſo
+vˢſchwínt ſy zu hand itm̄ aín anders das iſt aín Loͤ ſchung zu der fígblautteˢ Nym Línſa͗ mē vnd ſtoß die zu aínē kuͦ chn̄ vnd
+roſenwaſſeˢ vnd go͗champfˢ
+F120-056r,07
+waſſeˢ tuͦ die ííj ſtuck zuſamē vn̄ leg es vff die ſchwartz blauttˢ ſo ſich=
+F120-056r,08
+et ſy hínweg ć Von buͤ len odeˢ ayſzn̄ Wiltu der püllen odˢ blauttˢ ſícheˢ ſín· ſo nym bolay Rýbos vnd
+holderblettˢ yedz glích vnd gemaln̄ wiß ýmbeˢ vnd wiſſen wín thu dz zu
+F120-056r,09
+ſamē vnd tríncke Das nuͤ chtˢ ííj morgn̄ für fígwartzn̄ iTem für Das fíg Nym Bethoniē bren̄ Das zu
+buluer vnd müſch Dz mít ſaltz vnd yß das In aínē ay das hylfft wol Den harnſtaín zerbrechn̄ ITem wilt du den harnſtaín
+zerbrech̄ ſo Ným bͦcksbluͦ t vnd truckne Das an Der ſonnē Das es hert werd/ ſo/ nym den̄ wín vnd das bluͦ t vnd temꝑír
+es vnderaínandeˢ vnd gíb ims alſo law zuͦ tríncken Dz morges̄ fruͤ als er vff ſtand vnd dz nachtz ſo er nídergang· ſo muͦ ß
+Dˢ ſtaín zerprechn̄ aín bad zu geſchwolnē baínē ZVͦ groſſen vnd geſchwolnē baínē ſo mach aín bad Nym ybſchn̄wurtz̄
+alandwurtzn̄ yedz· j· guͦ t handuol vnd· j̲· lb⑩ aland Lauß dz mítaínandˢ ſíedn̄ ij ſund. vnd ſetz In. ín aín kybel DarInn
+ſol er badn̄· j̲· tag/ vnd ſolt Im mít aínė hírſín zýmer vſſwen=
+F120-056r,10
+dig dz knüs ſalbn̄ Darna͗ ch mach ain bulueˢ vnd ſetz gegn̄ dem füre mít dem kneẃ Das es wol
+erwarme vnd bick Iím Das baín· von dem fuͦ ß bis an Dz kneẃ vnd ſtrích im das bluͦ t mit aíneˢ ſꝑattel ab Darna͗ ch mach
+aín ſalb Ným· j· hafenuol Rínderbaín vnd grab/ aíne andern hafen In Díe· erde· vnd ſetz den mít den baínen vff den hafen
+vnd vˢſchopp die haͤfeˢ wol Das kaín Dunſt Daruß müge. vnd mach Darüber aín guͦ t feür Dan̄ ſo· heb es herab vnd als uíl
+ſchmaltz es ín dem hafn̄ íſt alſo uíl nym ter=
+F120-056r,11
+pentín Darzuͦ vnd ným· j. f③ wachs vnd íííj lot wiß hartz Vnd ij lot kriechiſch bech vnd iij lot
+bomoͤ l· vnd Lauß es ſiedn̄ j ſtund Das behalt In aíneˢ büchs Vnd mach Dauō aín pf=
+F120-056r,12
+laſteˢ Das es vmb Das baín gang vnD bínd Im Das mít ainer langē bíndn̄ vnd Lauß Im iij tag zuver=
+F120-056r,13
+bundn̄ lígn̄ Darna͗ ch vnd ín. x. tagē alle tag ij ma͗ l So wirt im das baín claín itm̄ ným xíj lot wachs
+tuͦ Das ín aín keſſel vnd ſcha͗ m es raín Vnd lauß es aín weníg kalt werdn̄. Dan̄ thuͦ DarIn. j· lot aýrſchmaltz vnd Lauß ain
+weníg kalt werdn̄ Vnd ným· j· lot hartz vnd tuͦ es In aín ꝑhannē Vnd ſcha͗ m es wol vnnd la͗ ß aín weníg kalt werdn̄ Vnd tuͦ
+es Darín vnd nym. j· lot bech vn̄ thuͦ Im als Dem hartz Dan̄ ſo nym j· lot Roſoͤ l vnd tuͦ es o͗ch darín vn̄ thuͦ es ẃber Das
+füre aín aue ma=
+F120-056r,14
+ría lang vnD ruͤ r es zuſamē vnnd Lauſz aín weníg kalt werdn̄ vnd thuͦ es wider ẃber Das füre· j· aue
+maría lang Vnd ným dan̄. j· lot VítroLeū thuͦ es ouch darín alle ma͗ l geruͤ ret von erſt③ vntz zuͦ m Leſtn̄ Ným· j. lot blywíß
+j lot wýro͗ch vnd. j· lot maſtíx. tuͦ es Ouch· Darzuͦ vnd thuͦ es zu dem für vnd Lauß erkaltn̄ vnd ruͤ r es alle zýt vnder=
+F120-056r,15
+aínander vnd ným· j. lot ga͗ ffer darín. j lot terpentín Darín Vnd thuͦ es vff das füre vnd Lauß aín
+weníg warm werden Itm̄ zuͦ dem tranck nym mírren mit den rottn̄ bluͦ mē vnd henffnís·
+F120-056r,16
+wundkrut vnd OſterLützel. fenchel.
+F120-056r,17
+wurtzn̄. nachtſchatt③krut· ſalbín vnd fenū gᵉcū yedz j guͦ t handuol vnd ſtoß Das vnDeraíndeˢ Vnd
+ným j. lb⑩ redekrut vnd rot nobel j hand=
+F120-056r,18
+uol. ſtoß das o͗ch zu dem andern Die Da͗ vorhín geſchríbn̄ ſtand vnd ným Darzuͦ · j· quart wín vnd íj
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+15
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+quart waſſeˢ vnd· j̲· quart honíg vn̄ ſüde Daruß aín Dünnē ſeru̲e vnd thuͦ Das ín aín ſtaínkruͦ g vnd thuͦ Darzuͦ · j. lot buluˢ
+von mírrē vnd íj̲. lot buluˢ von ſchwebel Dauō gíb im Zuͦ tríncken bís er geníſet Aín ander bad zu den baínen Aín ander
+bad zuͦ boͤ ſen baínē Ným. j. lb⑩ ſchwebel vnd· j̲. lb⑩ aland Vnd. j· lot galitzn̄ſtaín vnd· j· lot ga͗ ffeˢ j· lb⑩ lorber Die
+ſtuck thuͦ alle zuſamē vnd verbínd es ín aín tuͦ ch vnD mach uor aín Lougn̄ vnd ſüde es DarIn morg=
+F120-056r,19
+ens vnd nachtzt Ouch· íj· ſtund itm̄ ným· íííj· lot glettín vnD. · echtend② taýl aineˢ ma͗ ß guͦ tz eſſích
+Der Lutter ſy vnd büttel die glettín Durch aín tuͦ ch Vnd thuͦ es ín aín neẃn̄ hafen Vnd güß den eſſích Daran vn̄ lauß es
+ſíedn̄ Das es· ííj· ma͗ l erwalle vnd den̄ lauß es gefalln̄ vnd ſíche es Durch aín Luttˢ tuͦ ch obn̄ ab· vnd das behalt ín aín glas
+vnd nȳ Darna͗ ch Denſelbn̄ haf③ Dz thuͦ ſt du ííj· oder· íííj· loͤ ffel uol diewyl er o͗ch warm iſt vnd thuͦ es In aín zy͗níen
+F120-056r,20
+büchſen Vnd Ným hírßín vnſchlýt íííj. lot· vnd zerlauß Das ſondeˢ vnd güß Das ín Díe büchſen vnd
+güß dar=
+F120-056v,01
+zuͦ bomoͤ l ſo wirt es gelbgecht vnd Das dz bomͤ l· j̲· lb⑩ ſy oder mer vnd ným· j· f③ blywíſz vnd rib
+den claín vnd ným ſy ye aín weníg vnd ru͗r es wol Darín bis ſýe wiß wírt vnnd Díck vnD nym· j· lot gebuluert③ maſtíx.
+vnD nym· j· lot vnd. j· quíntlín ga͗ ffer vn̄ rib es vnderaínandˢ wan̄ das wol ge=
+F120-056v,02
+ribn̄ ſy· ſo güß Darzuͦ Roſenwaſſereˢ Dz es dünne werd als aín muͤ ſlín vn̄ thuͦ es ín Die ſalb vnd ruͤ r es
+gar wol vnd wolgeklopfft aýrcla͗ r thuͦ In Die ſalb vnd ruͤ r ſy vnD Lauß den̄· j· tag vnD. j· nacht ſtaín itm̄ ſy dz zu dünn ſo
+ruͤ r ˢmer blywiß darín iſt ſy zuͦ Dick ſo ruͤ r mer bomoͤ l Darín Das. Iſt Die recht vng͗ albū vnd iſt guͦ t ad balneū ꝑ membrís
+Et it͗ calcann̄ ITem Ným yrdíſch Ehoͤ w San͗t iohans
+F120-056v,03
+krut Staínkle· rot wída· rot bugga· Dz vordˢ broß an Den wechholder ſtud Dz iſt die iung③ to͗ldlín·
+zyttloſen ackeˢ Rutn̄· blay· wemuͦ t· Salluaý· maͤý=
+F120-056v,04
+haber ala͗ n ꝑeterlíngſa͗ m oder ſtuden a̲ engeſchoß· Swebel· j handuol ſaltz holderbluͤ ſt alabatíca.
+ſchelkrut Das ſüd alles ín aínē bad ć ain band zu baínbríchn̄ Hie merck von den gebandn̄ Díe Da͗ ſere zaíchnet̄ zu zerprochē
+baínen Da͗ nym Das wiß von aínē aý zerschlach Das wol vnd menge wißmel Darunder mít dem ſchlache͗ n als Lang bís es
+werd aín wiſſe ſalb vnd alſo díck vnd derē íj bulueˢ von aloe vnd brunnēkreß ſchLach die ouch Darunder vnd nym Dan̄ j
+Dryuaͤltig Línýtuͦ ch vnd züch es dardurch vnd mach es Lang vnd braýt gnuͦ g vnd Leg es Dan̄ ẃber den bruch Das zücht
+In zuſamen ć Von allerlaý Ertzný durchainandeˢ WEr den wurm an aínē fínger odˢ anderſwa haut Der ným ain Düˢes
+hoͤ flín holtz vnd leg Das vornā an das füre mít dem aínē ort Das es brýnne So gaut híndan waſſeˢ Daruß Daſſelb waſſeˢ
+ſtrích an Die ſtat Da͗ Der wurm iſt ſo muͦ ß dˢ wurm zu hand ſterbn̄ vnd íſt bewert Ob dir ain frow tuͦ t das du nít bruttn̄
+magſt· WEn̄ dír aín frow thuͦ t Das Du nit bˢutt̄ magſt So gang zu aíneˢ gloggē vnd Luͦ g wa͗ Der klangel hínſchlach vnnd
+ſchab ab Der gloggē vnd mach aín eſſen Dar=
+F120-056v,05
+uſz So magſz du widerum̄ wol ć aín ſcharpffe atzung Wilt du aín ſcharꝑffe atzung machn̄ So ným
+geſtoſſ̄ waidaͤſchn̄ vnd vnge
+F120-056v,06
+leſtn̄ kalch Das Dz kalchs· ííj̲. ma͗ l als uíl ſye als der waidaͤſchn̄ thuͦ es in aín phannē mit waſſer vnD
+ſetz Das ẃber Das füre vnd Lauß ſiedn̄ vnd nym aín haurígn̄feder vnd ſtoß ſy ín díe phannē ga͗ t Das ha͗ r herab ſo ha͗ t
+es gnuͦ g geſott③ ga͗ es aber nít herab ſo Lauß mer ſiedn̄ vntz es gnuͦ g haut Darna͗ ch Lauß es ín Der ꝑfannē gefalln̄ vnd
+ſechnē dan̄ das waſſer obnē ab in das glas vnd behalt es ſchon Wan̄ du Ettwz etzē wílt ſo Ným Lebendign̄ kalch in ain
+mu͗ſchel vnd mach daruß aín taíglín mít Den vorgemelt③ ſcharpff③ waſſeˢ vnd Leg es wa͗ ruff du wilt Das bald geetzt
+ſy vnd geſchech/ vnd wan̄ es erſterb vnd das bos noch nít gar hínweg geetzt iſt· ſo nym aín frýſch taíglin vnd tuͦ Das alt
+herab Das iſt aín behende atz=
+F120-056v,07
+ung itm̄ aín ander atzung ko͗ff ín Der a̲ otegk aínē ſtaín hayſſet ar=
+F120-056v,08
+ſenícū Das iſt recht gýfft· ſtoß den aín weníg vnd müſch In vnder Das gelb· waích ſaͤlbLín vnd ſtrich
+es vff zopffet vnD vˢbíntz ẃbernacht dz iſt aín guͦ tte atzung ć für die Rottín der wund② Jtm̄ für die Roͤ ttín vnd flüß der
+wund② Ným wegrichſa͗ mē mit dem krut vn̄ nym Die blettˢ odˢ ſa͗ mē vnd bach in aínˢ baſtenē Das gib im nít mer Dan̄
+aín ma͗ l zueſſn̄ ć für Dz LíDwaſſeˢ Für das glidwaſſeˢ Nym Bolū arme=
+F120-056v,09
+nū Vnd Eſſich vnd bomoͤ l· temꝑir Das vnderaínandere vnD tuͦ es Dar=
+F120-056v,10
+ẃber Vnd Ným bolum armenū vnd trackenbluͦ t vnd Leg es in die wundn̄ für Den wurm am fíngeˢ
+ITm̄ So ſchríb Diſen karactn̄ an aín bríeflín. Gar. pera. Iob. Vnd bind es vmb den würm ſo ſtib er Roͤ ſch vnd bald für
+Sant anthonis Ro͗ch WIltu Sanut anthonis Ro͗ch Loͤ ſchn̄ So Ným Die koͤ rneˢ Die an den nach=
+F120-056v,11
+tſchattū wachſē vnD frowēmílch Die aínē knabn̄ ſoͤ get vnd Oſterto͗ff vnd ſchlyffín Von aínē ſchlyfftaín·
+temꝑir das zuſamē Leg darIn ain tuͦ ch vnd tuͦ es ẃbeˢ Den ſchadn̄ vn̄ wen̄ es düˢ wírt ſo netz es abeˢ vn̄ thuͦ es Daruff ſo
+loͤ ſchet es a͗ ne zwif=
+F120-056v,12
+el ć So dir aín wund ſchwínt ITem ſo dir aín wund ſchwínen wíll So nym wegríchſafft vnd temꝑír
+es mít gerſtn̄ mel Vnd lege es Daruff ſo wírt die wund línd vnd hailt ſchíeˢ So dich aín nauttˢ vˢvnraínet WEn̄ dich ain
+ſchlang oder na͗ tter gebiſſet ha͗ t So nym aín wurtz̄ haiſſet Iragunden. ſüde die in eſſích· Vnd trínck es ſo fert die gýfft von
+dír itm̄ aín anders Nym kreſſich
+F120-056v,13
+ſa͗ men geſtoſſen mit wín vnd das getruncken vˢtribt ouch díe gyfft vnd vˢtríbt ouch alle würm Im
+buch wer den ſa͗ men brennet vff aíner gluͦ t wa͗ díe ſchlang Da͗ z ſchmeckt ſo flücht ſy itm̄ für Die natter býtz vnd gýfft So
+nym mírrē Centa͗ rbuluˢ odˢ ir ſafft vnnd gib es Dem die· die na͗ tter gebiſſē ha͗ t mít alltem wín Das hylfft kroͤ fftígclích
+Darzuͦ vnd iſt uaſt guͦ t itm̄ aín and=
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+16
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+F120-056v,14
+ers itm̄ Nym bolayē mít wín getru=
+F120-056v,15
+ncken Dz iſt die obreſt Ertzný itm̄ gib Im ancken zu eſſen ſo du mügeſt vnd ſpýet er es ſo gib im
+Buttern zu eſſen ſo ẃberwíndet er alle gýfft itm̄ müg er es nit eſſn̄ ſo gib mā ims mit aínˢ warmē guͦ ttn̄ mílch zu trínck③
+Eſſe dz ancken uil vnd uaſt ſo wírt Im nütz itm̄ aíns wíders klawē geꝑrant vnd gebuluert Vnd mít ho=
+F120-056v,16
+níg genoſſē vnd darüber gebunden […]rynnē itm̄ für die Sꝑýnnēbytz Der leg Darzuͦ Duˢ fígen· iſt
+guͦ t itm̄ gemalneˢ wegrích geeſſen vnd ẃbˢ den býtz gebundn̄ zu demſelbn̄ gíb· jm aínˢ hennē hírn In win zu trínck③ Das
+iſt guͦ t Dafür hunds itm̄ für die hunds odˢ wolffsbýtz Nym knoblouch Ruttū Nuß vnd ſaltz· ſtoß es vnder=
+F120-056v,17
+aínander vnd gib Ims zu eſſē vnnd· bínd es Im ín Das pflaſter Das iſt vn=
+F120-056v,18
+gentū albū ẃber Den býtz· ſo wirt im nütz gib ims ouch Díck vnd er=
+F120-056v,19
+neẃer Das ꝑflaſteˢ bis er genes itm̄ aín anders für huudſbítz· flügē mít honíg getemꝑírt vnd ẃbeˢ
+den bytz ge=
+F120-056v,20
+legt Dz zücht die gýfft heruß vnd· miltret Den ſchmertzn̄ itm̄ verbe=
+F120-057r,01
+nenkrut ſtoß Das mit honíg vnnd leg es ẃber Den ſchadn̄ ſo haílet er Itm̄ für Das bíefeˢ ITem So
+der Menſch das bíefeˢ taͤgLich haut Darzuͦ Nym aín guͦ tt tail eglen Vnd Lauß Die all vndˢ die ſch=
+F120-057r,02
+ultern· Lauß die ſugn̄ vntz ſy ſelbs. abfalln̄ ſo nym des bluͦ tz vnd beſtrích Den Ruggē Damít ſo wírt
+im ſín buͦ ß Du ſolt abeˢ Das bluͦ t ín Drý tagē nít abweſchn̄ itm̄ müſOͤrLín haiſt aín krut wa͗ Du Das víndeſt ſo ſprích
+j pr⑩ nr⑩ vnd j aue maría Darob vn̄ grab Die wurtz vß vnd wer dz bíefeˢ ha͗ t Dem Leg dieſelbṅ wurtzn̄ vnder Das ſy
+Der menſch nít wíſſe bis er Daruff entſchlaufft ſo wírt Im bas fur den Rittē odeˢ froͤ reˢ Itm̄ für Den Rítten oder froͤ rer ſo
+ſchrýb am drý fínger diſe wort DeSerſtn̄ Eſrons an Den andern Romas an den Drýttn̄ haylin Vnd ſprích Den Miß=
+F120-057r,03
+ere mei ć Vnd iij pr⑩ nr⑩ vnd ííj aue maría Vnd Diſe geſchrýfft waͤſch mit waſſeˢ ab Vnd gib Im es
+zu tríncken Er wirt ge=
+F120-057r,04
+ſund für Den taͤglíchn̄ Ríttn̄ ITem für Den taͤglichn̄ Rýttn̄ So Ným Der widen mit Den braittn̄
+bletteˢ ſafft iij loͤ ffel uol vnd ſo der tag vff gang ſo gíb Dem krancken Das ſafft zu trínck=
+F120-057r,05
+en vnd ſol Dan̄ vff ſta͗ n vnd vmb ga͗ n bys ín Der wetag haíſche vnd ſol nütz eſſen Den̄ brot íj fíngˢ díck
+vnd ander ſpys ſouíl vnd tríncken j trunck erwalles wín Darzuͦ ſo wírt er geſund itm̄ für Den ryttn̄ vnd ſery Des froſtes
+ſol man den krancken ſalbn̄ mít aíneˢ ſalbe haýſſet· marcíacū vnd mit argento an Dem Ruggen Vnd an den ſchínbaínen
+vnd an Den clawē ẃberal· vnd an den hüffen vnd ſolt In Dan̄ legen ín aín ſchwaíßbad von aínē küſlíngē vnd güß an díe
+küſlíng ſtarcken wín Vnd Lauß Den tampff an den menſchn̄ ga͗ n als er es erlidn̄ míge· oder leg In· ín aín ſchwaíßbad Dz
+er ſchwítz vnd trínck dar=
+F120-057r,06
+Inn raínes waſſeˢ helff Das nít So ným achenē mít haíſſem ſtarckem wín vnd ſüd den. mach daruß
+aín waſſerbad Den menſchn̄ DarInn ííj tag vnd gib im alle tag ſíns harnes nuͤ chteˢ zu tríncken· ſo wirt Im ſin buͦ ß wilt Du
+das nit thuͦ n So nym aínē affel vn̄ taíl In· ín ííj taíl vnD Lauß Die ſtückLín anaínander hangen vnd ſchrib an den erſtn̄
+taíl den verß Increatus pater an Den andern in menſus pr⑩ an den Drytten taíl Eternas pater· Vnd gíb im Das ííj tag
+zueſſen helf Das nit So ſchríb an dreẃ Loublettˢ an aíns Dextera Dm⑩ fecít vˢtutem vn̄ gib Im das ííj tag zu eſſen helff
+Das nít So ſchríb an ííj oflauttn̄ in der Ere Sant Gallen an Die erſtn̄ offlaut=
+F120-057r,07
+en O febrē cū laude colenda an Die anDern oflauttn̄ Línguare ſanítatí et gaudíjs aſtribendū an die
+Dryttn̄ oflauttn̄ Nox ꝑaye max Díe ſol Der ſíech eſſen ííj tag nuͦ chtnˢ habeſt du Der oflauttn̄ nít ſo ſchríb an aín brot
+F120-057r,08
+rínden Das iſt vˢſuͦ cht itm̄ aín tra=
+F120-057r,09
+nck ríttígn̄ lüttn̄ Das mach alſo Nym Enýs vnd fenchelſa͗ mē yedz j quínt=
+F120-057r,09
+Lín vnd Rot Roſen ij Lot/ hyrſzzung③ j lot welſche wínber íj lot/ vnd ij Lot ſtue, ij̲ lot ꝑollipodu íj
+lot veýel thuͦ es ín íj mauß waſſer vntz es halb In ſíed vnD ſiche es Dan̄ vnd gib Im es zu tríncken aubentz Vnd morgentz
+ć für Das wild für an dˢr hut Item dafür Ným kupfferaͤſchn̄ ſaͤge díe Daruff Darzuͦ Nym kaͤs vnd male In mít flýß vnD tuͦ
+honíg Darzu vnnd ſalb Dich Damít vnd lege Dan̄ koͤ l=
+F120-057r,10
+blettˢ Das iſt guͦ t Das dír dín antlütz Luttˢ werde Itn̄ Ným bethoníēwurtzn̄ vnd ſüd díe in oͤ l vnd
+waͤſch dich damit Das ma=
+F120-057r,11
+cht dich ſchoͤ n Lutteˢ vnder dínē antlütz vnd vnder den Ougen So Dír ſchwíndelt WELchem
+menſchn̄ der ſchwíndel we· thuͦ t Der ſüde kle ín waſſeˢ Vnd zwach dír Damít vnD Leg ín Dan̄ alſo warm vff· Das houpt
+Vnd wem Das hírn we tuͦ t Der nem bolayn̄ vnd ſüde Den In eſſích vnd Lauß den tamꝑff ín die naſloͤ chˢ ga͗ n vnd mach
+aín krantz von Dem krut vnd bind den alſo warm vff das ho͗pt Oder Nym wemuͦ t ín Die lougn̄ ſo du wilt zwach̄ itm̄ wer
+aronē vff das ho͗ptz leýt Dz ver=
+F120-057r,12
+tribt groß we dz ho͗ptz Odˢ bínd wegrich
+F120-057r,13
+wurtz̄ geſtoſſen vff Den ſchlauff ć Wilt Du aín ſtým̄ machn̄ Itm̄ Ným ſenff vnd fígen vnd dz geeſſē
+gegen Dem aubeˢ das vˢtríbt Die engí Dz hertzn̄ vnd ſerý Der Lungen vnnd für Das vßwerffn̄ Vnd bríngt wíder die ſtým
+Von den ꝑottegram WEr das pottegram an den fuͤ ſſen haut Der nem muͦ ſmel Vnd bolaýn̄ Vnd mach Daruß aín ꝑflaſtˢ
+vnd leg es Darüber Itm̄ wer tubenmíſt ſüdet vnd In alſo wa=
+F120-057r,14
+rm vff die henD leýt Dz vˢtribt den ſiech=
+F120-057r,15
+tagn̄ Der henD itm̄ wer uíl ſürlin an Den hennden haut Der bren̄ aínē huw=
+F120-057r,16
+en mit federn vnd mit all zebuluˢ vn̄ ſaͤge es Darín ſo werdet̄ ſy trucken· Itm̄ wer menſchn̄kaut zu
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+17
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+buluˢ ꝑrent vnd Das buluer vff die wunden ſaͤýt ODer uō dem tropffn̄ gepreſt③ haut· ſo wírt er dauō geſund itm̄ Ným.
+würm vß dem muͤ ß vnd zerſtoß ſy vn̄ Leg Die daruff Dz iſt ouch uaſt nützlich vnd guͦ t itm̄ wer uíl trieſen habe Der nym
+haſelwurtz vnd ſtaínfarn vn̄ hoͤ nerdaͤrm ſtoß das zuſamē vnd bínd es ẃber die tríeſen ſy vˢga͗ nd für die fallen͗den ſucht
+WElcheˢ menſch die fallenden ſucht habe Der bren̄ hirßhorn zu buluˢ Vnd trínck Das mit wín das iſt guͦ t Oder Nym aín
+gýren lebeˢ vmd trínck dar=
+F120-057r,17
+ab· ííj· tag im wirt bas Wer aín gürtel treyt von aíneˢ wolffshut dem wirt nütz Dz ſiechtagn̄ halb ć
+itm̄ aín ander für Die fallenden ſucht Ným vnd thuͦ krütz für den menſchn̄ vnd ným ſín hanD ín dín hand vnd ſꝑrích diſe
+wort als Der tüfel gottes rích vrtaílt alſo ſyeſt Du menſch Dz ſiechtagn̄ vrtaílt ín gottes namē amen· Sprich· j· pater nr⑩
+vnd· j. aue maría vnd tuͦ Das· ííj· maul vnd ſprích ſtand vff das dir ný=
+F120-057r,18
+meˢ nütz mer werde in gottes namen amen Eſt ꝑbatū Aín helle ſtym̄ machn̄ SO Ným zuckeˢ
+Loquarícíē· ſalbínen ruttn̄· ebíchſa͗ men· ꝑeterLíngſa͗ mē Vnd mach daruß aín buluˢ vnd nüß Das na͗ ch dem eſſen als uíl als
+du mít· ííj· fíngern ergríffn̄ magſt ſo ge=
+F120-057r,19
+wínneſt Du aín guͦ t hell ſtýn Gelſucht ITem wer die gelſucht ha͗ t, ader aber· an dem ſich oͤ gyít Der
+ſchabe helffen=
+F120-057r,20
+baín vnD ným ſy aín weníg In aín loͤ ffel Vnd trínck Das mít waſſer vííj tag odˢ ííj tag Dz morgens
+nüchter yeden morgē ííj loffel uol vnd trínck ſins harns mít merraͤtíchſafft gemüſchet Odˢ trínck ga=
+F120-057v,01
+milln̄ſafft Das iſt alles guͦ t für die gelſucht Den harnſtaín zerbrechn̄ Itm̄ Ným boͤ ckínbluͦ t Vnd
+trückne das an Der Sonnē Das es hert werd So ným Dan̄ dez bluͦ tz vnd temꝑirs mit wíſſem wín Vnd gib ims alſo law
+zutríncken· Dz morgens fruͤ als er vff ſtand vnnd dz nachtes ſo er níder gang· ſo muͦ ß Der ſtaín zerprechn̄ Das Lidwaſſeˢ
+zu uˢſtelln̄ SO Ným aLoes. bolus armenꝰ ſanguí=
+F120-057v,02
+nís draconís yedz glích Die thuͦ alle trucken ín aín bomwol daruff Nym o͗ch terpentín zy̲ ereſſinholtz
+Vnd glettín ſtoß es claín Vnd büttel Durch aín tuͦ ch vnD tuͦ es vnder Die gríene ſalb vnd leg es Den̄ darüber.· Wer
+die harnwinden haut DEr nym Verbenenwurtzn̄ Vnd ſtoß Die mít mílch vnd müſche ſy alſo ſo wirt er netzn̄ itm̄ wer
+merRaͤttích ín wiſſem wín ſüdet vnd darzuͦ thuͦ t gepuluert haſenha͗ r vnD Das trinck Der wírt netzn̄// Wer wegrích wurtz
+vnnd krut zuſamēſtoſt Dz vˢtríbt alle muͤ =
+F120-057v,03
+Líchn̄ Der blautteˢ itm̄ wer buggeſafft alle tag aín guͦ ttn̄ trunck tríncket ſo wirt im ouch ſín buͦ ß vnd
+das netzet ouch Dz ſand ć itm̄ wer Bethoníē mít mílch vnd mít ꝑfeffeˢ als fryſch brícht es Den harnſtaín o͗n ſorg itm̄ wer
+den ſtaín hab Der nem ſtaínbrechn̄ ſtoß die vnd trínck Dz ſafft ſo fert Der ſtaín Von Im als das grín itm̄ wer ſich be=
+F120-057v,04
+netzet ſins vndanckes Der trínck vnd nuͤ ß Latíchſa͗ men ín altem wín ć für die Ettíca Itm̄ für die
+iungſtn̄ Ettíca kan níemat̄ gewenden vnd wendt mā die erſten· wol Die andnˢ wendet mā uíl kom itm̄ ꝑflíg Dz ſíechn̄ in
+der Ettíca an zw=
+F120-057v,05
+aín erſtn̄ ſachn̄ mít díſer ertzný Itm̄ gíb im vˢſott③ huͤ ner mit brot odˢ mít gerſten geſottn̄ odˢ
+ſchwíneorn odˢ der grans odˢ die klawn̄ odˢ ſchaͤflín vnd ma=
+F120-057v,06
+ndelmílch Vnd j krut haíſſet Buˢaͤtſch· bapplen· Bienaͤtz geſott③ mit mandelmí=
+F120-057v,07
+lch odˢ mit neẃen ſpeck· ſchuͤ fiſch mít wiſſem odˢ goldfarē wín geremꝑirt mít gerſtn̄waſſeˢ. gíb im
+Lattweriē Dý=
+F120-057v,08
+atgenciū mit drya ſandalín itm̄ gew=
+F120-057v,09
+ínt er das gewang ſo gib im zutríncken DarInn ſchlechn̄ oder kríechn̄ geſott③ ſýen Itm̄ die
+müſelſucht wachſt von wunderberlichn̄ ſachn̄ ſy wachſ=
+F120-057v,10
+et gern dem· der by den ſíechn̄ wont vnD wer díe frowṅ beſchlaufft So· geſchickt ſy gern von Dem
+ſamē Der nat⑫ Vnd dz malentes mannes oder wíbes Dem kind das da͗ geporn wirt ſo geſchicht ſy o͗ch ſo die frow
+Emꝑfa͗ cht ſo ſy lidet Ir zýtt Sy komꝑt o͗ch gern vō raínē Luſt von geſtígē wínden vnd in=
+F120-057v,11
+wendigeˢ boͤ ſer preſtn̄ vnd taͤmꝑffn̄ dz libes Vnd von ettlicher hanD ſpý Die mā zu Dick yſſet odˢ
+tríncket wan̄ von natur zu kalt odˢ zetrochn̄ íſt als da͗ iſt ríndfla=
+F120-057v,12
+yſch Ettwan komꝑt ſy gern von uil haíſſeˢ ſꝑýs als ꝑfeffer vnD knoblouch zeuíl empf=
+F120-057v,13
+lígt gaͤchlíngn̄ zu Eſſen/ vnd alle haiſſe Díng Ettwā komꝑt ſy von pfínnígē ſchwí=
+F120-057v,14
+mēflaíſch oDˢ ſeewín vnD truͤ b vngeſch=
+F120-057v,15
+mack wín Ettwā wachſet ſy von ains gý=
+F120-057v,16
+fftígn̄ tíeres býtz odˢ wurmes wellen· weg ſy wachſen· ſo kan mā ſy kom we=
+F120-057v,17
+nDen odˢ haíln̄ wan̄ ſy gewurtzet Doch mag man ir mit menſchLíchˢ Lere zuhílff komen Das es ſy
+behuͤ ttet odˢ bedeckt· Von aíneˢ artzný der bylen DIs iſt ain artzný die ward geſundt· vnſerm hailign̄ Vatteˢ dem baubſt
+Von aínē artzt Den boͤ ſtn̄ den mā zuͦ zýttn̄ moch fíndn̄ vnd Der artzt híeß Bartholomeus wan̄ Der ſterbet was vff Der
+mauſſen groß vnd was anno Dm̄ M. ccc. xl. iar vnD Der artzt ſchribt vō beſt alſo wer Den bubínet fíndet Der ſol nemē
+Dryagel vnd ſenffſa͗ mē vnd holderblettˢ· ſtoß das vnderaínander vn̄ Leg es ẃber den gepreſtn̄ ſo wirt Im nütz itm̄ mag
+man Das nít habn̄, ſo ſol mā nemē Ruttn̄ vnd Eſſich vnd ſol es ouch vnderaínanderſtoſſen vnd ẃber den geꝑre=
+F120-057v,18
+ſtn̄ Legn̄· ſo wirt aber nütz wie aber Der menſch ſiech wírt· So ným Salbín
+F120-057v,19
+fenchel vnd holderblettˢ glích uíl vnnd nym fryſchn̄ wín/ wolgeſtoſſen ymber vn̄ mach Daruß aín
+tranck vnd trínck des nuͤ chtˢ· íj· odˢ· ííj· ma͗ l Du biſt wol ſicheˢ uor Der buͤ len Von dem gewang iTem für das gewang
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+18
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+Ným klaíne ſumeˢ
+F120-057v,20
+wíſſen vnd bappelblettˢ vnd kürpſzen
+F120-057v,21
+wurtzn̄ aller mit glicheˢ wa͗ ge vnnd Lauß es ín waſſer erwalln̄ vntz es Inſíed vnd ſich es Durch aín
+tuͦ ch Vnd ným Dan̄ Den Drýttaýl vnd müſch es mít honíg vnD ným oͤ l vnd mach Daruß ſchuͤ belín Vnd thuͦ Das íj odˢ
+ííj ma͗ l Darüber ſo hailt es hellffe Das nít ſo thu͗t íj odˢ ííj ma͗ l Darna͗ ch vnd iſt bewert wie man den harn dz menſchen
+ſchowen ſol Wer Nuͦ n den harn Recht ſchowen woͤ ll Der ſol habn̄ aín Lutter· wiß harnglas vnd Das Oben eng ſy Dan̄
+vndan Er ſol ouch den harn nymer Emꝑfa͗ chn̄ Ee Das der mēſch Darna͗ ch wol entſchlauffen Wan̄ der harn gewýnnet
+nym̄er rechte krafft noch rechte farwe Ee nach mítternacht das harn/
+F120-057v,22
+glas ſol man decken vnd warm halten/ Vnd ſoL mā den ſchowē ſo die ſunne vffga͗ t odˢ vmb den
+míttemmorgn̄ itm̄ wer nuͦ n wíſſen woͤ lle was ſiechtagn̄ Der me=
+F120-058r,01
+nſch hab Der ſol das mercken by der farwe Die Das harn haut der von dem menſch=
+F120-058r,02
+en komꝑt itm̄ wen̄ der harn iſt Rot vnd dick das betuͤ t dz· dz bluͦ t recht krafft haut vnd guͦ ttn̄ gewalt
+In dem libe Itm̄ wen̄ Der harn iſt Rot vnd dünne dz betuͤ ttet Dz Der menſch iſt Colorícus Der haut das bluͦ t zuuíl vnd
+der füchtín zulützel von dem waſſer Der muͦ ß durch not taͤmuͤ ttíg ſín Wan̄ im die galle brýn͗
+F120-058r,03
+et Das iſt Das ím die füchtín nit werden mag noch widerſta͗ n mag itm̄ ſo Der harn íſt wíß díck ſo iſt
+der menſch flema=
+F120-058r,04
+tícus Der haut bluͦ t Venus zuuíl gefangē das ſchwígert gern Vnd iſt Lang ríchig itm̄ ſo der harn iſt
+wiß vnd dünn ſo iſt Der menſch Melancoliꝰ der haut dz bluͦ tz alſo uíl Das es iſt erſchwartzet Der menſch wírt ſch=
+F120-058r,05
+íer graw haut aber der harn aínē dicken kraýß all vmbe ſo iſt Das houpt híndan͗ ſích vnd iſt Der harn
+Lutteˢ vm̄ ſích Vnd vmb den kraýs ſo iſt dz bluͦ ttes zuuíl vornē an dem houꝑt iſt dz hou̲t ſíech ín dem híern So wirt dˢ
+harn blaw vnd Lutteˢ vnd iſt ouch Der ſiechtuḡ groͤ ß ín dem zweſchn̄taíl dz ho͗ꝑtz Das komꝑt von der Roͤ ttí Colera die an
+derſelbn̄ ſtatt lytt itm̄ iſt der harn dünn vnd wíß vnd darum̄ aín wíſſeˢ kraýß· ſo iſt Das ho͗ꝑt vínſter vnd ſiech Das komꝑt
+vō melaucoLía itm̄ iſt der harn wiß vn̄ Díck· ſo íſſt Das houpt ſíech an dem nactē Das lýtt vor der zelle Da͗ die gehügtē nít
+lýtt itm̄ wer nuͦ n wíſſen woͤ lle welchen ſíechtagn̄ Der menſch In dem houꝑt ha͗ be Der ſol Das· mercken by dem kraýſe der
+vmb den harn ga͗ t als ditz buͦ ch vorgeſagt ha͗ t wen̄ Der harn oben íſt gryſemlocht· ſo iſt dz houꝑt ſíech Itm̄ iſt der harn
+truͤ b vn̄ bLaw als dz víches. ſo iſt dz hoꝑt ſiech dz Der menſch ín groß not komꝑt Es wirt Im ee gebuͤ ſſet abeˢ ſo der harn
+aínen groſſen kraýß haut, Vnd es vmbendum̄ ſchýmíg iſt aín weníg So iſt dz ho͗ꝑt ſíech vnd iſt die ꝑruſt vnkroſig itm̄ iſt
+Dˢ harn rott vnd díck ſo haut Der menſch Das bíefer Das iſt ſo getha͗ n Das Dauō komꝑt aín ſíechtag haiſſet Samodocha
+febrís Daſſelb bíefer komꝑt von Dem vnmaͤſſign̄ bluͦ t Dauō ſol man Das biefer haíſſē Tercía͗ na Daſſelb bíefeˢ komꝑt vnd
+leidet den menſchn̄ an· dem drýttn̄ tage iſt aber der harn dick vnd wíß· ſo haut der menſch daz taͤglich bíefer das kompt
+Von der fleg=
+F120-058r,06
+ma die iſt kaltˢ nat⑫ itm̄ iſt dz harn=
+F120-058r,07
+es uíl vnd Dünn· ſo will Das bíefer, am end ha͗ n. begýnnet aber das biefeˢ ſch=
+F120-058r,08
+wartzn̄· ſo wíll ſich Das taͤglích bíefer ver=
+F120-058r,09
+wandlen ín Tercíana Das iſt in dem drítt③ rýttn̄· itm̄ ſo Der harn lutter vnd rot íſt vnd ſín uíl wírt·
+ſo iſt der menſche ſíech ín der Lungen von der groſſen hítz itm̄ iſt Das harn Dünn vnd blaích· ſo haut der menſch ettwas
+vndoͤ wígs In Im itm̄ iſt dz harnes uíl vnd wíſſ vn̄ Lutter· ſo íſt demſelbn̄ menſchn̄ die Lung erſchworn itm̄ iſt Das harn
+rot vnnd aín taýl gemüſchet mít der ſchwertzín ſo iſt der Lungen ze haíß itm̄ ſo der menſch ſíech iſt vnD der harn iſt
+blaích far oder ward far oder wíß oder truͤ be als Des víches· ſo wíll Der menſch Des ſtechn̄ gewánnē In der Línggen
+ſýtt③ Itm̄ iſt Der harn Rott vnD díck vnd doch truͤ b· ſo wíll Im der ſtech vnder Dem rechtn̄ arm auga͗ n. In der ſýttn̄ íſt
+dem menſchn̄ aller wermeſt itm̄ iſt der harn Liecht Vnd lutteˢ von grud vff Vntz an díe míttle Vnd oberthalb dick vnd
+truͤ b ſo iſt der menſch In den bríſten ſíech Itm̄ ſo der menſch haut den drýtaͤgígen rýttn̄· ſo iſt ſin harn rot vnd díck vnd
+wirt erdenwíß Vnd Dünn vnd Dürſtet den menſchen· ſo gewýnnet er den Ríttn̄, der ín muͤ get ẃbˢ Den andern tag· itm̄
+iſt der harn mílch
+F120-058r,10
+farw Vnd iſt ſin Lützel vnd dünn ſo ha͗ t Der menſch den harnſtaín ín der blauttˢ Iſt aber der harn
+gríeſig vnd uíl dick ſchínt ín dem harn· ſo Lytt der harnſtaín ín Den Lenden itm̄ iſt aber der harn wíß vnd dünn vnd ſín
+Lützel íſt· ſo lýtt ett=
+F120-058r,11
+was ín dem magn̄ vnuerdoͤ wtes itm̄ íſt der harn dünne vnd blaich ſo iſt Die Long ſiech von vndoͤ wttn̄
+díngen itm̄ iſt der harn wardfarw. ſo haut der menſch aínē ſíechtagn̄ ab der bruſt dauō er toͤ bíg íſt odˢ wírt itm̄ wer das
+ſtark biefer habe. fíndet man ín dem harn klaí=
+F120-058r,12
+ne ſtücklín vnd o͗ch ſchwartze· ſo mag er nít geneſen zeglicheˢ wíſe íſt des harnes lützel vnd íſt
+ſchwartz uíl gewíß
+F120-058r,13
+Lich ſo iſt der menſch feíg itm̄ íſt Der harn klaín vnd darInn farwē vnd ſin denne Lützel Der menſch
+wirt uíl ſchíer vˢgíchtíg itm̄ iſt des harnes uíl vnd manígerlaý farwe· ſo íſt der lib aller bewegt von ſíechtagn̄ vnd uon ſery
+itm̄ ſo der harn iſt uíl wunderlích durchLüchtíg So Der rýtt lýtt in dem menſchn̄ ſo muß er ſterbn̄ itm̄ ſo der harn grín
+íſt In Dem bíefer So gewínt der menſch ſchíer das gegícht itm̄ íſt der harn rot vnnd Dünne Dz betuͤ ttet das ha͗ ptſchwerē
+itm̄ iſt Der harn gel vnd grín vnd nebel
+F120-058r,14
+farw Dz betzaíchnet Langen ſiechtagē odˢ aber den tod ć itm̄ iſt der ha͗ rn rott faýſt Der kündet
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+19
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+ouch den tod itm̄ iſt Dz harnes grín vnd ſích vˢwandlet vff den míttemtag dz betzaíchet̄ o͗ch den tod Itm̄ Das kruͦ gfarw
+harn Das betzaichnet die bittrín Der gallū vnd der ſtarcken ſíechtagn̄ itm̄ fíndet man In Dem harn truͤ ſman Dz betuͤ ttet
+míchelſchwaͤr hette er aber Den Ríttn̄ vnd iſt der harn a͗ n truͤ ſzmā Das bezaíchnet uíl/ ſchnell geſunthgít itm̄ Der harn
+Der da͗ íſt vndan krugfarw Das bezaíchnet ſchaden iſt er aber a͗ n truͤ ſman das betuͤ tt zýttíge ſtercke vnd alles guͦ t iſt aber
+aín harn Da͗ Du aín nebelín Inn ſíecheſt dz iſt a͗ n alln̄ zwífel Der tode itm̄ das rot harn odˢ die den Ríttn̄ ha͗ nD oder das
+geſch=
+F120-058r,15
+wer vnder den rí̲ en ha͗ nd iſt den̄ der harn Díck vnd vndan ſchwartz oder díe ander toͤ Díg Der de
+ſucht ha͗ t vnnd ſín harn iſt ſtuͤ lecht Das betuͤ ttet embß=
+F120-058r,16
+ígen vnd vnſínnígí vnd ettwā den lanḡ ſiechtaḡ will In der artzt na͗ ch dem· buͦ ch handlen vnd erneret
+In wol Itm̄ wer ꝑLaneríc͛ 9 íſt Dˢ íſt Dˢ das geſch=
+F120-058r,17
+wer vnd den geꝑreſtn̄ lýt odˢ wirt dz
+F120-058r,18
+ſelbn̄ menſchn̄ harn· iſt ſchuͤ ppLecht odˢ aber Díck oder vndan faýſt als ain ſch=
+F120-058r,19
+maltz Dz iſt todíg itm̄ ſíecheſt du das kruͦ gfarn harn vnd díck dz iſt boͤ s Iſt es aber Dünne vnd
+angemíſt das be=
+F120-058r,20
+zaíchnet vˢwandLung vor der haíſſē nat⑫ den mag man wol ſchíer ernern̄ itm̄ Das Dün̄ vnd das
+Lutter harn bezaích=
+F120-058r,21
+net díe keltín Dˢ natur odˢ den Ríttn̄ odˢ embſzígen ſíechtagn̄ Das iſt guͦ t zu ernerē mít Den Díngen
+Die Da͗ zu hoͤ rē itm̄ Das hýmelfarw harn kompt von der Collerící itm̄ Das harn Der Da͗ gemíſt íſt Das iſt aLs aín oͤ l In
+allen ſíechtagē Das iſt arbaítſa͗ m vnD toͤ díng welcher farw es ſy Dz betzaichnet Die obreſten arbaít oDer den tod itm̄ Das
+Línígen harn haut Den. ííj· taͤgígn̄ ríttn̄ oder Díe ſucht oder warmer natur ſínd Das iſt alles ſamet̄ toͤ dig itm̄ andre harn
+ſínd drýer ſchlacht aíns iſt wíß a͗ n truͤ ſz=
+F120-058r,22
+man Vnd mít aínē klaínē nebelín Der harn íſt alles uíl, wundelích ẃbel itm̄ Der ander harn iſt wíß
+vnd díck vnd durchlüchtíg uíl wol vnd mag níe=
+F120-058r,23
+man Doch Durchſechn̄ Das iſt toͤ díng vnd dz íſt/ das aller wírſeſt vnder alln̄ harnen· itm̄ der
+frowēharn díe Ir zýtt Das bluͦ tfarw Der frowen
+F120-058r,24
+harn Díe Der nacht by aínē man iſt gelegn̄ das iſt vndan heſíg vnd Lytt Der natürlich ſa͗ me vndan an
+dem grund itm̄ der frowēharn Die Da͗ ſchwangˢ iſt dˢ iſt Da͗ an dem drýtt③ tag oder ſo es íj· mont werdn̄ Das ſol luttˢ ſín
+vnd an dem gruud· ſo es íííj mon wordn̄ íſt Der harn oben Lutteˢ vm̄ an Dem grunD haͤfftíg vnd díck itm̄ Dˢ maͤgte harn
+ſol ſin Luttˢ vnd ſchoͤ n itm̄ Dz geſundn̄ mannes harn ſol ſin Luttˢ Dz morgens vnd na͗ ch ymbiß· ſol er uíl ſchoͤ n goldfarw
+ſin ć Nun iſt Dˢ menſch aín Regel NVn iſt der menſch aín Regel alleˢ Líechtˢ nuͦ n ſoͤ lln̄ wír ſechn̄ von Den ſucken der
+Complexíon zwífaͤltíg iſt die tailung der Co=
+F120-058v,01
+mplexíon Des erstn̄ von der Complexíon zal, aíne iſt Die ander Die drýt Die fiert matíca, Complexía
+wan̄ ſy iſt zu genýſt vnd zuͦ geleýt von Den íííj· elementn̄ Vnd In der müſchLung ẃber tryfft ſy Die andnˢ͗ mit Dˢ hýtz
+vnnd mít der füchtín Vnnd mit dem Luſt Vnnd geLíchet ſích den Lentzn̄ Nuͦ n merck Díe zaichn̄ wíe Du Das bekennē
+ſolt an dem menſchn̄ Des erſtn̄ ſo iſt Der menſch froͤ lich vnd ſínget gern vnD iſt rotten=
+F120-058v,02
+hafft an der farwe vnd doch nít zuuíl vn̄ aíner mílwe wíſen vnnd iſt guͦ t vnd ſenfft=
+F120-058v,03
+muͤ ttíg vnD ſtaͤtt vnd ſuͤ ttíg vnd tugent=
+F120-058v,04
+hafft vnd redet nít uíl In milter wíſe vn̄ nít ſchnell ín mílter wíſe vnd in allen Díngn̄ zuwírkcne vnd
+ze thuͦ n vnd iſt Damít ſíttíg vnd haut zu Der mymie uil luftes vnd wíll allweg ſin gefaͤllíg vnd vnder dem antlütz ſol er ſín
+ſchlecht vnd linde a͗ n zuntzlen Vnd mag uíl mynne Von der hytz ſíner natur Vnd vō der füch=
+F120-058v,05
+tín ſo haut er uíl nat⑫ zulauſſen vnd ſy gebrennet gern ſchoͤ ne kind vnd edel vn̄ kunſt③rích Vnd
+ſind o͗ch uoLkomē vnd Die ſuͤ ne werdent ſchoͤ neˢ Dan̄ die taͤchtˢ Vnd Das ſinD Díe raíchn̄ Damit du=
+F120-058v,06
+uínícū erkenneſt itm̄ wen̄ nuͦ n aín wíderwertíges geſetz wírt wiDˢ aínander das merck Da von der
+Complexiō Me=
+F120-058v,07
+LancoLíca Iſt Nun zubeſetzn̄ Des Erſtē was ſy ſýet̄ vnd woͤ lche zaíchn̄ Ire ſyet̄ Díe Complexíon
+Melancolica iſt von den· íííj· ele=
+F120-058v,08
+mentn̄ Vnd ſuͤ chen da die füchtín Dz Ertzíchs Die andern Element ẃbertreffet̄ mít der müſch
+F120-058v,09
+Lung VnD Dauō iſt kalt Vnd trucken alſo ſallíchs Complexíon kalt vnd trucken Vnd gelíchet ſich
+Der erdn̄ vnd iſt glich dem wíntter Die zaichn̄ der Complexío ſínd alſo Er iſt allzýtt truríg vnd hüpſcher díngen vnd
+ſchwartzfarwe als das ha͗ r vnd ver=
+F120-058v,10
+doͤ wet boͤ s eſſen vnd iſt nydíg vnd vngetreẃ boͤ s Lugenhafft vnd ſtaͤttes muͦ tz in allen ſín=
+F120-058v,11
+en ſachen Vnd haut aínē vngeord͗nettn̄ luft zuͦ der mýnne Vnd iſt allweg gern mýníg Vnd thuͦ t die
+ouge zuͦ als aín has ſo er die luͤ tt an ſechen ſol Er iſt for=
+F120-058v,12
+chtſam Vnd haut doch ẃberdíng lieb vn̄ wercket vnd haut aín boͤ ß gedaͤchtnüſz Vnd haut herttes
+flaíſch vnD trinckt uíl vnd yſſet Lützel wan̄ er mag nit doͤ wē Von Der keltín ſiner natur vnd In der truck=
+F120-058v,13
+ný· er weníg begert dˢ mýnne Wan̄ er iſt kalt vnd mag ouch Lützel von der trü=
+F120-058v,14
+ckný wegn̄ Wan̄ der trucken ſa͗ m mag ſích weníg ſchaíden Itm̄ nuͦ n merck aín Lere ob ſo aín getaner
+woͤ lt Die frown̄ troͤ yffn̄ wol mít Der mynne a͗ n groſſen geluſt So ſol er eſſen vnd nuͤ ſſen Die füchtí vnD mít uíl würtzn̄ ſín
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+20
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+gemacht vnd guͦ ttn̄ wín Dar
+F120-058v,15
+zu tríncken Vnd den̄ von Der hitze zuͦ Der mýnn gemeret Díe natürlich hytz zuͦ der würtz̄ vnd Dauō
+werdent ſy gitzig Der mýnne vnd vō Der füchtín Des fücht Daz houpt an ſich ze mítt③ wurdn̄ Den̄ ſich Die krafft Dz
+ſa͗ men ſchaídn̄ ſechſfaͤltíg Da=
+F120-058v,16
+vo͗n ſich die aringí mit mínſt ſchaide ODˢ zwíret̄ alſo mag er die frown̄ troͤ ff③ Ditz ſind die zaich̄ der
+Melanco=
+F120-058v,17
+líca der Complexíō itm̄ nuͦ n íſt zu ſech̄ was ſy Die Complexiō Colera Der Colera íſt beſchaidenlich
+fücht vnd iſt gemüſt vnd wan̄ das zuſamē wírt gelegt Von den· íííj· Elementn̄ d[…] Doch Das ſíne ẃberherſchet am andern
+Element③ vn̄ füchtín ander müſchlung vnd iſt gehaí=
+F120-058v,18
+ſſen Colera· Complexíō Wan̄ ſy iſt haíß vnd trucken vnD iſt glích dem ſom̄eˢ aber die zaíchn̄ Damit
+ſy erkennet wírt ob Du ſícheſt ettlích menſchn̄ blaích als aín aͤſchen Das bezaíchnet díe trückný Díe hýtz ẃvˢer die füchtín
+vˢzeret Er trinckt uaſt me Den̄ er ýſſet Er iſt dancknem vnd íſt mit vleýß vnD ſín antlütz iſt mager vnd zyrnet bald vnd
+ga͗ t Der Zorn von Im bald vnd belíbt nít by Im vnd iſt ſtoltz vnnd kuͤ ne vnd ſchnell mit alln̄ ſínē ſachn̄ vnd ſichtig an der
+erd a͗ ne forcht vnd ha͗ t ſchwartz ha͗ r vnd hert vnd groſſín baín vnd Libes vnd die audrē vnd die müſz=
+F120-058v,19
+bra͗ ttn̄ ſínd hert vff den armē vnd ſol ſín beweglích ſchnell Vnd er íſt gíttíg Vnd gytt gern Er entricht
+wan̄ odˢ wa͗ hín oder͗ welcheˢ zýtt/ er iſt nít treg wan̄ die hytz zwínget alle lider Er gýt o͗ch mer Dan̄ er begert der mynne
+uíl vnd mag weníg Dz machtes. ij· odˢ. ííj· Wan̄ Der trochn̄ ſa͗ m iſt kom vō Im ze=
+F120-058v,20
+ſchaídn̄ wan̄ er haiß iſt· ſo ſta͗ t Im ſín glid díck vnd wirt erwegt vnd alle. Die nacht ſchlangt Im die
+audrē na͗ ch Der mýnne Vnd will er díck mýnnē In Der nacht ſo ſol er ſich dz nachtes flíßē füchter koſt geſottn̄ mít aínē
+frýſchn̄ brunnē Itm̄ als ich vorhín ha͗ n geſagt wer wol· macht vnd ſchaidt díe widerwertígn̄ Die Im widerwaͤrtíg ſínd Dauō
+ſo merck Der Comꝑlexío wz ſy flegmatíca Díe CompLexiō iſt nütz dan̄ aín genüſt Das zuſamē wírt gelaýt Von Den· íííj·
+elementn̄ oder vß den· íííj· füchtí=
+F120-059r,01
+nē na͗ ch der nat⑫ Dˢ element③ alſo das die füchtín Dz waſſers ẃberherſchet alles füch=
+F120-059r,02
+tín· ſo íſt es flegma· Vnd iſt vō dem waſſ=
+F120-059r,03
+er vnd glíchet ſich dem herbſt vnd da=
+F120-059r,04
+uō iſt gehaíſſen kalt vnd fücht als Die farwē ſínd von nat⑫ aber Die Zaíchn̄ ſínd Daby erkennet wírt
+ſo iſt er wiſe vnd ha͗ t klaíne baín zu Dem flaíſch Das er haut zu der groͤ ſſín Wan̄ er magelt der hýtz, vō nat⑫ íſt ſín antlütz
+faíſt vnd zýrnet nít bad Er iſt fortchtſam vnd nit froͤ lich vnd íſt fayſt vnd iſt von Der keltín bewunge=
+F120-059r,05
+lích Er íſſet uíl vnd trínckt weníg Vnd iſt traͤg In alln̄ ſinē ſachn̄ vnd iſt ſchwer vnd ha͗ t aín línDes
+ha͗ r vnd mag uíl arbait ha͗ n mít den frowē vnd begert Doch weníg Dz iſt von der kelte Die er ha͗ t als von Der füchtín. ſo
+haut er uíl ſa͗ men Den man haiſſet ſpína als es iſt, aber ain Lere by Denſelbn̄ ob ſy woͤ lln̄ uil Luftes ha͗ n zuͦ Der mýnne
+So trinck vaſt wín Vnd yſſe uaſt gewürtzte ſpýs als ꝑfeffer vnd zymeˢorlín Dz ſtercket̄ uaſt mit Ingeſíede Die nat⑫Lich
+hýtz vn̄ Den̄ dauō erweget̄ ſich Díe lider zu der mýnne vnd zu dem Luſt wírt komē Dz finden wir an den die trucken ſínd
+Die begeret̄ nie von Luſt der ẃt ſo ſy trochn̄ ſind Dan̄ zu den andnˢ zyttn̄ Wie doch ſy es nít vollendn̄ mügn̄ na͗ ch Dem
+ſaumen ć Nuͦ n Will ich ſagn̄ von dem auder Lauſſen AN Der hand ſol man Lauſſē an íj, auDrē· an aíner by dem domen̄
+für Die lungēſucht VnD by dem. mínſtē fíngˢ für Das ſchwern̄ Dz míltzeſz Vnd fornē an den klawē an den füßen ſol mā
+Lauſſen zu Der auder vm̄ vnryáne vnd vnruͤ wen Vnd wan̄ Die frow Ir zytt nít mag ha͗ n vn̄ vmb vnber hefftígín vndan an
+zechn̄ yet=
+F120-059r,06
+weDers fuͦ ß an Den mynſt③ zechn̄ ſol mā la͗ n an aínˢ auder vngeſünde Der audrē, Die ain haiſſet
+zealica Die audˢ medí=
+F120-059r,07
+ana Die Eatíca zeallíca hept ſích von dem hoꝑt ẃber die muß Die ſol mā Durchſchlachn̄ iſt Dz ſye
+aber ẃbel ge=
+F120-059r,08
+ſchLagn̄ wírt· ſo geſchwilt ſýe, wirt Die muß zerLoͤ ſchet Durch vngewarhaít· ſo br=
+F120-059r,09
+íngt ſy Den hangendn̄ toD medíana ga͗ t von Der Lungē vnd an mítten an dem arm mā ſol uō re͗ cht
+daran Lauſſē Eatíca ga͗ t von Dem míltz ẃber die waltenwachs Die Der behabet̄ Dz glích audrē ha͗ n ich vnd wirt ſy ẃbel
+getroffn̄ So mag ſý wbel geſchweln̄ vnD Dz ſich erhebent Die truͤ ſen vnd dz die fínger vnd die hend zuſamēzíechet̄ von
+Dem krampff Man Laut an der Eatíck für Dz geſch=
+F120-059r,10
+wer Der lebern vnd vmb dz fig vnd zu Dem magn̄ vnd für andre díng Den aLtn̄ Lüttn̄ Vnd den
+iungē ſol man nít glich Lauſſen vnd díe krefftín als Der menſch Lang ſíechtag vnd er begý=
+F120-059r,11
+nnet ſchmaln̄ vnD er nütz eſſen mag odˢ ob er Das ſtarck bíefer ha͗ t· Den ſol mā nit Lauſſen ín Der
+ſtarcken hýtz noch in Dem micheln froſt wan̄ ín der ebín vn̄ míttlín Dz er weder zu kalt noch zu haíſz ſy Das pluͦ t ſol
+man Lauſſen nach der wandLung Der farb, ga͗ t Dz ſchwartz bluͦ t vß Dz ſol mā lauſſē na͗ ch der wand=
+F120-059r,12
+Lung Der farwe vnd dz ſol mā lauſſen ga͗ n na͗ chdem vntz es dünn wírt iſt es waͤſſrig· ſo ſol mā es
+Lauſſē ga͗ n vntz es Dick wírt, mit míchLer gewarſaͤmý ſol mā Die Laͤßín bewarn Dz In die auder nütz geſchwellín iſt aber
+Das ſy geſch=
+F120-059r,13
+wellín ſo ſol mā ſy ſalbn̄ mit ol vn̄ mit eſſích zuſamengemüſchet in dem wínter ſol man Díe audrē
+baͤyē mít wa=
+F120-059r,14
+rmem waſſer vnd ſol mā Darüber leg③ Dýaquílon Ob die auDer geſchwíllet die Da͗ haiſſet medían͗a.
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+21
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+ſo ſol mā die blettˢ bethoníē mít brot vnd mít ſaltz vnd mit Roßoͤ l aín ꝑflaſtˢ machn̄ Vnd mít dem ꝑflaſtˢ ſol man Die
+audnˢ Medían͗a wermen vnd vˢbínden Ob Die auder die haiſſet Eatica vˢſchwíllet So ſol mā ſy baͤyen mít warmē waſſer
+da͗ ybſchn̄ In geſott̄ ſýen Vnd ſol man ſy ẃber bíndn̄ mít Dem ꝑflaſter Dz gemacht iſt von ſin gretzLín boͤ mē vnD vō
+uil Rottˢ myntzn̄ vnD vō hartz vnd wachs ć Wíe man das ꝑluͦ t Erkennē ſol Das Iſt die Erkennuḡ dz bluͦ tz Das Die artzt
+erkennē ſollent Die vnderſch=
+F120-059r,15
+aiDung dz bluͦ ttes Der artzt ſol ouch erkennē vnd ſchown̄ die vnkrafft des ſiechn̄ vnd die krafft Dz
+geſundn̄ Das ſchwartz bluͦ tt wachſet ín Dem menſchn̄ von den geſaltznē vnd vngeſottn̄ muͤ ß Vnd macht die müſelſucht
+Vnd wirt aín ſigˢ beſchowet̄ In Der gruͤ ne farwe wan̄ es komꝑt von der Lebern vnd von dem fíg Von der ſchwartzn̄ farwe
+So kompt aín ander bluͦ t Das iſt krutfarw Vnd komꝑt von Der ẃbrígn̄ koſtn̄ vnd genícht Der galln̄ vnd macht Den ſtechen
+vnd die hertín In Den gelenckn̄// von dem míltz So komꝑt Dz ꝑluͦ t Das glich iſt Dem ꝑur=
+F120-059r,16
+ꝑer Das iſt ꝑfellelfarw vnd ha͗ t In Im ſchwartz vnd díck bluͦ t vnd komꝑt von Im die zerLoͤ ſchuug der
+glider vnd o͗ch Der knodn̄ Das bluͦ t Das Da͗ glích iſt Deˢ würmē Dz komꝑt von Der ẃbrígē genucht Der flegma// Das
+ſchwartz vnd waͤſſer=
+F120-059r,17
+locht íſt Das Lauß aín wíl ſta͗ n itm̄ iſt es Den̄ grín vnd vndan gemuͤ ſchet mit Dˢ ſchwertzín So
+kompt es vō dz bíefers ẃbergenuͤ gte von dem Ríttn̄ dz bluͦ t Das Da waſſerocht íſt vnd ſtarck Dz macht Den menſchn̄
+híern wíettíg wan̄ Das pluͦ t bewegt In vnd macht In hírn=
+F120-059v,01
+wíettíg itm̄ nuͦ n ſol man o͗ch beſcho=
+F120-059v,02
+wē Die natur Dz menſchn̄ Das groß audrē haut vnd nütz uil ſchínet̄ vnd waͤch flaýſch ha͗ t Dem ſol
+mā lauſſen uíl wan̄ ẃber Darundˢ ſol mā Den kinden nit Lauſſen Die aber Lützel bluͦ tz ha͗ nd den ſol man nít Laußē// ob
+aíneˢ das bluͦ tz uíl haut vnd Im kaín ſechtag Dauō komꝑt So ſol man Inē la͗ n ſo ſy aller/ maíſt vˢduldn̄ mügn̄ Die· xvij· Ia͗ r
+alt ſínd Den ſol mā Lauſſen ob ſy Lauſſentz gewent ſínd Das bluͦ t ſol mā ſchowē woͤ lleˢ handfarw es ſy/ ob es wiß odˢ díck
+vnd ſo es ſích erhept In dem menſchn̄ ſo ſol man daſſelb bluͦ t lauſſē Man ſol ouch zu recht erkennē Die koſt Dˢ waſſ=
+F120-059v,03
+ern wan̄ dzſelb waſſeˢ iſt, notturfftig zu allen geſichtn̄ Von den boſen flecke Dˢ hut WIlt Du wiſſen
+von den boſen· flecken der hut So ſolt Du· wiſſen Das die wíſſē ma͗ ſen ſind von Der flegma Die ſchwartzn̄ von me=
+F120-059v,04
+lancolica Die zwo ma͗ ſen ſínd mülich zu wendn̄ Die rot iſt von dem ẃb=
+F120-059v,05
+rign̄ bluͦ t vnd von der Colera Das iſt der haíſſen materíen die iſt guͦ t zu bíeſſē Wa͗ Du Die ma͗ nſen
+bíeſſen woͤ llíſt, ſo ſtípff mit aínˢ naudel Darín. gýtt ſy bluͦ t, ſo ným Dich ir an zu bíeſſen. gýt ſy aber nit bluͦ t ſo macht
+Du ſy kom gebíeſſen als díſe vſſetzígckaít diſer mauſen welliſt Du Ir helffen ſo ſolt du dz erſtn̄ bluͦ t vß Ir lauſſen Vnd die
+Inwendíge fülín haílen Darna͗ ch ſol man In baden vnd mít aíneˢ ríndenſalb ſol mā In ſalben· Vnd doch mit trochnē díngē
+warmes bluͦ t hylffet o͗ch an Díe mauſen geſtríchen itm̄ für alle ma͗ ſen hilffet die díng. Ným murꝑfeffeˢ Dubenkroͤ ꝑff wer
+damít bad=
+F120-059v,06
+et oder ſích damít baͤýet wer ſín uaſt mit tíllen oder fenchelſafft tríncket der wírt geraíníget von alln̄
+ma͗ ſen vnd grínden Vnd ſchadn̄ der hut Von der ma͗ ſen vnd flecken Vnd hailt von der vſſetzigkaít Gutta Iſocra aín ma͗ nß
+iſt vnder dem antlütz Die iſt uol klaíneˢ aýſzlín díe ſínd Línd die komꝑt von vˢklytē bluͦ t Vnd von der Colera zwíſchṅ Der
+hutt vnd dem flaíſch Vnd raíne vnd waͤſche vnd züch Dz erſten Das bluͦ t vß als von mupfeffeˢ geſchribn̄ ſta͗ t Darna͗ ch nym
+klett③wurtz̄ oder Latích getemꝑírt mít eſſích geſott③ vnd beſtíchs uaſt wa͗ díe ma͗ nſen ſyet̄ vnd kratz es uaſt Damít Vnd
+bínd es darübeˢ Itm̄ Darzuͦ iſt guͦ t wegríchwurtzn̄ mítt eſſich geſottn̄ vnd mít ſaltz Vnd ſíche· Das Durch aín tuͦ ch vnd
+beribe die flecke Damít itm̄ ꝑffarren bluͦ t Damít an die ma͗ nſen geſtríchn̄ Dz macht Dz antlütz wíß Deſſglích ýbſchn̄ ſafft
+Daran geſtrích̄ macht ouch wíß ć HIe wíll ich Vnnderwíſen vnd Leren von dem gewürtz was es Innhalt vnnd wa͗ r für man
+es nützn̄ ſol ć Galgen Galgen Iſt trucken von nat⑫ Der In fruͤ yſſet Dˢ fírber ím Das houꝑt vn̄ vˢtrybt Dem geſchmack dz
+mundes vnd raíníget Das ho͗pt vnd Das bluͦ t Der In In Dem munD haut Der míndret das· boͤ s bluͦ t vnd beheꝑt das Luttˢ
+Vnnd rín=
+F120-059v,07
+gert die bruſt vnd meret Die mýnne Der In fruͤ ýſſet dem gýt es hýtz vnd ſtercket Das hertz Galgn̄
+mít wín ge=
+F120-059v,08
+truncken vˢtribt den Ríttn̄ mít gewalt ć ymber ymbeˢ iſt warm Vnd fücht Der In fruͤ yſſet es raíníget
+die bruſt vnd vˢtribt Den ſtechn̄ vnd den rotz wer In fruͤ ýſſt ſo vˢtribt er díe ſerý von dem hertzen vnd meret Dem magen
+hýtz vnd doͤ wet Dz vngedoͤ wt eſſen gewaltígclích Muſtartnuſz Muſtatnuſz iſt warm Vnd fücht Vnnd vˢtrybt Die mýnne·
+fruͤ genoſſen vnd lüchtret Die bruſt vnd hailt Dz hertz vnd Den lib Muſtart mit ſaltz geſtoßē vertríbt Dz vˢporgen aýtter
+Negelín NEgelín Sínd warm vnd trucken Sy raí=
+F120-059v,09
+níget Das ho͗ꝑt vnd vˢtríbn̄ Den em=
+F120-059v,10
+ꝑfangnē geſchmack Dz ho͗ꝑtz vnd truck=
+F120-059v,11
+net Das fücht vnd meret o͗ch díe mýnne zymeˢoͤ rLín Zymerroͤ rLín ſind warm vnd trucken vnd
+raíníget Dz hirn Vnd Lüchtret den ſch=
+F120-059v,12
+waͤrn muͦ t vnd ſtercket In vnd machet die zungen lícht vnd raíníget Den Rotz von Den libe ć ꝑfeffeˢ
+pfeffeˢ iſt warm vnd trucken vnd gýt guͦ t hytz vnd vˢtríbt den geſchmack Dz munds Vnnd vˢtribt den Rýttn̄ Von dem
+hertzn̄ ć Enýß ENíß iſt fücht Vnd kalt vnd Lüttret die geſícht Der ín yſſet dˢ frürbet Das ho͗pt vnd gýt o͗ch mílch Den
+ſoͤ igenden frown̄ ć Lorber Lorber ſind warm vnd fücht wer ſy ſtoſſet vnd In tranck müſchet mít ſaltz vnD es fruͤ tríncket
+Dz vˢtribt den Rítten vnd Der ſy ſtoſſet vnd das gewand mít waͤſchet Dz vˢtribt Lüs vnd floͤ ch vnd iſt geſunD Dem hertzn̄
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+22
+
+F120: Ulmer Wundarznei
+
+Diplomatischer Lesetext
+
+Saffran Saffran iſt fücht vnd geſund zu alleˢ zýtt Vnd gýt guͦ t farwe zu eſſen Vnd Lindret die ꝑruſt Vnd meret das guͦ t
+bluͦ t Zýttwang Zyttwang iſt haíß vnd trucken wer ín yſſet Dem vˢtribt es Den alten ſíechtagn̄ vnnD vertribt Dz mundes
+geſchmack Vnd ver=
+F120-059v,13
+tribt Die mýnne vnd Doͤ wet Dz eſſen ín Dem buch vˢſtanden íſt vnd machet dē menſchn̄ geſund Dˢ
+ín nuͤ chter yſſet ć Raͤtích Retích iſt warm vnd fücht Dˢ In mít ſaltz yſſet Dz bríng hínder ſích Díe eſſen Díe vˢfalln̄ ſínd ín
+dem magē vn̄ raínígt Díe füchtín In dem hertzn̄ vn̄ tríbt Die vngehoͤ rd von Den oren Senff Senff iſt warm vnd fücht vnd
+ſterckt Das houpt vnd der ín býnt mít wín vff Dz houpt Dz vˢtríbt den ſchmertzn̄ Dz houptz· Vnd macht wol ſchlauff③
+wer In yſſet· Rýſet den harnſtaín vnd lüchtret Den ſín ć Louch Louch iſt fücht der ín yſſet vnd ſch=
+F120-059v,14
+níDet ín wín, Dz vˢtribt alle vnraínígkaít von Dem hertzn̄ vnD Der ín grín yſſet ſo raíníget er das
+ho͗pt vnd ín ſchnídet ín eſſich ſo raíníget er Die ſchnuder vnd rotz von dem ho͗ꝑt ć knoblouch Knoblouch iſt fücht vnd
+warm Der ín ýſſet ſo vˢtribt er den Rotz vnDˢ der ꝑruſt vnd trucket, Die füchtín vnd macht eſſen Er ſchadt aber den
+ougen vnD vˢtribt alle ſtanck vnd fulung dz munds vnd raíníget wider díe geſch=
+F120-059v,15
+wolnē zen vnd laut kaín boͤ ſen geſchmak zuͦ dír komē ć zwibel Zwibel iſt fücht vnd haíſz Dˢ ín dz mor=
+
+Referenzkorpus Frühneuhochdeutsch 1.0.1 (https://linguistics.rub.de/ref/)
+
+23
+
+
