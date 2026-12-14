@@ -1,0 +1,468 @@
+{
+  "author_tests_pass": true,
+  "audit": {
+    "ligature": {
+      "pass": false,
+      "expected_n": 1,
+      "expected_pos0": 0,
+      "actual_triples": [],
+      "actual_slots": [
+        [
+          "word",
+          "aa"
+        ],
+        [
+          "barrier",
+          [
+            "brace"
+          ]
+        ],
+        [
+          "word",
+          "cc"
+        ]
+      ]
+    },
+    "unreadable": {
+      "pass": true,
+      "expected_n": 1,
+      "expected_pos0": 3,
+      "actual_triples": [
+        [
+          3,
+          "cc",
+          "dd",
+          "ee"
+        ]
+      ],
+      "actual_slots": [
+        [
+          "word",
+          "aa"
+        ],
+        [
+          "word",
+          "bb"
+        ],
+        [
+          "barrier",
+          [
+            "question"
+          ]
+        ],
+        [
+          "word",
+          "cc"
+        ],
+        [
+          "word",
+          "dd"
+        ],
+        [
+          "word",
+          "ee"
+        ]
+      ]
+    },
+    "alternative": {
+      "pass": true,
+      "expected_n": 1,
+      "expected_pos0": 2,
+      "actual_triples": [
+        [
+          2,
+          "cc",
+          "dd",
+          "ee"
+        ]
+      ],
+      "actual_slots": [
+        [
+          "word",
+          "aa"
+        ],
+        [
+          "barrier",
+          [
+            "bracket"
+          ]
+        ],
+        [
+          "word",
+          "cc"
+        ],
+        [
+          "word",
+          "dd"
+        ],
+        [
+          "word",
+          "ee"
+        ]
+      ]
+    },
+    "comma": {
+      "pass": false,
+      "expected_n": 1,
+      "expected_pos0": 2,
+      "actual_triples": [
+        [
+          3,
+          "cc",
+          "dd",
+          "ee"
+        ]
+      ],
+      "actual_slots": [
+        [
+          "word",
+          "aa"
+        ],
+        [
+          "word",
+          "bb"
+        ],
+        [
+          "barrier",
+          [
+            "comma"
+          ]
+        ],
+        [
+          "word",
+          "cc"
+        ],
+        [
+          "word",
+          "dd"
+        ],
+        [
+          "word",
+          "ee"
+        ]
+      ]
+    },
+    "drawing": {
+      "pass": false,
+      "expected_n": 1,
+      "expected_pos0": 2,
+      "actual_triples": [
+        [
+          0,
+          "aa",
+          "bb",
+          "cc"
+        ],
+        [
+          1,
+          "bb",
+          "cc",
+          "dd"
+        ],
+        [
+          2,
+          "cc",
+          "dd",
+          "ee"
+        ]
+      ],
+      "actual_slots": [
+        [
+          "word",
+          "aa"
+        ],
+        [
+          "word",
+          "bb"
+        ],
+        [
+          "word",
+          "cc"
+        ],
+        [
+          "word",
+          "dd"
+        ],
+        [
+          "word",
+          "ee"
+        ]
+      ]
+    },
+    "drawing_uneven": {
+      "pass": false,
+      "expected_n": 1,
+      "expected_pos0": 2,
+      "actual_triples": [
+        [
+          0,
+          "aa",
+          "bb",
+          "cc"
+        ],
+        [
+          1,
+          "bb",
+          "cc",
+          "dd"
+        ],
+        [
+          2,
+          "cc",
+          "dd",
+          "ee"
+        ]
+      ],
+      "actual_slots": [
+        [
+          "word",
+          "aa"
+        ],
+        [
+          "word",
+          "bb"
+        ],
+        [
+          "word",
+          "cc"
+        ],
+        [
+          "word",
+          "dd"
+        ],
+        [
+          "word",
+          "ee"
+        ]
+      ]
+    },
+    "comment": {
+      "pass": true,
+      "expected_n": 1,
+      "expected_pos0": 0,
+      "actual_triples": [
+        [
+          0,
+          "aa",
+          "bb",
+          "cc"
+        ]
+      ],
+      "actual_slots": [
+        [
+          "word",
+          "aa"
+        ],
+        [
+          "word",
+          "bb"
+        ],
+        [
+          "word",
+          "cc"
+        ]
+      ]
+    },
+    "label_other_locator": {
+      "pass": false,
+      "expected_n": 0,
+      "expected_pos0": null,
+      "actual_triples": [
+        [
+          0,
+          "aa",
+          "bb",
+          "cc"
+        ]
+      ],
+      "actual_slots": [
+        [
+          "word",
+          "aa"
+        ],
+        [
+          "word",
+          "bb"
+        ],
+        [
+          "word",
+          "cc"
+        ]
+      ]
+    },
+    "circle": {
+      "pass": false,
+      "expected_n": 0,
+      "expected_pos0": null,
+      "actual_triples": [
+        [
+          0,
+          "aa",
+          "bb",
+          "cc"
+        ]
+      ],
+      "actual_slots": [
+        [
+          "word",
+          "aa"
+        ],
+        [
+          "word",
+          "bb"
+        ],
+        [
+          "word",
+          "cc"
+        ]
+      ]
+    },
+    "radius": {
+      "pass": false,
+      "expected_n": 0,
+      "expected_pos0": null,
+      "actual_triples": [
+        [
+          0,
+          "aa",
+          "bb",
+          "cc"
+        ]
+      ],
+      "actual_slots": [
+        [
+          "word",
+          "aa"
+        ],
+        [
+          "word",
+          "bb"
+        ],
+        [
+          "word",
+          "cc"
+        ]
+      ]
+    },
+    "first_last_unknown": {
+      "pass": true,
+      "expected_n": 1,
+      "expected_pos0": 1,
+      "actual_triples": [
+        [
+          1,
+          "aa",
+          "bb",
+          "cc"
+        ]
+      ],
+      "actual_slots": [
+        [
+          "barrier",
+          [
+            "question"
+          ]
+        ],
+        [
+          "word",
+          "aa"
+        ],
+        [
+          "word",
+          "bb"
+        ],
+        [
+          "word",
+          "cc"
+        ],
+        [
+          "barrier",
+          [
+            "question"
+          ]
+        ]
+      ]
+    },
+    "nonexistent": {
+      "pass": false,
+      "expected_n": 0,
+      "expected_pos0": null,
+      "actual_triples": [
+        [
+          0,
+          "aa",
+          "bb",
+          "cc"
+        ]
+      ],
+      "actual_slots": [
+        [
+          "word",
+          "aa"
+        ],
+        [
+          "word",
+          "bb"
+        ],
+        [
+          "word",
+          "cc"
+        ]
+      ]
+    },
+    "high_ascii_word": {
+      "pass": false,
+      "expected_n": 0,
+      "expected_pos0": null,
+      "actual_triples": [
+        [
+          0,
+          "aa",
+          "bb",
+          "cc"
+        ]
+      ],
+      "actual_slots": [
+        [
+          "word",
+          "aa"
+        ],
+        [
+          "word",
+          "bb"
+        ],
+        [
+          "word",
+          "cc"
+        ]
+      ]
+    },
+    "high_ascii_slot": {
+      "pass": false,
+      "expected_n": 0,
+      "expected_pos0": null,
+      "actual_triples": [
+        [
+          0,
+          "aa",
+          "bb",
+          "cc"
+        ]
+      ],
+      "actual_slots": [
+        [
+          "word",
+          "aa"
+        ],
+        [
+          "word",
+          "bb"
+        ],
+        [
+          "word",
+          "cc"
+        ]
+      ]
+    }
+  }
+}
