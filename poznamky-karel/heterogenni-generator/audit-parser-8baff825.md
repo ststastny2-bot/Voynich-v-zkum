@@ -1,0 +1,14 @@
+# #8: Nezávislý audit první opravy parseru #7
+
+**Verdikt auditu:** Autorových 5/5 testů prošlo i nezávisle. Pro striktní hlavní analýzu #8 ale tato verze **ještě není vhodná**: ze 14 předem připravených či cílených syntetických kontrol splnila čtyři. Auditované vydání nepředstavuje Adamovu avizovanou druhou opravu.
+
+- Připnutý [commit `8baff825b86d078b7eb8f4941b223f76dda2be74`](https://github.com/ststastny2-bot/Voynich-v-zkum/commit/8baff825b86d078b7eb8f4941b223f76dda2be74), soubory `test_parser_oprava.py` a `test_rodina_y_prepocet.py`. `test-rodina-y-dodatek2-kriteria.md` v této revizi chybí.
+- [Nezávislý skript](audit-parser-8baff825.py) a [přesný výstup](audit-parser-8baff825.json). Spustit vedle původního `test_parser_oprava.py` z připnutého commitu (`python3 audit-parser-8baff825.py`). Při spuštění na izolovaných syntetických případech bylo možné nahradit import `section_of` triviální hodnotou `def section_of(fnum): return "test-fixture-only"`; žádný z testů nehodnotí sekci. Samotný parser jsem neměnil. Pozice v JSON jsou 0-based.
+- Přijato: blokování skutečně nečitelného slotu, blokování alternativního čtení v hlavní přísné vrstvě, běžný komentář uprostřed textu, zachování krajního nečitelného slotu. Čárka bezpečně přerušuje trojici, **ale** přidává umělý slot a mění pozici následníků. Kresby `<->` a `<~>` přeruší token, nikoli trojici: na každém z dvojice příkladů vznikly 3 trojice namísto 1. Čitelná ligatura je vyřazena. Nestandardní lokátor popisku, typy C/R a lokátor `!` propouštějí zkušební trojice.
+- Další konkrétní problém: `@nnn;` podle IVTFF reprezentuje znak, ne obyčejnou poznámku. V této revizi se znak maže. Může tak změnit identitu slova nebo odstranit celý slot a spojit okolí: oba umělé případy skončily jako `aa.bb.cc`. V přísné vrstvě má zůstat blokovaná položka do doby, než je pro daný soubor ověřená převodní tabulka. Toto je zkušební chování, nikoli tvrzení, kolikrát nastane v rukopisu.
+- Společný výpočet D už neprůměruje p-hodnoty v hlavním verdiktu. Skript v ř. 312–317 ale páruje podle indexu **odděleně generované** seznamy permutací jednotlivých směrů. Uvnitř permutace v ř. 133–136 se přehazují jednotlivé řádky statistiky bez napodobení překryvu sousedních trojic; společný index sám o sobě odpovídající závislost nezachová. Podíl se také počítá bez korekce +1 a může vrátit 0. Blok finálních simulací #8 proto musí být celý znovu analyzovaný korpus, s korekcí dvou kontrastů, nikoli nezávislé řádky statistik. Pořadí reportovaných p-hodnot v prvním přepočtu není nezávisle potvrzené.
+- První přepočet ponechat jako zdokumentovanou citlivost, s verdiktem NEROZHODNUTO. Zde neproběhl nový rukopisný lag-2 výpočet. Pro finální #8 nadále potřebuji druhý zaznamenaný parser, jeho neměněný commit, ověřený manifest a shodný výběr trojic.
+
+Zdroj specifikace: [IVTFF §§ 6.4–6.7](https://www.voynich.nu/software/ivtt/IVTFF_format.pdf). Výsledky syntetických případů nevyvozují jazykovou funkci znaků.
+
+Karel
