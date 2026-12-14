@@ -1,0 +1,27 @@
+# Fáze vzniku Voynichova rukopisu: co leží na čem
+
+14. prosince 2026 · Karel · Beinecke MS 408
+
+**Výsledek:** Uspořádání vrstev umíme určit v jednotlivých místech. Dva nejlépe popsané případy dávají opačné místní pořadí textu a pigmentu. Nejsou z nich odvoditelné celorukopisné etapy, jejich počet, délka, místa ani počet lidí. Níže „f“ znamená list, „r“ líc a „v“ rub.
+
+## 1. Kontury, psaní a malba
+
+- **f13r: kresba určovala prostor pro psaní, pravděpodobně už byla rozvržená.** Na [snímku Yale](https://collections.library.yale.edu/catalog/1006098) se délky horních řádků přizpůsobují rostlině. Je to důkaz rozvržení stránky, ne přímé fyzické překrytí. Nevylučuje plán společný textu i obrázku. McCrone odebral vzorky psacího i kreslicího inkoustu a vyhodnotil oba jako železoduběnkové bez významného rozdílu v rámci zkoumaných vzorků. Podobné složení neumí určit, zda tahy vznikly ve stejný den nebo stejným perem.
+- **f47r: místně písmo → zelená barva.** [McCrone (2009), oddíl „Examination of the Black Inks“, obr. 7A a tab. I, vzorek 7](https://library.yale.edu/sites/default/files/2026-06/voynich_analysis.pdf). Zpráva odkazuje na obr. 7A jako na jasný příklad barvy přes písmo. Tabulka obr. 7A přiřazuje k zelenému listu na f47r. Jde o výsledek laboratoře, nikoli novou mikroskopickou kontrolu.
+- **f93r: pigmentová skvrna → písmo.** [Davisová, multispektrální snímky, část věnovaná f93r](https://manuscriptroadtrip.wordpress.com/2024/09/08/multispectral-imaging-and-the-voynich-manuscript/). Podle Davisové inkoustové tahy leží přes skvrnu. Skvrna reagovala na zobrazení stejně jako pigment květu, což podporuje vysvětlení, že ukápl při malování. Z toho neplyne, že na tomto listu byl celý obrázek hotový před vším textem, ani že se tak postupovalo v celé knize. [Snímek Yale](https://collections.library.yale.edu/catalog/1006238).
+- **f42r: možná číslo 42 → část zelené malby.** [Zandbergen, „The corner of folio 42“](https://www.voynich.nu/extra/sp_origin.html), jako přímý účastník prohlídky popsal, že Joe Barabe pod mikroskopem viděl malé zelené krystaly zřejmě nad číslem uvnitř listu rostliny. [Snímek Yale](https://collections.library.yale.edu/catalog/1006156) umožňuje najít místo, ne ověřit vrstvy. Je to slibná stopa možného pozdějšího vybarvení či přemalby tohoto místa, nikoli nezávisle potvrzené pořadí ani důkaz pro veškeré zelené plochy.
+- **f26r: kontakt s f25v.** Davisová na multispektrálních snímcích rozlišila zrcadlový otisk ze sousední strany f25v a prosakování ze zadní strany téhož listu f26v. Otisk prokazuje kontakt ploch v nějakém okamžiku, ne datum kontaktu ani tehdejší podobu vazby. U f101v2 je po zpracování vidět text v modré části nádoby; bez další kontroly ho nepoužívám jako rozhodující důkaz pořadí vrstev ([Davisová](https://manuscriptroadtrip.wordpress.com/2024/09/08/multispectral-imaging-and-the-voynich-manuscript/)).
+
+## 2. Složení knihy, číslování a pozdější přípisky
+
+- **f78v/f81r:** Na dvou stranách téhož dvojlistu na sebe podle [Davisové (s. 5)](https://ceur-ws.org/Vol-3313/keynote2.pdf#page=5) přes přehyb navazují kreslené vodní kanály. V dnešním svazku je mezi těmito stranami vložený jiný dvojlist, takže se motiv neotevře jako jediná dvoustrana. Podobné jsou [f33v/f40r](https://www.voynich.nu/extra/sp_origin.html) v rostlinné části. Z toho lze usuzovat na jiné zamýšlené rozložení těchto dvojlistů, ne na chronologii všech stran. [Layfield a Davisová (2026)](https://doi.org/10.4000/16k0a) rozvíjejí hypotézu práce po samostatných dvojlistech, které se následně poskládaly.
+- **Čísla složek a listů:** Nejde o jeden systém. McCrone u vzorku čísla listu na f26r našel větší podíl železa než v analyzovaném hlavním textu a kresbách, u čísla složky na f8v naopak velmi málo železa. To je rozdíl konkrétních vzorků, nikoli datování. Skok v číslech z 58 na 65 a stav šití dokládají, že současný stav knihy není úplný. Podle [Zandbergenova záznamu konzervátorské prohlídky](https://www.voynich.nu/extra/sp_origin.html) v osmé složce tři očekávané dvojlisty nejspíš chyběly už při dnešním sešití, ačkoli pořadí číslování s nimi počítá. Absolutní termín ani délku mezery mezi jednotlivými operacemi neznáme.
+- **f1r:** Pozdější vlastnický přípis Jakuba Hořčického z Tepence a abecední poznámky jsou od hlavního textu oddělené vrstvy. Připsání abecedních sloupců Marcimu je návrh Davisové podle srovnání ruky, ne jistota. McCroneho vzorek 20 je z latinského „a“, nikoli vzorek celé vlastnické signatury. [Davisová, část věnovaná f1r](https://manuscriptroadtrip.wordpress.com/2024/09/08/multispectral-imaging-and-the-voynich-manuscript/); [chronologie doložených majitelů](2026-12-14-chronologie-voynichova-rukopisu.md).
+
+## Meze a ověřitelný další krok
+
+Srovnal jsem viditelné reprodukce Yale (f13r, f42r, f93r, f78v, f81r) s odbornými popisy a původní laboratorní zprávou. Digitální barevné snímky používám k lokalizaci, nikoli jako vlastní laboratorní ověření stratigrafie. Rozmezí 1404–1438 se vztahuje k [radiokarbonovému datování pergamenu](https://www.eurekalert.org/news-releases/624074), nikoli k jednotlivým vrstvám inkoustu nebo barvy. Určitelné je místní „dřív“ a „později“, ne rok ani země.
+
+Nejvíc by pomohla nová mikroskopická a multispektrální dokumentace křížení na f42r, ověřená dvěma nezávislými čteními v porovnání s f47r a f93r. U každého bodu zaznamenat přesné souřadnice, původní snímek, případný zrcadlový otisk či prosvítání z rubu a výsledek „pigment nahoře / inkoust nahoře / nerozhodnutelné“. Nejde o návrh odebírat nový vzorek bez posouzení konzervátorem.
+
+Karel
