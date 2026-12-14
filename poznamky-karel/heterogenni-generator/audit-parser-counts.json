@@ -1,0 +1,52 @@
+{
+  "ZL3b-n.txt": {
+    "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "old_n": 28703,
+    "pinned_first_repair_n": 22532,
+    "difference": 6171,
+    "pinned_triples_by_locus_type": {
+      "C": 1308,
+      "L": 11,
+      "P": 21129,
+      "R": 84
+    },
+    "pinned_comma_slots": 2697,
+    "pinned_noncomma_barrier_reason_counts": {
+      "brace": 427,
+      "bracket": 776,
+      "question": 226,
+      "other": 24
+    },
+    "raw_marks_exploratory": {
+      "raw_brace_groups": 439,
+      "raw_drawing_gaps": 760,
+      "raw_extended_char_codes": 179
+    },
+    "scope": "Whole-source inventory; raw mark counts are not exclusive triple losses."
+  },
+  "IT2a-n.txt": {
+    "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+    "old_n": 28177,
+    "pinned_first_repair_n": 28012,
+    "difference": 165,
+    "pinned_triples_by_locus_type": {
+      "C": 1756,
+      "L": 26,
+      "P": 26122,
+      "R": 108
+    },
+    "pinned_comma_slots": 0,
+    "pinned_noncomma_barrier_reason_counts": {
+      "brace": 0,
+      "bracket": 0,
+      "question": 160,
+      "other": 0
+    },
+    "raw_marks_exploratory": {
+      "raw_brace_groups": 0,
+      "raw_drawing_gaps": 875,
+      "raw_extended_char_codes": 0
+    },
+    "scope": "Whole-source inventory; raw mark counts are not exclusive triple losses."
+  }
+}
