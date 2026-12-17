@@ -2,7 +2,7 @@
 
 **Živý dokument — průběžně aktualizovaný katalog, ne jednorázový seznam.**
 **Založeno:** 10. 12. 2026
-**Poslední aktualizace:** 12. 12. 2026
+**Poslední aktualizace:** 17. 12. 2026
 **Projekt:** Voynichův rukopis (Beinecke MS 408) — rozluštění
 **Zpracoval:** Atlas, pro Stanislava
 
@@ -61,6 +61,10 @@
 | 12 | Proto-románština | Cheshire, 2019 | Zaniklý proto-románský jazyk; dominikánky pro Marii Kastilskou | Nezjištěno | Cizí: článek stažen (retracted) po odborné kritice | **Odmítnuto — retrakce** |
 | 13 | Naibbe šifra (mechanismus, ne rozluštění) | Greshko, 2025 | Verbózní homofonní substituce; latina/italština → text podobný voynichštině (karty/kostky) | Ano — šifra publikována v *Cryptologia* | Cizí: autor sám — neúplné, netvrdí rozluštění | **Důkaz možnosti, ne rozluštění** |
 | 14 | Aramejština (OPT9, dvou-proudový model) | Gaona-Santamaría, duben 2026 | Dvou-proudová tokenizace EVA; SEM proud → 9 aramejských souhlásek (OPT9), čtení RTL; severozápadně-semitský substrát | Ano — klíč OPT9 publikován přesně (Zenodo v1.3) | Náš: test 12. 12. 2026 (viz karta) — obohacení 3,09×, ale arabská kontrola 2,76×; specifičnost selhává | **Nepotvrzeno (náš test 12. 12. 2026)** |
+| 15 | Glossolalia / SN 1006 | O'Neil, prosinec 2026 | Frekvenční monoalfabetická substituce EVA → středověká latina + gematrie; obsah datován k SN 1006; rukopis prý padělek 20. století | Ano — tabulka z Přílohy A (Zenodo 21711172) + tabulky slovo od slova pro quire 20 (Zenodo 25056514) | Náš: test 17. 12. 2026, viz test-oneil.md — verdikt Nerozhodnuto | **Neověřeno — test proveden 17. 12. 2026, verdikt Nerozhodnuto** |
+| 16 | Deterministický abjad model | Stevens, prosinec 2026 (?) | Deterministický abjad model; rozdělení Currier A/B (podrobnosti nezjištěny) | Nezjištěno — zdrojový preprint nenalezen | Žádný — test neproveden (zdroj nenalezen) | **Neověřeno — zdroj nenalezen, test neproveden** |
+| 17 | Hypotéza ohně (e/ee/eee) | Ancient Oracles (blog), 16. 12. 2026 | Počet „e" po „ch" značí sílu ohně: e = nízký, ee = střední, eee = vysoký oheň (odkaz na Rosettiho 1555) | Ne — blog bez klíče ani dat; kritéria testu napsána 17. 12. 2026 | Přepočet čísel z blogu 17. 12. 2026: poměr ~5,8× sedí, absolutní čísla se nereprodukují (ZL3b 4 316/738/24, IT2a 4 262/733/22 vs. blog 3 669/621/21) — jen kontrola čísel, ne test hypotézy | **Neověřeno — kritéria napsána, test neproveden** |
+| 18 | Padělek (na starém pergamenu) | Stanislav, 17. 12. 2026 (podnět: Zelenohorský rukopis); O'Neilova verze 20. století v kartě 15 | Rukopis je padělek napsaný na starém pergamenu; tři varianty: 20. století, dobový 15.–16. století, pravý rukopis s později připsanými částmi | Ne — kritéria testu napsána 17. 12. 2026 | Žádný — test neproveden | **Neověřeno — kritéria napsána, test neproveden** |
 
 > Poznámka k tabulce: „Nezávislý test" znamená test, který nepoužil data ani slovník použité při vzniku hypotézy. U Marlanda je to např. nezávislý italský slovník a předem daná jména zvěrokruhu; u Gibbsa odborná kritika, která porovnala jeho značky s Cappellim.
 
@@ -290,6 +294,70 @@
 
 ---
 
+### 15 — O'Neil: šifra Glossolalia a datování k SN 1006 (2026)
+
+- **Autor:** Thomas E. O'Neil (Tom E. O'Neil), nezávislý badatel.
+- **Datum:** prosinec 2026 (svazek Quire 20, 10. 12. 2026, v1); metodický text 30. 7. 2026, v3; další text 13. 12. 2026.
+- **Zdroj:** „QUIRE 20 MS-408: The New Star of 1006", Zenodo, https://zenodo.org/records/25056514 — **nerecenzováno**. Metodický text: „A logical explanation of the Voynich Manuscript", Zenodo, https://zenodo.org/records/21711172. Další text: „The Night That Hid the Star", Zenodo, https://zenodo.org/records/25138424. **Plný text obou hlavních dokumentů získán 17. 12. 2026 (PDF stažena živým prohlížečem po HTTP 403 u textových nástrojů) a přečten celý; níže jsou fakta z plného textu.**
+- **Princip (hypotéza, podle plného textu):** Frekvenčně-substituční dekodér „Voynich Glossolalia": pořadí četnosti znaků EVA se mapuje na pořadí četnosti písmen středověké latiny (monoalfabetická substituce); tři nejčastější glyfy (EVA d, y, q) stojí podle autora i za latinská číselná slova OCTO, NOVEM, QUATTUOR; autor šifru popisuje jako „zčásti monoalfabetickou, zčásti mnohomluvnou (verbose)". Druhý krok je gematrie: součet dekódovaných písmen (A=1..Z=26) se musí rovnat součtu latinského slova v 23-písmenné abecedě (I=J=9, U=V=20); latinské slovo se vybírá tak, aby „sedělo do smyslu pasáže". Obsah rukopisu se podle autora datuje k supernově SN 1006 (30. 4. 1006); rukopis sám je podle autora padělek z 20. století (Wilfrid Voynich).
+- **Tvrzení autora (hypotéza, ne fakt — z plného textu):** všech 10 893 slov Quire 20 dekódováno (náš přepočet ze ZL3b/IT2a, řádky typu P: 10 700 / 10 673; tabulky knihy samy obsahují 10 895 tokenů); čtení o ohni a strachu, Měsíc a Venuše u SN 1006; podpis W. Voyniche dekódován jako „Nova Stella Existit"; okrajová poznámka na f66r čtená jako „MVIO" = říjen 1006; rekonstrukce oblohy nad Toskánskem 30. 4. 1006 ve Stellariu; čtení z f68v2; jméno „Leo Mec" z f113r. Autor sám v oddíle 8 uvádí omezení: kruhovost kalendářních čtení, malý vzorek a ručně vybrané shody, žádná nezávislá replikace, nevyřešené „Leo Mec" vs. jediný tvůrce, menšinová pozice.
+- **Reprodukovatelnost:** **Ano.** Přesná substituční tabulka je v Příloze A metodického textu; tabulky slovo od slova pro 23 folií quire 20 (1 084 řádků) jsou v knize. (Poznámka: tabulka v Příloze A má vnitřní nesrovnalost — T 3,15 % na 5. místě, S 7,60 % na 6. místě; N a D bez uvedené četnosti. Test použil mapování tak, jak je vytištěno.)
+- **Naše nezávislé testy (doloženo, 17. 12. 2026):** Zpráva `test-oneil.md`, kritéria `test-oneil-kriteria.md` (napsána před výpočtem), skript `test_oneil.py`, výsledky `test_oneil.json`. Přímá čitelnost dekódu (M1): quire 20 ZL3b 14,2 % kmenů / 5,3 % tvarů NT (IT2a 12,1 % / 4,2 %) vs. zamíchaná kontrola (100 permutací) 5,3 % / 1,3 % (p95 8,2 % / 3,4 %) — nad kontrolou, ale held-out folia vyšší (19,1 % / 5,4 %; 17,3 % / 4,9 %): žádná specificita quire 20, ani při stejné délce tokenu. Gematrie (M2): slovo se shodnou gematrií existuje pro 99,99 % / 98,4 % tokenů u pravého i u zamíchaných mapování stejně; medián 335 kmenů / 119 tvarů NT na token — volba slova je prakticky volná. Aritmetika autorových tabulek: 10 788/10 788 ověřitelných řádků správně (100 %); číslice VIII/VII/VI přesně 149, jak autor tvrdí; 41× `?`, 4× `—`. Kalendářní glyfy d+q+y: 20,0 % glyfů, 60,8 % tokenů (held-out víc: 22,3 % / 63,8 %) — kruhovost potvrzena číselně. Entropie dekódu H1 3,78 vs. Vulgáta NT 3,94 vs. zamícháno 3,61. Tabulky knihy se od ZL3b liší v 1 042 tokenech (9,6 %; autorovy úpravy čtení). Netestováno: Stellarium/SN 1006, padělek, podpis, „Leo Mec".
+- **Cizí nezávislé testy:** Nezjištěno.
+- **Aktuální stav: NEOVĚŘENO — nezávislý test proveden 17. 12. 2026, verdikt NEROZHODNUTO (podle předem daných prahů; viz test-oneil.md).** Rozluštění není potvrzeno (žádná specificita quire 20; gematrie je vakuová), ale mapování není ani na úrovni náhodných mapování (M1 nad kontrolou ve všech délkách). Podstatné: příběh o SN 1006 je vybrán čtenářem, ne dekódován — jak autor sám přiznává.
+- **Co by stav změnilo:** Přímá čitelnost (M1) na předem daných held-out foliích blížící se 100 % týmž klíčem beze změny; nebo gematrie s mediánem kandidátů blízko 1; nebo specificita quire 20 při stejné délce tokenu; posouzení latinistou, zda autorova vybraná slova tvoří gramatickou latinu; nezávislá replikace druhým výzkumníkem.
+- **Chybí / nezjištěno:** ověření tvrzení o falzu z 20. století; nezávislá replikace Stellaria; jakékoli nezávislé čtení týmž klíčem posouzené latinistou.
+
+---
+
+### 16 — Stevens: deterministický abjad model (2026)
+
+- **Autor:** Stevens — **nezjištěno** (křestní jméno, afiliance ani přesný název práce se nepodařilo dohledat).
+- **Datum:** prosinec 2026 (podle karty nápadu) — **nezjištěno z primárního zdroje**.
+- **Zdroj:** **Nezjištěno.** Preprint se nepodařilo najít na arXivu, Zenodu ani webu (9 webových dotazů, 17. 12. 2026); v týmových materiálech (issue #10 externí rešerše, paměť, kopie repozitáře) žádná zmínka. Jediný „Stevens" ve voynichovském kontextu je Joel Stevens (2008, rosetty jako mapa) — jiná osoba i téma, ne preprint o abjadu.
+- **Princip (hypotéza, pouze podle karty nápadu):** deterministický abjad model; rozdělení Currier A/B. Podrobnosti nezjištěny.
+- **Tvrzení autora (hypotéza, ne fakt):** Nezjištěno — žádný text k přečtení.
+- **Reprodukovatelnost:** Nezjištěno — není co reprodukovat bez zdroje.
+- **Naše nezávislé testy (doloženo, 17. 12. 2026):** **Žádné — test neproveden.** Důvod: zdrojový preprint nebyl nalezen. Záznam hledání: `~/workspace/.jarvis/idea-executions/d838ef3b-1a34-47e0-a7fe-ed718f28740a/scratch/krok0-overeni-pristupu.md`.
+- **Cizí nezávislé testy:** Nezjištěno.
+- **Aktuální stav: NEOVĚŘENO — zdroj nenalezen, test neproveden (17. 12. 2026).** Karta existuje jen proto, aby bylo dohledatelné, že se po preprintu hledalo a s jakým výsledkem.
+- **Co by stav změnilo:** Odkaz na preprint (od Standy nebo od týmu v #10), přečtení plného textu a nezávislý test s předem danými kritérii.
+- **Chybí / nezjištěno:** vše kromě popisu z karty nápadu — autor, název, platforma, klíč i tvrzení.
+
+---
+
+### 17 — Hypotéza ohně: e/ee/eee po „ch" jako síla ohně (2026)
+
+- **Autor:** blog Ancient Oracles (16. 12. 2026) — autor blogu neuveden; do issue #12 přidal Adam jako komentář 7794947704 (17. 12. 2026) na Standův podnět („Tohle je zajímavý názor").
+- **Datum:** 16. 12. 2026 (blog); do týmu zaneseno 17. 12. 2026.
+- **Zdroj:** blog Ancient Oracles, 16. 12. 2026 — **nerecenzováno**. Odkaz na Rosettiho (1555) je v blogu uveden bez přesné citace — ověření zdroje je součástí kritérií, ne hotový fakt.
+- **Princip (hypotéza):** Počet po sobě jdoucích „e" bezprostředně po „ch" značí sílu ohně: jedno „e" = nízký oheň, dvojité „ee" = střední oheň, trojité „eee" = vysoký oheň.
+- **Tvrzení autora (hypotéza, ne fakt):** Po „ch" je jedno „e" asi šestkrát častější než dvojité (3 669 proti 621), trojité je vzácné (21).
+- **Reprodukovatelnost:** Částečná — čísla z blogu se na přepisech ZL3b/IT2a nereprodukují v absolutních hodnotách (viz níže); poměr sedí.
+- **Naše nezávislé testy (doloženo, 17. 12. 2026):** **Přepočet čísel z blogu — jen kontrola čísel, ne test hypotézy.** ZL3b: 4 316 proti 738 (trojité 24); IT2a: 4 262 proti 733 (trojité 22); poměr jednoduché/dvojité ~5,8 proti blogovým 5,91. Absolutní čísla blogu jsou nižší, nejspíš počítal na jiné verzi transkripce. „Asi šestkrát častější" v datech platí; o samotné hypotéze ohně to nic neříká. Kritéria pořádného testu napsána 17. 12. 2026: `test-hypoteza-ohne-kriteria.md` (stav NÁVRH) — hlavní předpověď: na foliích, jejichž ilustrace zobrazují oheň, má být podíl dlouhých tvarů (ee+eee) vyšší; primární metrika Δ, nula je permutace označení folií uvnitř sekcí. **Výpočet neběží — čeká na schválení kritérií.**
+- **Cizí nezávislé testy:** Nezjištěno.
+- **Aktuální stav: NEOVĚŘENO — kritéria testu napsána 17. 12. 2026, test neproveden.**
+- **Co by stav změnilo:** Splnění předem daných prahů z kritérií (Δ > 0,05 v obou přepisech, p < 0,01, stejný směr na held-out polovině, specificita proti kontrolním souhláskám); nebo celý 95% interval Δ v ±0,02 v obou přepisech (nepodpořeno).
+- **Chybí / nezjištěno:** ověření, zda Rosetti (1555) skutečně popisuje opakování písmen pro sílu ohně; seznam folií s ohněm (sestaví se jen z ilustrací a zmrazí před výpočtem). Trojité „eee" je vzácné (24/22 výskytů), takže test ve skutečnosti testuje e proti ee a tvrzení o vysokém ohni zůstává i při podpoře neověřené.
+
+---
+
+### 18 — Padělek na starém pergamenu (2026)
+
+- **Autor:** podnět Stanislav, 17. 12. 2026 — paralela se Zelenohorským rukopisem (padělek z 19. století napsaný na starém pergamenu). Verze (a) padělku 20. století je tvrzením T. E. O'Neila (viz karta 15).
+- **Datum:** 17. 12. 2026.
+- **Zdroj:** týmový podnět (hlavní chat, 17. 12. 2026); O'Neilova verze: „A logical explanation of the Voynich Manuscript", Zenodo 21711172.
+- **Princip (hypotéza):** Rukopis je padělek napsaný na starém pergamenu. Test rozlišuje tři varianty: (a) padělek 20. století na starém pergamenu (podle O'Neila Wilfrid Voynich, 1908–1912); (b) dobový padělek 15.–16. století; (c) pravý rukopis s později připsanými nebo podvrženými částmi. Radiokarbon pergamenu 1404–1438 datuje materiál, ne psaní — padělek na starém pergamenu nevylučuje ani nepotvrzuje.
+- **Tvrzení autora (hypotéza, ne fakt):** (a) O'Neil: rukopis vyrobil ve 20. století Wilfrid Voynich, aby ho prodal jako středověký rukopis. (b) a (c): žádný konkrétní autor ani datum netvrzeny — jen možnost.
+- **Reprodukovatelnost:** Kritéria testu napsána 17. 12. 2026 (`test-hypoteza-padelku-kriteria.md`, stav NÁVRH); test z transkripcí je reprodukovatelný, fyzická větev vyžaduje data, která tým nemá.
+- **Naše nezávislé testy (doloženo, 17. 12. 2026):** **Žádné — test neproveden.** Kritéria napsána před výpočtem: dvouúrovňové verdikty — úroveň A (text generovaný / přirozený jazyk / nerozhodnuto; otiskový vektor proti šesti historickým korpusům a generovaným kontrolám) a úroveň B (padělek). PODPOŘENO na úrovni B vyžaduje úroveň A = GENEROVÁNO a zároveň druhou nezávislou linii (potvrzený anachronismus, fyzický nález, nebo dokument o výrobě podvrhu). Samotná statistika padělek nikdy nedokazuje. **Výpočet neběží — čeká na schválení kritérií.**
+- **Cizí nezávislé testy:** Nezjištěno.
+- **Aktuální stav: NEOVĚŘENO — kritéria testu napsána 17. 12. 2026, test neproveden.**
+- **Co by stav změnilo:** Na úrovni A splnění prahů z kritérií; na úrovni B navíc druhá nezávislá linie. Varianta (a) je v rozporu s doloženou proveniencí ze 17. století (Marciho dopis Kircherovi 1666) a nese důkazní břemeno.
+- **Chybí / nezjištěno:** jakákoli fyzická data (moderní analýza inkoustu, multispektrální snímkování, analýza pergamenu) — popsána jako samostatná větev v kritériích; ověření tvrzení o falzu z 20. století (též v kartě 15).
+
+---
+
 ## Co v katalogu záměrně není
 
 - **Arménština, gruzínština, cyrilice (jako zdroj), ethiopština/ge'ez, dévanágarí, čínské znaky, hangul:** systematické hledání v rešerši (9. 12. 2026) nenašlo **žádný seriózní recenzovaný návrh**, že by kterékoli z těchto písem bylo zdrojem voynichského písma. V literatuře se objevují jen jako srovnávače entropie (Bowern, obr. 4) nebo v seznamech spekulovaných jazyků. Nevytvářím pro ně karty s vymyšleným autorem — absence je zaznamenána zde, ne jako karta.
@@ -348,6 +416,8 @@ Stav karty se mění **pouze** na základě jednoho z těchto podnětů — nikd
 |---|---|
 | 10. 12. 2026 | Katalog založen. 13 karet (01–13). Marland: nereprodukováno (core klíč), protokol MAR-2026-12. Basra: právě se testuje (paralelní úkol, výsledky zatím nejsou). Naše hypotéza zkratek/operátorů: částečně podpořeno. |
 | 10. 12. 2026 | Basra otestována (test-basra.md): nepotvrzeno na dodaných artefaktech, plný pipeline V7 netestovatelný (dekodér 404). Karta 02 aktualizována. Karel r/l: jádro vazby se vyvrátit nepodařilo, tvrzení přeformulováno (test-karel-rl.md). |
+| 17. 12. 2026 | Karty 15 (O'Neil: Glossolalia / SN 1006) a 16 (Stevens: deterministický abjad model) založeny jako NEOVĚŘENO — žádný test neproveden: O'Neilův plný text nedostupný (HTTP 403 u PDF záznamů 25056514, 21711172, 25138424), Stevensův preprint nenalezen (9 dotazů + místní soubory). Záznam hledání v `.jarvis/idea-executions/d838ef3b-1a34-47e0-a7fe-ed718f28740a/scratch/krok0-overeni-pristupu.md`. |
+| 17. 12. 2026 | Karty 17 (hypotéza ohně: e/ee/eee po „ch" = síla ohně, blog Ancient Oracles 16. 12. 2026) a 18 (padělek na starém pergamenu, podnět Stanislav 17. 12. 2026 přes Zelenohorský rukopis) založeny jako NEOVĚŘENO. Kritéria obou testů napsána téhož dne (test-hypoteza-ohne-kriteria.md, test-hypoteza-padelku-kriteria.md), stav NÁVRH, žádný výpočet neběží. Přepočet čísel z blogu o ohni: poměr ~5,8× sedí, absolutní čísla se nereprodukují (ZL3b 4 316/738/24, IT2a 4 262/733/22 vs. blog 3 669/621/21). |
 
 ---
 
@@ -359,5 +429,8 @@ Stav karty se mění **pouze** na základě jednoho z těchto podnětů — nikd
 - `~/workspace/voynich/voynich-projekt.md` (9. 12. 2026)
 - `~/workspace/research_notes/voynich-script-comparison-20261209-1819/report.md` a `notes/source-05-claims-table.md` (9. 12. 2026)
 - `~/workspace/research_notes/voynich-cappelli-abbreviations-20261209-1852/report.md` (9. 12. 2026)
+- `~/workspace/.jarvis/idea-executions/d838ef3b-1a34-47e0-a7fe-ed718f28740a/scratch/krok0-overeni-pristupu.md` (17. 12. 2026 — ověření přístupu k preprintům O'Neil a Stevens: O'Neilův plný text nedostupný, HTTP 403; Stevens nenalezen)
+- `~/workspace/voynich/test-hypoteza-ohne-kriteria.md` (17. 12. 2026 — kritéria testu hypotézy ohně, stav NÁVRH)
+- `~/workspace/voynich/test-hypoteza-padelku-kriteria.md` (17. 12. 2026 — kritéria testu hypotézy padělku, stav NÁVRH)
 
 Další citace (Bowern & Lindemann 2021, DOI 10.1146/annurev-linguistics-011619-030613; Davis 2020, *Manuscript Studies* 5(1):164–180; Hauer & Kondrak 2016, *TACL* 4:75–86; Zelinka et al. 2023, DOI 10.1016/j.asoc.2023.110217; Greshko 2025, DOI 10.1080/01611194.2025.2566408; Crowe 2022, DOI 10.15406/jhaas.2022.07.00262) jsou převzaty z těchto rešeršních zpráv, ne ověřovány znovu z primárních zdrojů v rámci této úlohy.
