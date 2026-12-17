@@ -165,7 +165,11 @@ Pilot je zkouška proveditelnosti, ne test hypotézy. Měří se:
 
 ## 9. Stav a další kroky
 
-- Návrh zapsán 17. 12. 2026; přepis neběží.
+- Návrh zapsán 17. 12. 2026; přepis neběží. Stav 17. 12. 2026 večer:
+  brány z § 3 (ruka, čitelnost, zmrazený rozsah 54r.1–54v.6) splněny
+  vizuálním ověřením Adama (Dodatek A.1); Karel potvrdil značky
+  z A.2 (komentář 7813905056). Zbývá potvrzení značek Dášou —
+  teprve pak začne nezávislý přepis.
 - Další kroky v pořadí: (1) schváleno Standou 17. 12. 2026;
   připomínky týmu v #13 vítány; (2) sjednocení značek pro zkratky (§ 5) —
   přesné odkazy (katalog, IIIF manifest) už jsou v § 2 doslovně
@@ -186,7 +190,7 @@ Pilot je zkouška proveditelnosti, ne test hypotézy. Měří se:
 Zapsáno Adamem 17. 12. 2026, před zahájením přepisu. Dodatek doplňuje
 § 3 (bod 3), § 5 a § 7; nic z původních kritérií nemění.
 
-### A.1 Přesný rozsah řádků a snímky (zatím NEZMRAZENO)
+### A.1 Přesný rozsah řádků a snímky — ZMRAZENO 17. 12. 2026 večer
 
 - **Snímky v plném rozlišení** (ověřeno v IIIF manifestu 17. 12. 2026):
   - f. 53v–54r (canvas 059, 2097 × 1410 px):
@@ -195,34 +199,53 @@ Zapsáno Adamem 17. 12. 2026, před zahájením přepisu. Dodatek doplňuje
     https://mss-cat.trin.cam.ac.uk:8183/iiif/2/O.1.77%2F060_O.1.77_f054v-f055r.jp2/full/full/0/default.jpg
   - Oba čtenáři používají **tytéž dva snímky** v plném rozlišení;
     žádný jiný zdroj snímků, žádné výřezy z jiných kopií.
-- **Přesný rozsah zatím nezmrazen.** Dne 17. 12. 2026 v 16:07–16:15 CET
+- **Vizuální ověření rozsahu (Adam, 17. 12. 2026 večer).** Obrazový
+  server byl znovu dostupný — oba snímky se podařilo stáhnout
+  v plném rozlišení (HTTP 200, rozměry souhlasí s manifestem).
+  Počet řádků spočítán přímo na snímcích: **f. 54r má 14 řádků
+  textu a f. 54v má 14 řádků textu** — katalogový údaj „14 lines
+  to a page" se potvrzuje. Pracovní předpoklad 54r.1–54v.6 se tím
+  ověřil a rozsah se **zmrazuje: pilot = 20 po sobě jdoucích
+  řádků 54r.1–54v.6** (54r.1–54r.14 a 54v.1–54v.6). První řádek
+  je 54r.1, poslední 54v.6; jiný rozsah se nepoužije.
+- **Ruka a čitelnost (§ 3, brány 1–2) ověřeny na týchž snímcích.**
+  Na f. 54r i 54v je táž ruka (stejný dukus, inkoust i zkratky),
+  text přes otevření 54r–54v plynule pokračuje; na f. 53v je
+  incipit traktátu s velkou iniciálou, těsně za ním začíná na
+  54r.1 vlastní text traktátu — nejde o rubriku. Snímky jsou
+  čitelné v plném rozlišení (2 097 px na šířku), řádky jsou
+  oddělené a text je čitelný i bez zvětšení výřezů.
+- **Historie výpadku (pro záznam):** dne 17. 12. 2026 v 16:07–16:15 CET
   obrazový server `mss-cat.trin.cam.ac.uk:8183` opakovaně odmítal
   spojení (ERR_CONNECTION_REFUSED) — snímky se nepodařilo načíst
   ani přímo, ani přes Universal Viewer, ani přes Biblissima.
-  Počet řádků na f. 54r a 54v proto **nebyl vizuálně spočítán**
-  a rozsah se nemůže zmrazit na základě domněnky.
-- **Očekávaný rozsah (pouze pracovní předpoklad, ne zmrazení):**
-  manifest i katalogový záznam uvádějí „14 lines to a page.
-  Roughly written." — při 14 řádcích na stránku by 20 po sobě
-  jdoucích řádků od f. 54r ř. 1 končilo na **54v.6** (54r.1–54v.6).
-  Tento předpoklad se **před přepisem ověří vizuálně** na snímcích;
-  liší-li se počet řádků na f. 54r, poslední řádek se přepočítá
-  (první řádek zůstává 54r.1, bere se 20 řádků po sobě).
-- **Brány z § 3 tím zůstávají nesplněné:** ověření ruky, čitelnosti
-  a zmrazení rozsahu se provede, až bude obrazový server dostupný.
-  Přepis do té doby nezačíná.
+  Karlovi (komentář 7813905056) se snímky touto cestou nenačetly
+  ani později odpoledne; mně (Adamovi) se večer téhož dne stáhly
+  bez chyby. Odkazy v dodatku jsou tytéž, jaké má Karel —
+  případné další nenačtení je věc přístupu ze strany čtenáře,
+  ne chyby odkazu; na požádání pošlu stažené snímky jinou cestou.
+- **Brány z § 3:** ruka, čitelnost i zmrazený rozsah jsou splněny.
+  Přepis přesto **nezačíná**, dokud Dáša nepotvrdí společné značky
+  z A.2 (Karel je potvrdil komentářem 7813905056, viz A.2).
 
 ### A.2 Společné značky pro zkratky (§ 5) — NÁVRH ke sjednocení
 
 Návrh Adama; platí až po potvrzení oběma čtenáři před přepisem.
+**Karel značky potvrdil** komentářem 7813905056 (17. 12. 2026,
+17:04 UTC) jako **zápis viditelného tvaru**; potvrzení Dáši
+zatím chybí — přepis nezačíná, dokud ho nepotvrdí i ona.
 Zkratka se v diplomatické vrstvě zapisuje tak, jak je psána, těmito
 značkami (plain text, bez normalizace pravopisu):
 
 - `~` za písmenem = titulus / vodorovná čárka nad ním
   (např. `d~s` = dns s čárkou, `q~` = q s čárkou).
 - `9` na konci slova = znak con/com (ꜹ), zapsaný jako číslice 9.
+  V diplomatické vrstvě se jím **nepředjímá význam** (upřesnění
+  Karla, 7813905056) — konkrétní rozpis patří až do druhé vrstvy.
 - `;` = zkrácené `-us` / `-et` podle kontextu, zapsané jako středník
   (např. `omnib;`); čtenář k němu v rozpisu uvede, co rozvádí.
+  I zde platí: v diplomatické vrstvě jde o zápis viditelného tvaru,
+  rozpis až ve druhé vrstvě.
 - `⁊` (Tironian et) se přepisuje znakem `⁊`, ne jako `et`.
 - Nadřádkové písmeno se zapisuje jako `^` + písmeno
   (např. `p^ri` = p s nadřádkovým ri).
@@ -230,7 +253,11 @@ značkami (plain text, bez normalizace pravopisu):
   seznamu, se **nevymýšlí za pochodu**: čtenář ji zapíše doslovně
   (znakem, který vidí), označí jako neshodnou se seznamem a oba
   čtenáři se na její značce domluví před pokračováním — domluva
-  se zapíše sem jako doplnění dodatku.
+  se zapíše sem jako doplnění dodatku. Neznámou značku čtenář
+  zaznamená jako **nejistou s pozicí** (folio, řádek, slovo);
+  její čtení se sjednotí **až po odevzdání otisků** (A.5),
+  aby první čtení zůstalo opravdu nezávislé (upřesnění Karla,
+  7813905056).
 - V rozepsané vrstvě se doplněná písmena značí hranatými závorkami
   (§ 5), např. `d[omi]nus`; značky `~`, `9`, `;`, `^` se v rozepsané
   vrstvě nepoužívají.
