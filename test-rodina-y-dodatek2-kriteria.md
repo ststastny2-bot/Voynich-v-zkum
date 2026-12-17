@@ -285,3 +285,89 @@ M-vektoru) se po zjištění podpory nezavádí.
 - Dodatek č. 4 zapsán 17. 12. 2026 jako návrh; výpočet kontrastu
   čeká na Karlovu kontrolu tohoto dodatku a na společné zapsání
   záložní nulové procedury (simulace celých řádků) v #8.
+
+---
+
+# Dodatek č. 5 ke kritériím testu rodiny koncovek y — ověření shody klíčů, upřesnění klíče párování a uzamčení nulové procedury
+
+- Datum: 17. 12. 2026, před jakýmkoli výpočtem kontrastu.
+- Podnět: Karel, issue #8, komentář 7800781837 (17. 12. 2026,
+  09:01 UTC) — kontrola dodatku č. 4 a návrh nulové procedury
+  k uzamčení. Stav: UZAMČENO.
+- Navazuje na: dodatek č. 4 (podpora blokové permutace, kalibrace
+  kontrastu D, interval ekvivalence) a dodatek č. 3 (podmínky
+  (a)–(f) a MDE se nemění, pokud tento dodatek výslovně nestanoví
+  jinak).
+
+## 1. Shoda klíčů trojic po R4 — OVĚŘENO
+
+- Karlovo nezávisle spočítané SHA-256 se shoduje přesně
+  s Adamovými hashi z dodatku č. 4, bod 4:
+  - ZL3b, 20 557 trojic:
+    `1d903cfc1350e3a0189cacf60dcfee774d336e23bacdb99c4fcd160bf1ffc008`
+  - IT2a, 24 783 trojic:
+    `f3769c38241e52aee3a74923f45210da8d4cfd779f697ec52f222b366d2c9f03`
+- Čisté trojice a bariéry (R1–R4) jsou tím dohodnuté.
+  Podmínka z bodu 4 dodatku č. 4 (klíče se musí shodnout před
+  výpočtem) je splněna.
+
+## 2. Upřesnění klíče párování pro podporu blokové permutace
+
+- Zdrojový kód podpory je v repozitáři od commitu 66edde42:
+  `podpora_blokove_permutace.py`, výsledky
+  `podpora-blokove-permutace.json`.
+- Striktní seskupovací klíč, jak je implementován, je
+  **(M-vektor, skupina Currier L, sekce)**. Klíč trojic
+  `lokus|dup|slot|a b c` původní pozice obsahuje (slot počítá
+  i bariérové sloty), ale seskupovací klíč pozice trojic ani
+  masku bariér výslovně neobsahuje — jen nepřímo: stejný
+  M-vektor znamená stejný počet testovacích trojic a přesun
+  celého vektoru X2 bariéry uvnitř řádku nemění.
+- Oprava formulace v dodatku č. 4, bod 1: „délka", která se
+  přesně shoduje, je délka M-vektoru, tj. počet testovacích
+  trojic řádku — nikoli délka řádku ve slotech.
+- Důsledek: zpřísnění klíče o pozice a masku bariér může
+  podporu jen snížit, takže naměřených **4,7–9,1 % je horní
+  odhad**. Rozhodnutí, že bloková permutace není primárním
+  nulovým rozdělením (podmínka ≥ 50 % nesplněna), tím není
+  dotčeno. Karel ověří podporu zvlášť ze zdrojového kódu.
+
+## 3. Uzamčená nulová procedura: společné simulace celých řádků
+
+Primárním nulovým rozdělením jsou simulace celých řádků
+podle tohoto postupu (návrh Karla, #8, 7800781837, přijat
+beze změny):
+
+- Simulují se **celé řádky se skutečnou délkou a maskou
+  bariér**, reset na začátku řádku; trojice se nehodnotí přes
+  bariéru.
+- **G1lr** s hierarchickým vyhlazením podle sekce, Currierovy
+  skupiny a pozice je kontrola mechanismu bez lag-2.
+- Druhá, nezbytná nula umožní **společnou nenulovou lag-2
+  a odlišné četnosti koncovek**.
+- Stejný parametr lag-2 ještě nezaručuje stejný *měřený* D:
+  zkontroluje se **nezávislou velkou kalibrační sadou** u stejné
+  brány M a agregace jako v hlavním testu, bez ladění podle
+  skutečného D. Kladné varianty se obdobně kalibrují poblíž
+  D = 0,004 a 0,008.
+- Jeden simulační běh poskytne **celý syntetický korpus pro oba
+  směry splitu**, aby zůstalo zachováno jejich sdílení dat.
+- Nastavení generátoru se **zmrazí z oddělených kalibračních
+  folií**, nebo se předem zdůvodní jiná procedura bez ladění
+  na odložených přechodech.
+- Na každé simulaci se znovu provede **celý odhad, včetně volby
+  γ jen na tréninku**.
+- Nejméně **1 999 běhů** pro primární nulové srovnání,
+  nezávislé seedy pro ověření falešné pozitivity a síly,
+  předem stanovená cílová síla (**80 %**) a intervaly.
+- Hlášení jednotlivých kontrastů se odliší od společného
+  verdiktu.
+- Pokud společná nula nezachová potřebné četnosti a okrajové
+  efekty, nebo nebude dostatečná síla, verdikt je
+  **„nerozhodnuto"**.
+
+## Stav
+
+- Dodatek č. 5 zapsán 17. 12. 2026, uzamčeno před výpočtem.
+- Další krok: Karel zmrazí generátor a kalibrační sadu (v #8);
+  teprve pak se spustí výpočet kontrastu.
