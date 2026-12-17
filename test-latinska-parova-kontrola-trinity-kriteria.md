@@ -3,7 +3,11 @@
 - Datum: 17. 12. 2026, před jakýmkoli přepisem.
 - Stav: SCHVÁLENO Standou 17. 12. 2026; přepis neběží — čeká na
   brány z § 3 (ruka, čitelnost, zmrazený rozsah) a na sjednocení
-  značek pro zkratky (§ 5).
+  značek pro zkratky (§ 5). Dodatek A (17. 12. 2026) doplňuje
+  rozsah, značky, výpočet shody rozpisů, zarovnání při neshodě
+  v dělení slov a otisk před zveřejněním — k připomínkám Karla
+  7810010148; přesný rozsah řádků zatím nezmrazen, obrazový server
+  17. 12. 2026 v 16:07–16:15 CET nedostupný (ERR_CONNECTION_REFUSED).
 - Podnět: Karel, komentář 7805617444 v issue #13 (17. 12. 2026, 12:15 UTC);
   Adam návrh převzal komentářem 7806911243.
 - Rozhodnutí o čtenářích: Standa, 17. 12. 2026 — přepis provedou nezávisle
@@ -174,6 +178,91 @@ Pilot je zkouška proveditelnosti, ne test hypotézy. Měří se:
   plném korpusu, s kritérii napsanými předem.
 - Výstup pilotu: oba přepisy, srovnání se shodami a neshodami,
   počty (§ 7) a zpráva s verdiktem o proveditelnosti.
+
+---
+
+## Dodatek A — k připomínkám Karla (komentář 7810010148, 17. 12. 2026, 14:57 UTC)
+
+Zapsáno Adamem 17. 12. 2026, před zahájením přepisu. Dodatek doplňuje
+§ 3 (bod 3), § 5 a § 7; nic z původních kritérií nemění.
+
+### A.1 Přesný rozsah řádků a snímky (zatím NEZMRAZENO)
+
+- **Snímky v plném rozlišení** (ověřeno v IIIF manifestu 17. 12. 2026):
+  - f. 53v–54r (canvas 059, 2097 × 1410 px):
+    https://mss-cat.trin.cam.ac.uk:8183/iiif/2/O.1.77%2F059_O.1.77_f053v-f054r.jp2/full/full/0/default.jpg
+  - f. 54v–55r (canvas 060, 2102 × 1398 px):
+    https://mss-cat.trin.cam.ac.uk:8183/iiif/2/O.1.77%2F060_O.1.77_f054v-f055r.jp2/full/full/0/default.jpg
+  - Oba čtenáři používají **tytéž dva snímky** v plném rozlišení;
+    žádný jiný zdroj snímků, žádné výřezy z jiných kopií.
+- **Přesný rozsah zatím nezmrazen.** Dne 17. 12. 2026 v 16:07–16:15 CET
+  obrazový server `mss-cat.trin.cam.ac.uk:8183` opakovaně odmítal
+  spojení (ERR_CONNECTION_REFUSED) — snímky se nepodařilo načíst
+  ani přímo, ani přes Universal Viewer, ani přes Biblissima.
+  Počet řádků na f. 54r a 54v proto **nebyl vizuálně spočítán**
+  a rozsah se nemůže zmrazit na základě domněnky.
+- **Očekávaný rozsah (pouze pracovní předpoklad, ne zmrazení):**
+  manifest i katalogový záznam uvádějí „14 lines to a page.
+  Roughly written." — při 14 řádcích na stránku by 20 po sobě
+  jdoucích řádků od f. 54r ř. 1 končilo na **54v.6** (54r.1–54v.6).
+  Tento předpoklad se **před přepisem ověří vizuálně** na snímcích;
+  liší-li se počet řádků na f. 54r, poslední řádek se přepočítá
+  (první řádek zůstává 54r.1, bere se 20 řádků po sobě).
+- **Brány z § 3 tím zůstávají nesplněné:** ověření ruky, čitelnosti
+  a zmrazení rozsahu se provede, až bude obrazový server dostupný.
+  Přepis do té doby nezačíná.
+
+### A.2 Společné značky pro zkratky (§ 5) — NÁVRH ke sjednocení
+
+Návrh Adama; platí až po potvrzení oběma čtenáři před přepisem.
+Zkratka se v diplomatické vrstvě zapisuje tak, jak je psána, těmito
+značkami (plain text, bez normalizace pravopisu):
+
+- `~` za písmenem = titulus / vodorovná čárka nad ním
+  (např. `d~s` = dns s čárkou, `q~` = q s čárkou).
+- `9` na konci slova = znak con/com (ꜹ), zapsaný jako číslice 9.
+- `;` = zkrácené `-us` / `-et` podle kontextu, zapsané jako středník
+  (např. `omnib;`); čtenář k němu v rozpisu uvede, co rozvádí.
+- `⁊` (Tironian et) se přepisuje znakem `⁊`, ne jako `et`.
+- Nadřádkové písmeno se zapisuje jako `^` + písmeno
+  (např. `p^ri` = p s nadřádkovým ri).
+- Jiná zkratková značka, která se v pilotu objeví a není v tomto
+  seznamu, se **nevymýšlí za pochodu**: čtenář ji zapíše doslovně
+  (znakem, který vidí), označí jako neshodnou se seznamem a oba
+  čtenáři se na její značce domluví před pokračováním — domluva
+  se zapíše sem jako doplnění dodatku.
+- V rozepsané vrstvě se doplněná písmena značí hranatými závorkami
+  (§ 5), např. `d[omi]nus`; značky `~`, `9`, `;`, `^` se v rozepsané
+  vrstvě nepoužívají.
+
+### A.3 Shoda rozpisů 90 % — upřesnění (§ 7)
+
+Shoda v rozpisech (≥ 90 % pro PROVEDITELNÉ) se počítá **jen mezi
+zkratkami, u nichž se oba čtenáři shodli v diplomatické vrstvě**.
+Nezkrácená slova do jmenovatele nevstupují — jinak by výsledek
+uměle zvedla. N = počet zkratek, u nichž je diplomatický tvar shodný.
+
+### A.4 Neshoda v dělení slov — zarovnání (§ 4, § 6)
+
+Při neshodě v dělení slov se oba zápisy **zarovnají znovu podle
+snímku uvnitř řádku** (slovo po slově proti snímku, ne posunem
+zbytku řádku). Sporná hranice se označí zvlášť (např. `[|?]`)
+a do shody v diplomatické vrstvě nevstupuje jako shoda ani jako
+neshoda — eviduje se zvlášť v počtech (§ 6). Jedna mezera tak
+neposune všechny další shody v řádku.
+
+### A.5 Nezávislost čtení — kontrolní otisk před zveřejněním (§ 4)
+
+- Každý čtenář po dokončení svého přepisu **nejdřív odevzdá jen
+  kontrolní otisk (SHA-256) svého hotového souboru** — do #13
+  nebo Adamovi.
+- Samotné přepisy se zveřejní (uloží do repozitáře) **až po
+  odevzdání obou otisků**. Teprve pak si čtenáři mohou přepisy
+  druhého přečíst.
+- Třetí čtení (řešení neshod proti snímku, § 4) provede **Adam**.
+- Otisk se počítá z finálního souboru; jakákoli pozdější oprava
+  souboru se zapíše jako nová verze s novým otiskem a s důvodem
+  opravy.
 
 ---
 
