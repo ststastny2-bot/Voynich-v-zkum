@@ -1,0 +1,272 @@
+{
+  "ZL3b": {
+    "transcription": "ZL3b",
+    "n_triples_R4": 20557,
+    "n_prose_lines_with_triples": 3949,
+    "triple_key_sha256": "1d903cfc1350e3a0189cacf60dcfee774d336e23bacdb99c4fcd160bf1ffc008",
+    "n_triple_keys": 20557,
+    "direction_0": {
+      "direction": 0,
+      "n_test_lines": 1799,
+      "n_test_triples": 4943,
+      "strict_Mvec_L_section": {
+        "n_groups": 1530,
+        "n_singleton_groups": 1398,
+        "max_group_size": 21,
+        "n_exchangeable_lines": 401,
+        "n_exchangeable_triples": 448,
+        "pct_exchangeable_triples": 9.1,
+        "pct_exchangeable_lines": 22.3,
+        "triples_exchangeable_by_X2": {
+          "dy": 66,
+          "ey": 41,
+          "hy": 27
+        },
+        "triples_immovable_by_X2": {
+          "dy": 958,
+          "ey": 533,
+          "hy": 226
+        }
+      },
+      "Mvec_only": {
+        "n_groups": 1360,
+        "n_singleton_groups": 1251,
+        "max_group_size": 27,
+        "n_exchangeable_lines": 548,
+        "n_exchangeable_triples": 634,
+        "pct_exchangeable_triples": 12.8,
+        "pct_exchangeable_lines": 30.5,
+        "triples_exchangeable_by_X2": {
+          "dy": 106,
+          "ey": 64,
+          "hy": 36
+        },
+        "triples_immovable_by_X2": {
+          "dy": 918,
+          "ey": 510,
+          "hy": 217
+        }
+      },
+      "length_L_section": {
+        "n_groups": 59,
+        "n_singleton_groups": 8,
+        "max_group_size": 172,
+        "n_exchangeable_lines": 1791,
+        "n_exchangeable_triples": 4884,
+        "pct_exchangeable_triples": 98.8,
+        "pct_exchangeable_lines": 99.6,
+        "triples_exchangeable_by_X2": {
+          "dy": 1014,
+          "ey": 564,
+          "hy": 252
+        },
+        "triples_immovable_by_X2": {
+          "dy": 10,
+          "ey": 10,
+          "hy": 1
+        }
+      },
+      "n_test_lines_with_2plus_triples": 1327
+    },
+    "direction_1": {
+      "direction": 1,
+      "n_test_lines": 1542,
+      "n_test_triples": 4608,
+      "strict_Mvec_L_section": {
+        "n_groups": 1298,
+        "n_singleton_groups": 1189,
+        "max_group_size": 32,
+        "n_exchangeable_lines": 353,
+        "n_exchangeable_triples": 412,
+        "pct_exchangeable_triples": 8.9,
+        "pct_exchangeable_lines": 22.9,
+        "triples_exchangeable_by_X2": {
+          "dy": 39,
+          "ey": 39,
+          "hy": 35
+        },
+        "triples_immovable_by_X2": {
+          "dy": 917,
+          "ey": 514,
+          "hy": 215
+        }
+      },
+      "Mvec_only": {
+        "n_groups": 1191,
+        "n_singleton_groups": 1086,
+        "max_group_size": 40,
+        "n_exchangeable_lines": 456,
+        "n_exchangeable_triples": 530,
+        "pct_exchangeable_triples": 11.5,
+        "pct_exchangeable_lines": 29.6,
+        "triples_exchangeable_by_X2": {
+          "dy": 63,
+          "ey": 53,
+          "hy": 37
+        },
+        "triples_immovable_by_X2": {
+          "dy": 893,
+          "ey": 500,
+          "hy": 213
+        }
+      },
+      "length_L_section": {
+        "n_groups": 57,
+        "n_singleton_groups": 8,
+        "max_group_size": 197,
+        "n_exchangeable_lines": 1534,
+        "n_exchangeable_triples": 4546,
+        "pct_exchangeable_triples": 98.7,
+        "pct_exchangeable_lines": 99.5,
+        "triples_exchangeable_by_X2": {
+          "dy": 953,
+          "ey": 545,
+          "hy": 249
+        },
+        "triples_immovable_by_X2": {
+          "dy": 3,
+          "ey": 8,
+          "hy": 1
+        }
+      },
+      "n_test_lines_with_2plus_triples": 1144
+    },
+    "n_brace_ref_groups_with_ref": 56,
+    "n_prose_lines": 4119
+  },
+  "IT2a": {
+    "transcription": "IT2a",
+    "n_triples_R4": 24783,
+    "n_prose_lines_with_triples": 4022,
+    "triple_key_sha256": "f3769c38241e52aee3a74923f45210da8d4cfd779f697ec52f222b366d2c9f03",
+    "n_triple_keys": 24783,
+    "direction_0": {
+      "direction": 0,
+      "n_test_lines": 1934,
+      "n_test_triples": 6243,
+      "strict_Mvec_L_section": {
+        "n_groups": 1730,
+        "n_singleton_groups": 1626,
+        "max_group_size": 20,
+        "n_exchangeable_lines": 308,
+        "n_exchangeable_triples": 344,
+        "pct_exchangeable_triples": 5.5,
+        "pct_exchangeable_lines": 15.9,
+        "triples_exchangeable_by_X2": {
+          "dy": 35,
+          "ey": 25,
+          "hy": 21
+        },
+        "triples_immovable_by_X2": {
+          "dy": 1142,
+          "ey": 671,
+          "hy": 294
+        }
+      },
+      "Mvec_only": {
+        "n_groups": 1605,
+        "n_singleton_groups": 1511,
+        "max_group_size": 30,
+        "n_exchangeable_lines": 423,
+        "n_exchangeable_triples": 482,
+        "pct_exchangeable_triples": 7.7,
+        "pct_exchangeable_lines": 21.9,
+        "triples_exchangeable_by_X2": {
+          "dy": 63,
+          "ey": 35,
+          "hy": 29
+        },
+        "triples_immovable_by_X2": {
+          "dy": 1114,
+          "ey": 661,
+          "hy": 286
+        }
+      },
+      "length_L_section": {
+        "n_groups": 63,
+        "n_singleton_groups": 5,
+        "max_group_size": 157,
+        "n_exchangeable_lines": 1929,
+        "n_exchangeable_triples": 6207,
+        "pct_exchangeable_triples": 99.4,
+        "pct_exchangeable_lines": 99.7,
+        "triples_exchangeable_by_X2": {
+          "dy": 1171,
+          "ey": 692,
+          "hy": 315
+        },
+        "triples_immovable_by_X2": {
+          "dy": 6,
+          "ey": 4,
+          "hy": 0
+        }
+      },
+      "n_test_lines_with_2plus_triples": 1550
+    },
+    "direction_1": {
+      "direction": 1,
+      "n_test_lines": 1677,
+      "n_test_triples": 5955,
+      "strict_Mvec_L_section": {
+        "n_groups": 1507,
+        "n_singleton_groups": 1438,
+        "max_group_size": 21,
+        "n_exchangeable_lines": 239,
+        "n_exchangeable_triples": 280,
+        "pct_exchangeable_triples": 4.7,
+        "pct_exchangeable_lines": 14.3,
+        "triples_exchangeable_by_X2": {
+          "dy": 12,
+          "ey": 22,
+          "hy": 33
+        },
+        "triples_immovable_by_X2": {
+          "dy": 1081,
+          "ey": 683,
+          "hy": 288
+        }
+      },
+      "Mvec_only": {
+        "n_groups": 1424,
+        "n_singleton_groups": 1341,
+        "max_group_size": 26,
+        "n_exchangeable_lines": 336,
+        "n_exchangeable_triples": 390,
+        "pct_exchangeable_triples": 6.5,
+        "pct_exchangeable_lines": 20.0,
+        "triples_exchangeable_by_X2": {
+          "dy": 29,
+          "ey": 35,
+          "hy": 37
+        },
+        "triples_immovable_by_X2": {
+          "dy": 1064,
+          "ey": 670,
+          "hy": 284
+        }
+      },
+      "length_L_section": {
+        "n_groups": 65,
+        "n_singleton_groups": 8,
+        "max_group_size": 180,
+        "n_exchangeable_lines": 1669,
+        "n_exchangeable_triples": 5890,
+        "pct_exchangeable_triples": 98.9,
+        "pct_exchangeable_lines": 99.5,
+        "triples_exchangeable_by_X2": {
+          "dy": 1086,
+          "ey": 698,
+          "hy": 316
+        },
+        "triples_immovable_by_X2": {
+          "dy": 7,
+          "ey": 7,
+          "hy": 5
+        }
+      },
+      "n_test_lines_with_2plus_triples": 1361
+    },
+    "n_brace_ref_groups_with_ref": 0,
+    "n_prose_lines": 4118
+  }
+}
