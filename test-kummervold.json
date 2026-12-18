@@ -1,0 +1,1088 @@
+{
+ "protocol": "test-kummervold-kriteria.md §3 (predem registrovano 17. 12. 2026); seed 42; split folii mod 5 (trenink fnum%5 v {0,1,2,3}, test fnum%5==4); add-alpha=0,1; permutace 2000; bootstrap 1000; nahodna nula T1: 200 rozdeleni",
+ "seed": 42,
+ "alpha": 0.1,
+ "n_perm": 2000,
+ "n_boot": 1000,
+ "n_random_partitions_T1": 200,
+ "odchylky": [
+  "F001: kriteria §3.3 odkazuji extrakci na cgm_pairs (test_srovnani_voynich_cgm38.py), ta ale vraci jen pary slov, ne tokenove seznamy radku potrebne pro T1; F001 se proto parsuje primo z F001_dipl.txt podle specifikace zadani (logicke radky F001-009ra,01; slova delena '-'/'=' na konci radku se spoji). Soubor obsahuje jen vzorek 009ra-013rb (693 radku, 17 stran), ne cely rozsah z hlavicky.",
+  "T1: kriteria definuji acc_tridy, ale ne dekodovaci pravidlo; pouzito standardni argmax_g P(trida(g)|trida(aktualni)) * P(g|trida(g)), P(g|c) MLE z vyskytu glyfu v treninkovych slovech, bigram trid add-alpha=0,1. Vektory pro shlukovani se stavi jen nad glyfy s >= 5 vyskyty v treninku (vzacne glyfy jsou z modelu vyrazeny). Slovo s vzacnym glyfem se v topologii pocita jako nepokryte (jeho sekvence trid neni definovana).",
+  "T2b: kriteria neurcuji vyhlazeni backoffu/interpolace ani proceduru volby lambda; pouzito add-alpha=0,1 (stejne jako ostatni modely testu) a lambda voleno na validacni casti treninku (Voynich: fit na fnum%5 v {0,1,2}, validace na fnum%5==3; L1: fit na prvnich 64 % tokenu, validace na dalšich 16 %), pak prefit na celem treninku. Sousedni slova se berou ze streamu P-radku s >= 2 tokeny; soused z jineho splitu se povazuje za chybejici (model (ii) pada na (i)).",
+  "T2b/T3: pary slov uvnitr radku jsou po sobe jdoucí slova v seznamu words parseru (vcetne slov oddelenych barierou, napr. carkou); kriteria bariery nezminuji.",
+  "T2c popisne: line_in_page==0 je v parseru hlavickovy radek folia, zadny P-radek ho nema; jako prvni radek folia je pouzit prvni P-radek folia (nejmensi line_in_page mezi P-radky).",
+  "T3: par pres hranici mezi radky z ruznych splitu (trenink/test) se vyrazuje; model se trenuje jen na within-line parech treninku; marginalni model je rozdeleni prvnich glyfu z treninkovych within-line paru.",
+  "Odstavce ZL3b: kontrola proti hranice-radku.md §2 dava 736 odstavcu (shoda); hruby pocet 740 znacek <%> v souboru zahrnuje 4 znacky na radcich fRos, ktere parser preskakuje."
+ ],
+ "voynich": {
+  "ZL3b": {
+   "data": {
+    "n_prose_lines": 4119,
+    "n_prose_words": 34310,
+    "n_folios_prose": 206,
+    "n_paragraphs": 736,
+    "paragraphs_match_hrancie_radku_2": true,
+    "n_folios_with_H": 225,
+    "H_distribution": {
+     "1": 113,
+     "2": 46,
+     "3": 33,
+     "4": 26,
+     "5": 7
+    },
+    "n_prose_folios_without_H": 1,
+    "n_train_words_T1": 27887,
+    "n_test_words_T1": 6423,
+    "n_lines_excluded_lt2_T2": 29,
+    "n_words_excluded_lt2_T2": 27
+   },
+   "T1": {
+    "n_train_words": 27887,
+    "n_test_words": 6423,
+    "n_train_pairs": 99679,
+    "n_test_pairs": 22856,
+    "vocab_size": 25,
+    "n_rare_glyphs_lt5": 2,
+    "rare_glyphs": [
+     "v",
+     "z"
+    ],
+    "n_rare_occurrences_train": 4,
+    "n_clusters": 11,
+    "cluster_sizes": [
+     4,
+     4,
+     4,
+     3,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "clusters": {
+     "CH": 2,
+     "SH": 2,
+     "a": 10,
+     "b": 7,
+     "c": 9,
+     "d": 7,
+     "e": 3,
+     "f": 5,
+     "g": 4,
+     "h": 2,
+     "i": 0,
+     "j": 6,
+     "k": 5,
+     "l": 6,
+     "m": 6,
+     "n": 1,
+     "o": 9,
+     "p": 5,
+     "q": 4,
+     "r": 6,
+     "s": 4,
+     "t": 5,
+     "u": 8,
+     "x": 4,
+     "y": 8
+    },
+    "acc_full": 0.4032,
+    "acc_class": 0.3876,
+    "R_retention": 0.9615,
+    "mi_full_heldout": 1.0854,
+    "mi_class_heldout": 0.9957,
+    "mi_ratio_class_over_full": 0.9173,
+    "random_null": {
+     "n": 200,
+     "mean_R": 0.6729,
+     "sd_R": 0.1095,
+     "p95_R": 0.8533,
+     "central95_R": [
+      0.4761,
+      0.8721
+     ],
+     "p_Rrand_ge_Robs": 0.0
+    },
+    "topology": {
+     "n_top_edges": 24,
+     "n_eligible_test_tokens_ge2_in_train": 4968,
+     "n_covered": 3830,
+     "coverage": 0.7709,
+     "n_excluded_short_lt2_glyphs": 213,
+     "n_test_tokens_total": 6423
+    },
+    "L_only": {
+     "acc_merged": 0.4168,
+     "R_vs_full": 1.0337,
+     "n_test_pairs": 22856,
+     "n_rare_glyphs_lt5": 2,
+     "vocab_size": 23
+    },
+    "N_only": {
+     "acc_merged": 0.3877,
+     "R_vs_full": 0.9617,
+     "n_test_pairs": 20939,
+     "n_rare_glyphs_lt5": 2,
+     "vocab_size": 25
+    }
+   },
+   "T2a": {
+    "n_END": 4090,
+    "n_MID": 30193,
+    "n_folios": 206,
+    "n_glyphs_last": 24,
+    "tvd": 0.173,
+    "tvd_bootstrap_mean": 0.1744,
+    "tvd_bootstrap95": [
+     0.1576,
+     0.1923
+    ],
+    "tvd_perm_null_mean": 0.0198,
+    "tvd_perm_null_p95": 0.0292,
+    "p_perm": 0.0,
+    "n_perm": 2000,
+    "max_fold_change": 27.5859,
+    "fold_changes_ge1pct": [
+     {
+      "glyph": "d",
+      "share_END": 0.0247,
+      "share_MID": 0.015,
+      "fold_END_over_MID": 1.6496,
+      "fold_MID_over_END": 0.6062
+     },
+     {
+      "glyph": "g",
+      "share_END": 0.0174,
+      "share_MID": 0.0006,
+      "fold_END_over_MID": 27.5859,
+      "fold_MID_over_END": 0.0363
+     },
+     {
+      "glyph": "l",
+      "share_END": 0.1115,
+      "share_MID": 0.1627,
+      "fold_END_over_MID": 0.6853,
+      "fold_MID_over_END": 1.4592
+     },
+     {
+      "glyph": "m",
+      "share_END": 0.1491,
+      "share_MID": 0.0088,
+      "fold_END_over_MID": 16.9929,
+      "fold_MID_over_END": 0.0588
+     },
+     {
+      "glyph": "n",
+      "share_END": 0.1562,
+      "share_MID": 0.1668,
+      "fold_END_over_MID": 0.9369,
+      "fold_MID_over_END": 1.0674
+     },
+     {
+      "glyph": "o",
+      "share_END": 0.0137,
+      "share_MID": 0.0354,
+      "fold_END_over_MID": 0.3867,
+      "fold_MID_over_END": 2.5859
+     },
+     {
+      "glyph": "r",
+      "share_END": 0.0895,
+      "share_MID": 0.1555,
+      "fold_END_over_MID": 0.5754,
+      "fold_MID_over_END": 1.7381
+     },
+     {
+      "glyph": "s",
+      "share_END": 0.0328,
+      "share_MID": 0.031,
+      "fold_END_over_MID": 1.0557,
+      "fold_MID_over_END": 0.9472
+     },
+     {
+      "glyph": "y",
+      "share_END": 0.3956,
+      "share_MID": 0.4113,
+      "fold_END_over_MID": 0.9618,
+      "fold_MID_over_END": 1.0397
+     }
+    ],
+    "dist_END": {
+     "CH": 0.0005,
+     "SH": 0.0002,
+     "a": 0.0022,
+     "b": 0.0,
+     "c": 0.0,
+     "d": 0.0247,
+     "e": 0.0007,
+     "f": 0.001,
+     "g": 0.0174,
+     "h": 0.0007,
+     "i": 0.0017,
+     "j": 0.0002,
+     "k": 0.0,
+     "l": 0.1115,
+     "m": 0.1491,
+     "n": 0.1562,
+     "o": 0.0137,
+     "p": 0.0002,
+     "r": 0.0895,
+     "s": 0.0328,
+     "t": 0.0007,
+     "u": 0.0012,
+     "x": 0.0,
+     "y": 0.3956
+    },
+    "dist_MID": {
+     "CH": 0.0007,
+     "SH": 0.001,
+     "a": 0.0016,
+     "b": 0.0004,
+     "c": 0.0,
+     "d": 0.015,
+     "e": 0.0026,
+     "f": 0.0005,
+     "g": 0.0006,
+     "h": 0.0003,
+     "i": 0.0002,
+     "j": 0.0001,
+     "k": 0.0025,
+     "l": 0.1627,
+     "m": 0.0088,
+     "n": 0.1668,
+     "o": 0.0354,
+     "p": 0.0009,
+     "r": 0.1555,
+     "s": 0.031,
+     "t": 0.002,
+     "u": 0.0001,
+     "x": 0.0002,
+     "y": 0.4113
+    }
+   },
+   "T2b": {
+    "lambda_grid_valid_acc_ii": {
+     "0.0": 0.7274,
+     "0.25": 0.7321,
+     "0.5": 0.7237,
+     "0.75": 0.6192,
+     "1.0": 0.4437
+    },
+    "lambda_chosen": 0.25,
+    "lambda_valid_acc_ii": 0.7321,
+    "n_subtrain": 20259,
+    "n_valid": 7611,
+    "n_train": 27870,
+    "n_test": 6413,
+    "END": {
+     "n": 764,
+     "acc_i": 0.627,
+     "acc_ii": 0.6387,
+     "Z_pp": 1.178
+    },
+    "MID": {
+     "n": 5649,
+     "acc_i": 0.735,
+     "acc_ii": 0.7408,
+     "Z_pp": 0.5842
+    }
+   },
+   "T2c": {
+    "n_END": 3119,
+    "n_MID": 23295,
+    "n_types_END": 1322,
+    "n_types_MID": 3872,
+    "n_folios": 206,
+    "ttr_END": 0.4239,
+    "ttr_MID": 0.1662,
+    "delta_ttr": 0.2576,
+    "delta_ttr_perm_null_mean": 0.1997,
+    "delta_ttr_perm_null_sd": 0.007,
+    "delta_ttr_bootstrap_mean": 0.1792,
+    "delta_ttr_bootstrap95": [
+     0.1618,
+     0.1951
+    ],
+    "p_perm_two_sided": 0.0,
+    "p_perm_one_sided_le": 1.0,
+    "n_perm": 2000,
+    "n_boot": 1000
+   },
+   "T2c_first_line_descriptive": {
+    "n_first_line": 1788,
+    "n_other_lines": 32495,
+    "tvd": 0.0617,
+    "p_perm": 0.018,
+    "tvd_perm_null_mean": 0.0411,
+    "n_perm": 2000
+   },
+   "T3": {
+    "n_train_within": 24544,
+    "n_test_within": 5649,
+    "within": {
+     "n": 5649,
+     "delta_LL_per_pair": 0.1051,
+     "se": 0.0067,
+     "ci95": [
+      0.0919,
+      0.1183
+     ]
+    },
+    "cross": {
+     "ordinary": {
+      "n": 618,
+      "delta_LL_per_pair": -0.0493,
+      "se": 0.0223,
+      "ci95": [
+       -0.093,
+       -0.0056
+      ],
+      "n_train_cross": 2750
+     },
+     "para_end": {
+      "n": 107,
+      "delta_LL_per_pair": -0.2513,
+      "se": 0.0828,
+      "ci95": [
+       -0.4136,
+       -0.089
+      ],
+      "n_train_cross": 422
+     },
+     "folio_boundary": {
+      "n": 20,
+      "delta_LL_per_pair": -0.2507,
+      "se": 0.2062,
+      "ci95": [
+       -0.6549,
+       0.1535
+      ],
+      "n_train_cross": 146
+     },
+     "other": {
+      "n": 10,
+      "delta_LL_per_pair": -0.0385,
+      "se": 0.0676,
+      "ci95": [
+       -0.171,
+       0.0939
+      ],
+      "n_train_cross": 3
+     }
+    },
+    "cross_by_hand_ordinary": {
+     "1": {
+      "n": 291,
+      "delta_LL_per_pair": -0.0629,
+      "se": 0.0344,
+      "ci95": [
+       -0.1304,
+       0.0046
+      ],
+      "evaluable_ge200": true
+     },
+     "2": {
+      "n": 183,
+      "delta_LL_per_pair": -0.0895,
+      "se": 0.0422,
+      "ci95": [
+       -0.1722,
+       -0.0069
+      ],
+      "evaluable_ge200": false
+     },
+     "3": {
+      "n": 141,
+      "delta_LL_per_pair": 0.0304,
+      "se": 0.0379,
+      "ci95": [
+       -0.0439,
+       0.1046
+      ],
+      "evaluable_ge200": false
+     },
+     "4": {
+      "n": 3,
+      "delta_LL_per_pair": -0.0291,
+      "se": 0.3275,
+      "ci95": [
+       -0.671,
+       0.6129
+      ],
+      "evaluable_ge200": false
+     }
+    },
+    "pairs_info": {
+     "n_skip_empty": 4,
+     "n_split_spanning": 38
+    }
+   }
+  },
+  "IT2a": {
+   "data": {
+    "n_prose_lines": 4118,
+    "n_prose_words": 34411,
+    "n_folios_prose": 206,
+    "n_paragraphs": 772,
+    "paragraphs_match_hrancie_radku_2": true,
+    "n_folios_with_H": 224,
+    "H_distribution": {
+     "1": 113,
+     "2": 46,
+     "3": 32,
+     "4": 26,
+     "5": 7
+    },
+    "n_prose_folios_without_H": 1,
+    "n_train_words_T1": 27963,
+    "n_test_words_T1": 6448,
+    "n_lines_excluded_lt2_T2": 28,
+    "n_words_excluded_lt2_T2": 27
+   },
+   "T1": {
+    "n_train_words": 27963,
+    "n_test_words": 6448,
+    "n_train_pairs": 102165,
+    "n_test_pairs": 23342,
+    "vocab_size": 22,
+    "n_rare_glyphs_lt5": 1,
+    "rare_glyphs": [
+     "z"
+    ],
+    "n_rare_occurrences_train": 2,
+    "n_clusters": 11,
+    "cluster_sizes": [
+     4,
+     4,
+     3,
+     3,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "clusters": {
+     "CH": 2,
+     "SH": 2,
+     "a": 10,
+     "c": 8,
+     "d": 4,
+     "e": 2,
+     "f": 5,
+     "g": 3,
+     "h": 2,
+     "i": 0,
+     "k": 5,
+     "l": 6,
+     "m": 6,
+     "n": 1,
+     "o": 9,
+     "p": 5,
+     "q": 7,
+     "r": 6,
+     "s": 3,
+     "t": 5,
+     "x": 3,
+     "y": 8
+    },
+    "acc_full": 0.4013,
+    "acc_class": 0.3821,
+    "R_retention": 0.9522,
+    "mi_full_heldout": 1.0726,
+    "mi_class_heldout": 0.939,
+    "mi_ratio_class_over_full": 0.8755,
+    "random_null": {
+     "n": 200,
+     "mean_R": 0.6798,
+     "sd_R": 0.1039,
+     "p95_R": 0.8429,
+     "central95_R": [
+      0.4628,
+      0.8841
+     ],
+     "p_Rrand_ge_Robs": 0.0
+    },
+    "topology": {
+     "n_top_edges": 24,
+     "n_eligible_test_tokens_ge2_in_train": 5020,
+     "n_covered": 4255,
+     "coverage": 0.8476,
+     "n_excluded_short_lt2_glyphs": 125,
+     "n_test_tokens_total": 6448
+    },
+    "L_only": {
+     "acc_merged": 0.4147,
+     "R_vs_full": 1.0333,
+     "n_test_pairs": 23342,
+     "n_rare_glyphs_lt5": 1,
+     "vocab_size": 20
+    },
+    "N_only": {
+     "acc_merged": 0.3859,
+     "R_vs_full": 0.9614,
+     "n_test_pairs": 21402,
+     "n_rare_glyphs_lt5": 1,
+     "vocab_size": 22
+    }
+   },
+   "T2a": {
+    "n_END": 4090,
+    "n_MID": 30294,
+    "n_folios": 206,
+    "n_glyphs_last": 21,
+    "tvd": 0.1886,
+    "tvd_bootstrap_mean": 0.1889,
+    "tvd_bootstrap95": [
+     0.1705,
+     0.2079
+    ],
+    "tvd_perm_null_mean": 0.0193,
+    "tvd_perm_null_p95": 0.0289,
+    "p_perm": 0.0,
+    "n_perm": 2000,
+    "max_fold_change": 30.7669,
+    "fold_changes_ge1pct": [
+     {
+      "glyph": "d",
+      "share_END": 0.0274,
+      "share_MID": 0.015,
+      "fold_END_over_MID": 1.8313,
+      "fold_MID_over_END": 0.5461
+     },
+     {
+      "glyph": "g",
+      "share_END": 0.0132,
+      "share_MID": 0.0004,
+      "fold_END_over_MID": 30.7669,
+      "fold_MID_over_END": 0.0325
+     },
+     {
+      "glyph": "l",
+      "share_END": 0.1112,
+      "share_MID": 0.163,
+      "fold_END_over_MID": 0.6823,
+      "fold_MID_over_END": 1.4655
+     },
+     {
+      "glyph": "m",
+      "share_END": 0.165,
+      "share_MID": 0.0093,
+      "fold_END_over_MID": 17.7292,
+      "fold_MID_over_END": 0.0564
+     },
+     {
+      "glyph": "n",
+      "share_END": 0.1548,
+      "share_MID": 0.17,
+      "fold_END_over_MID": 0.9104,
+      "fold_MID_over_END": 1.0984
+     },
+     {
+      "glyph": "o",
+      "share_END": 0.0122,
+      "share_MID": 0.0314,
+      "fold_END_over_MID": 0.3898,
+      "fold_MID_over_END": 2.5652
+     },
+     {
+      "glyph": "r",
+      "share_END": 0.0844,
+      "share_MID": 0.1572,
+      "fold_END_over_MID": 0.5365,
+      "fold_MID_over_END": 1.8639
+     },
+     {
+      "glyph": "s",
+      "share_END": 0.0355,
+      "share_MID": 0.0301,
+      "fold_END_over_MID": 1.1789,
+      "fold_MID_over_END": 0.8482
+     },
+     {
+      "glyph": "y",
+      "share_END": 0.3897,
+      "share_MID": 0.4132,
+      "fold_END_over_MID": 0.9432,
+      "fold_MID_over_END": 1.0602
+     }
+    ],
+    "dist_END": {
+     "CH": 0.0002,
+     "SH": 0.0002,
+     "a": 0.0027,
+     "c": 0.0,
+     "d": 0.0274,
+     "e": 0.0002,
+     "f": 0.001,
+     "g": 0.0132,
+     "h": 0.001,
+     "i": 0.0002,
+     "k": 0.0,
+     "l": 0.1112,
+     "m": 0.165,
+     "n": 0.1548,
+     "o": 0.0122,
+     "p": 0.0002,
+     "r": 0.0844,
+     "s": 0.0355,
+     "t": 0.0007,
+     "x": 0.0,
+     "y": 0.3897
+    },
+    "dist_MID": {
+     "CH": 0.0005,
+     "SH": 0.0007,
+     "a": 0.0017,
+     "c": 0.0001,
+     "d": 0.015,
+     "e": 0.0026,
+     "f": 0.0003,
+     "g": 0.0004,
+     "h": 0.0004,
+     "i": 0.0002,
+     "k": 0.0018,
+     "l": 0.163,
+     "m": 0.0093,
+     "n": 0.17,
+     "o": 0.0314,
+     "p": 0.0007,
+     "r": 0.1572,
+     "s": 0.0301,
+     "t": 0.0013,
+     "x": 0.0002,
+     "y": 0.4132
+    }
+   },
+   "T2b": {
+    "lambda_grid_valid_acc_ii": {
+     "0.0": 0.7315,
+     "0.25": 0.7372,
+     "0.5": 0.7268,
+     "0.75": 0.625,
+     "1.0": 0.4445
+    },
+    "lambda_chosen": 0.25,
+    "lambda_valid_acc_ii": 0.7372,
+    "n_subtrain": 20323,
+    "n_valid": 7625,
+    "n_train": 27948,
+    "n_test": 6436,
+    "END": {
+     "n": 762,
+     "acc_i": 0.626,
+     "acc_ii": 0.6325,
+     "Z_pp": 0.6562
+    },
+    "MID": {
+     "n": 5674,
+     "acc_i": 0.7383,
+     "acc_ii": 0.7425,
+     "Z_pp": 0.423
+    }
+   },
+   "T2c": {
+    "n_END": 3143,
+    "n_MID": 24015,
+    "n_types_END": 1353,
+    "n_types_MID": 4097,
+    "n_folios": 206,
+    "ttr_END": 0.4305,
+    "ttr_MID": 0.1706,
+    "delta_ttr": 0.2599,
+    "delta_ttr_perm_null_mean": 0.2031,
+    "delta_ttr_perm_null_sd": 0.0071,
+    "delta_ttr_bootstrap_mean": 0.1803,
+    "delta_ttr_bootstrap95": [
+     0.1619,
+     0.1968
+    ],
+    "p_perm_two_sided": 0.0,
+    "p_perm_one_sided_le": 1.0,
+    "n_perm": 2000,
+    "n_boot": 1000
+   },
+   "T2c_first_line_descriptive": {
+    "n_first_line": 1807,
+    "n_other_lines": 32577,
+    "tvd": 0.063,
+    "p_perm": 0.0085,
+    "tvd_perm_null_mean": 0.0399,
+    "n_perm": 2000
+   },
+   "T3": {
+    "n_train_within": 24620,
+    "n_test_within": 5674,
+    "within": {
+     "n": 5674,
+     "delta_LL_per_pair": 0.0977,
+     "se": 0.0065,
+     "ci95": [
+      0.0849,
+      0.1105
+     ]
+    },
+    "cross": {
+     "ordinary": {
+      "n": 624,
+      "delta_LL_per_pair": -0.057,
+      "se": 0.0219,
+      "ci95": [
+       -0.0999,
+       -0.0141
+      ],
+      "n_train_cross": 2721
+     },
+     "para_end": {
+      "n": 111,
+      "delta_LL_per_pair": -0.2999,
+      "se": 0.0845,
+      "ci95": [
+       -0.4655,
+       -0.1343
+      ],
+      "n_train_cross": 454
+     },
+     "folio_boundary": {
+      "n": 20,
+      "delta_LL_per_pair": -0.1351,
+      "se": 0.2097,
+      "ci95": [
+       -0.546,
+       0.2759
+      ],
+      "n_train_cross": 147
+     },
+     "other": {
+      "n": 0,
+      "delta_LL_per_pair": null,
+      "se": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "n_train_cross": 0
+     }
+    },
+    "cross_by_hand_ordinary": {
+     "1": {
+      "n": 287,
+      "delta_LL_per_pair": -0.0758,
+      "se": 0.0336,
+      "ci95": [
+       -0.1418,
+       -0.0099
+      ],
+      "evaluable_ge200": true
+     },
+     "2": {
+      "n": 192,
+      "delta_LL_per_pair": -0.0938,
+      "se": 0.0412,
+      "ci95": [
+       -0.1746,
+       -0.013
+      ],
+      "evaluable_ge200": false
+     },
+     "3": {
+      "n": 142,
+      "delta_LL_per_pair": 0.0304,
+      "se": 0.0379,
+      "ci95": [
+       -0.0439,
+       0.1048
+      ],
+      "evaluable_ge200": false
+     },
+     "4": {
+      "n": 3,
+      "delta_LL_per_pair": -0.0405,
+      "se": 0.3322,
+      "ci95": [
+       -0.6917,
+       0.6107
+      ],
+      "evaluable_ge200": false
+     }
+    },
+    "pairs_info": {
+     "n_skip_empty": 2,
+     "n_split_spanning": 38
+    }
+   }
+  }
+ },
+ "kontroly": {
+  "L1_latina": {
+   "data": {
+    "n_tokens": 39348,
+    "n_types": 9293,
+    "n_train_tokens": 31478,
+    "n_test_tokens": 7870,
+    "split": "prvnich 80 % tokenu trenink, poslednich 20 % test"
+   },
+   "T1": {
+    "n_train_words": 31478,
+    "n_test_words": 7870,
+    "n_train_pairs": 147415,
+    "n_test_pairs": 36094,
+    "vocab_size": 24,
+    "n_rare_glyphs_lt5": 0,
+    "rare_glyphs": [],
+    "n_rare_occurrences_train": 0,
+    "n_clusters": 11,
+    "cluster_sizes": [
+     7,
+     4,
+     3,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "clusters": {
+     "a": 0,
+     "b": 5,
+     "c": 4,
+     "d": 4,
+     "e": 0,
+     "f": 4,
+     "g": 4,
+     "h": 9,
+     "i": 0,
+     "j": 2,
+     "l": 4,
+     "m": 3,
+     "n": 5,
+     "o": 0,
+     "p": 6,
+     "q": 2,
+     "r": 3,
+     "s": 5,
+     "t": 4,
+     "u": 1,
+     "v": 4,
+     "x": 7,
+     "y": 10,
+     "z": 8
+    },
+    "acc_full": 0.2538,
+    "acc_class": 0.1897,
+    "R_retention": 0.7476,
+    "mi_full_heldout": 0.5376,
+    "mi_class_heldout": 0.3476,
+    "mi_ratio_class_over_full": 0.6466,
+    "random_null": {
+     "n": 200,
+     "mean_R": 0.6653,
+     "sd_R": 0.0814,
+     "p95_R": 0.7984,
+     "central95_R": [
+      0.521,
+      0.8239
+     ],
+     "p_Rrand_ge_Robs": 0.195
+    },
+    "topology": {
+     "n_top_edges": 24,
+     "n_eligible_test_tokens_ge2_in_train": 5486,
+     "n_covered": 4713,
+     "coverage": 0.8591,
+     "n_excluded_short_lt2_glyphs": 43,
+     "n_test_tokens_total": 7870
+    }
+   },
+   "T2b": {
+    "lambda_grid_valid_acc_ii": {
+     "0.0": 0.7797,
+     "0.25": 0.777,
+     "0.5": 0.774,
+     "0.75": 0.672,
+     "1.0": 0.2386
+    },
+    "lambda_chosen": 0.0,
+    "lambda_valid_acc_ii": 0.7797,
+    "n_subtrain": 25183,
+    "n_valid": 6296,
+    "n_train": 31479,
+    "n_test": 7869,
+    "ALL": {
+     "n": 7869,
+     "acc_i": 0.7747,
+     "acc_ii": 0.7747,
+     "Z_pp": 0.0
+    }
+   }
+  },
+  "F001_nemcina_dipl": {
+   "data": {
+    "n_logical_lines": 693,
+    "n_pages": 17,
+    "n_joins_across_line": 481,
+    "n_tokens": 18112,
+    "n_train_words": 14177,
+    "n_test_words": 3935,
+    "split": "folia mod 5 (test fnum%5==4, tj. folio 9)"
+   },
+   "T1": {
+    "n_train_words": 14177,
+    "n_test_words": 3935,
+    "n_train_pairs": 45823,
+    "n_test_pairs": 12928,
+    "vocab_size": 25,
+    "n_rare_glyphs_lt5": 1,
+    "rare_glyphs": [
+     "q"
+    ],
+    "n_rare_occurrences_train": 2,
+    "n_clusters": 11,
+    "cluster_sizes": [
+     6,
+     4,
+     3,
+     3,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "clusters": {
+     "a": 1,
+     "b": 7,
+     "c": 10,
+     "d": 6,
+     "e": 1,
+     "f": 4,
+     "g": 7,
+     "h": 2,
+     "i": 0,
+     "j": 9,
+     "k": 2,
+     "l": 7,
+     "m": 7,
+     "n": 3,
+     "o": 1,
+     "p": 8,
+     "r": 3,
+     "s": 5,
+     "t": 6,
+     "u": 0,
+     "v": 0,
+     "w": 7,
+     "x": 3,
+     "y": 3,
+     "z": 7
+    },
+    "acc_full": 0.3289,
+    "acc_class": 0.3158,
+    "R_retention": 0.9603,
+    "mi_full_heldout": 0.7199,
+    "mi_class_heldout": 0.4662,
+    "mi_ratio_class_over_full": 0.6476,
+    "random_null": {
+     "n": 200,
+     "mean_R": 0.6802,
+     "sd_R": 0.1111,
+     "p95_R": 0.8436,
+     "central95_R": [
+      0.44,
+      0.8492
+     ],
+     "p_Rrand_ge_Robs": 0.0
+    },
+    "topology": {
+     "n_top_edges": 24,
+     "n_eligible_test_tokens_ge2_in_train": 2990,
+     "n_covered": 2188,
+     "coverage": 0.7318,
+     "n_excluded_short_lt2_glyphs": 69,
+     "n_test_tokens_total": 3935
+    }
+   },
+   "T3": {
+    "n_train_within": 13648,
+    "n_test_within": 3771,
+    "within": {
+     "n": 3771,
+     "delta_LL_per_pair": 0.0502,
+     "se": 0.0082,
+     "ci95": [
+      0.0341,
+      0.0663
+     ]
+    },
+    "cross": {
+     "ordinary": {
+      "n": 160,
+      "delta_LL_per_pair": 0.0261,
+      "se": 0.0415,
+      "ci95": [
+       -0.0552,
+       0.1075
+      ],
+      "n_train_cross": 516
+     },
+     "para_end": {
+      "n": 0,
+      "delta_LL_per_pair": null,
+      "se": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "n_train_cross": 0
+     },
+     "folio_boundary": {
+      "n": 0,
+      "delta_LL_per_pair": null,
+      "se": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "n_train_cross": 0
+     },
+     "other": {
+      "n": 0,
+      "delta_LL_per_pair": null,
+      "se": null,
+      "ci95": [
+       null,
+       null
+      ],
+      "n_train_cross": 0
+     }
+    }
+   }
+  }
+ },
+ "verdikt_predbezny": {
+  "T1": "NEROZHODNUTO",
+  "T2": "NEROZHODNUTO",
+  "T3": "NEROZHODNUTO",
+  "T2_poznamka": "metoda necitliva: zachrana v latine < 10 pp"
+ },
+ "poznamky": {
+  "latinska_kontrola_kummervold": "NEDOSTUPNA (data nejsou k dispozici; kriteria §3.4). L1 a F001 jsou vlastni nezavisle kontroly stejnych postupu, ne Kummervoldova data.",
+  "srovnani_s_predchozim_testem_T3": "hranice-radku.md nameril pres bezny konec radku uvnitr odstavce prebytek MI -0,0002 (p=0,52; IT2a -0,0017, p=0,72); tento test pouziva held-out transfer Delta-LL misto MI na vsech foliich a rozdeleni podle ruky.",
+  "T2b_model_popis": "Model (i) P(g|prefix): backoff presny prefix -> posledni 2 glyfy prefixu -> posledni glyf prefixu -> marginalni rozdeleni; na kazde urovni add-alpha=0,1. Model (ii): (1-lambda)*P(i) + lambda*P(g | posledni glyf predchoziho slova, prvni glyf nasledujiciho slova), P_ctx s add-alpha=0,1, neznama dvojice -> marginal. Lambda z {0; 0,25; 0,5; 0,75; 1,0} voleno na validacni casti treninku (Voynich: fit na fnum%5 v {0,1,2}, validace na fnum%5==3; L1: fit na prvnich 64 % tokenu, validace na dalšich 16 %); pak prefit na celem treninku. Sousedni slova se berou ze streamu P-radku s >= 2 tokeny; soused z jineho splitu (trenink/test, resp. subtrain/valid) se povazuje za chybejici a model (ii) pada na model (i). Presnost = top-1, remizy deterministicky nejmensi index v abecede.",
+  "T2c_prvni_radek": "line_in_page==0 je v parseru hlavickovy radek folia, zadny P-radek ho nema; pouzit prvni P-radek folia (nejmensi line_in_page mezi P-radky folia).",
+  "T2c_bootstrap_TTR": "Percentilovy bootstrapovy interval delta-TTR je vychyleny dolu (prevzorkovana folia se duplikuji: tokeny pribyvaji bez novych typu, takze TTR klesa; prumer bootstrapovych replik je ~0,18 proti pozorovane hodnote ~0,26). Interval se uvadi tak, jak ho kriteria predepisuji (bootstrap po foliich), ale nema se cist jako interval pokryvajici pozorovanou hodnotu; rozhodujici je permutacni nula, ktera velikost skupin zachovava. Stejne vychyleni percentiloveho bootstrapu u plug-in mer popisuje hranice-radku.md §2.",
+  "T3_prazdne_druhy": "Druh hranice s N=0 v testu ma delta_LL/se/CI = null (drive NaN); plati pro IT2a 'other' a pro F001 vsechny druhy krome 'ordinary' (F001 nema odstavce ani hranice pres folio v tomto vzorku).",
+  "T1_klasifikace": "Tridovy model predikuje glyf jako argmax_g P(trida(g)|trida(aktualni)) * P(g|trida(g)), P(g|c) je MLE z vyskytu glyfu v treninkovych slovech; bigram trid s add-alpha=0,1.",
+  "F001_extrakce": "Prime parsovani F001_dipl.txt (logicke radky); funkce cgm_pairs z test_srovnani_voynich_cgm38.py vraci jen pary slov, ne tokenove seznamy radku potrebne pro T1. Normalizace: NFKD, strip diakritiky, long-s -> s, mala pismena, jen a-z."
+ }
+}
