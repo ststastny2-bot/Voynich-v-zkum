@@ -1,0 +1,31 @@
+{
+  "f103r": {
+    "EVA_unclear": 3,
+    "adjacent_edit_1": 1,
+    "adjacent_edit_ge_2": 44,
+    "measured": 57,
+    "slots": 77,
+    "stain_or_overlap": 13,
+    "uncertain_EVA_space": 4
+  },
+  "f104r": {
+    "EVA_unclear": 1,
+    "adjacent_edit_1": 1,
+    "adjacent_edit_ge_2": 42,
+    "adjacent_identical": 1,
+    "measured": 53,
+    "slots": 69,
+    "stain_or_overlap": 4,
+    "uncertain_EVA_space": 11
+  },
+  "total": {
+    "EVA_unclear": 4,
+    "adjacent_edit_1": 2,
+    "adjacent_edit_ge_2": 86,
+    "adjacent_identical": 1,
+    "measured": 110,
+    "slots": 146,
+    "stain_or_overlap": 17,
+    "uncertain_EVA_space": 15
+  }
+}

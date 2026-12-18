@@ -1,0 +1,147 @@
+folio,radek,slot,token,x_min,x_max,sirka,poznamka
+f103r,1,1,<%>pchedal,359,661,302,
+f103r,1,2,shdy,670,821,151,nejiste oddeleni: prava hrana (samostatny tah y mezi shdy a ytechypchy)
+f103r,1,3,ytechypchy,834,1181,347,nejiste oddeleni: leva hrana (samostatny tah y mezi shdy a ytechypchy)
+f103r,1,4,otey,1192,1340,148,
+f103r,1,5,?lshey,1354,1516,162,
+f103r,1,6,qoteey,1525,1687,162,
+f103r,1,7,qotal,1698,1862,164,
+f103r,1,8,shedy,1872,1994,122,
+f103r,1,9,yshdal,2001,2167,166,
+f103r,1,10,dain,2172,2301,129,
+f103r,1,11,okal,2306,2428,122,
+f103r,1,12,daldy,2433,2532,99,
+f103r,2,1,dain,361,509,148,nejiste oddeleni: prava hrana (kontrolni cteni slucuje s nasledujicim tokenem)
+f103r,2,2,shek,523,670,147,"nejiste oddeleni: obe hrany (kontrolni cteni deli token jinak, hrana uvnitr tokenu)"
+f103r,2,3,ch{cphh}dy,684,885,201,nejiste oddeleni: obe hrany (kontrolni cteni deli token jinak)
+f103r,2,4,daloky,901,1082,181,nejiste oddeleni: leva hrana (kontrolni cteni posunuto)
+f103r,2,5,opchedy,1100,1294,194,
+f103r,2,6,peshol,1308,1474,166,
+f103r,2,7,chep,1493,1620,127,
+f103r,2,8,ar,1631,1691,60,nejiste oddeleni: prava hrana (kontrolni cteni slucuje s nasledujicim tokenem)
+f103r,2,9,otchy,1705,1855,150,nejiste oddeleni: obe hrany (kontrolni cteni slucuje s okolnimi tokeny)
+f103r,2,10,sal,1872,1987,115,nejiste oddeleni: obe hrany (kontrolni cteni deli token jinak)
+f103r,2,11,lkeey,2001,2179,178,
+f103r,2,12,sar,2195,2301,106,
+f103r,2,13,ain,2311,2380,69,
+f103r,2,14,ok??,2387,2449,62,nejiste oddeleni: prava hrana (kontrolni cteni slucuje s nasledujicim tokenem)
+f103r,2,15,chedy,2456,2553,97,nejiste oddeleni: leva hrana (kontrolni cteni slucuje s predchozim tokenem)
+f103r,3,1,yshdain,324,569,245,nejiste oddeleni: prava hrana (kontrolni cteni slucuje s nasledujicim tokenem)
+f103r,3,2,sheek,592,740,148,nejiste oddeleni: obe hrany (kontrolni cteni deli token jinak)
+f103r,3,3,cheoty,754,938,184,nejiste oddeleni: leva hrana (kontrolni cteni posunuto)
+f103r,3,4,eeokal,943,1123,180,
+f103r,3,5,chedy,1132,1271,139,nejiste oddeleni: prava hrana (kontrolni cteni slucuje s nasledujicim tokenem)
+f103r,3,6,chckhy,1280,1447,167,nejiste oddeleni: leva hrana (kontrolni cteni slucuje s predchozim tokenem)
+f103r,3,7,or,1460,1539,79,"nejiste oddeleni: prava hrana (kontrolni cteni slucuje s nasledujicim tokenem); pojmenovane cteni vratilo i druhy box na radku nize, pouzit box z tohoto radku"
+f103r,3,8,orol,1548,1678,130,nejiste oddeleni: obe hrany (kontrolni cteni slucuje s okolnimi tokeny)
+f103r,3,9,okaiin,1687,1885,198,nejiste oddeleni: leva hrana (kontrolni cteni posunuto)
+f103r,3,10,eeal,1895,2070,175,nejiste oddeleni: prava hrana (kontrolni cteni slucuje s predchozim tokenem)
+f103r,3,11,ot,2080,2163,83,nejiste oddeleni: leva hrana (kontrolni cteni posunuto)
+f103r,3,12,kar,2172,2306,134,"nejiste oddeleni: prava hrana (kontrolni cteni slucuje s prazdnym pergamenem); prava hrana upravena podle zvetseneho vyrezu, descender do ~890"
+f103r,3,13,otar,,,,neodděleno: na konci radku neni viditelny dalsi utvar; pojmenovane cteni naslo box na prazdnem pergamenu za koncem radku
+f103r,3,14,cha[l:?],,,,"neodděleno: token neni na radku citelne oddelitelny; pojmenovane cteni naslo shodu az na radku nize, kontrolni cteni na prazdnem pergamenu za okrajem folia (~u 953)"
+f103r,4,1,ychedy,361,562,201,
+f103r,4,2,qokedy,569,754,185,
+f103r,4,3,okedy,763,925,162,
+f103r,4,4,qokeey,934,1132,198,
+f103r,4,5,okey,1142,1285,143,
+f103r,4,6,chdar,1294,1456,162,
+f103r,4,7,ol,1465,1548,83,
+f103r,4,8,loty,1557,1687,130,
+f103r,4,9,chedaraly<$>,1696,1909,213,"kontrolni cteni rozdeli token na dva boxy (630-688 a 692-722), spojeno do jednoho"
+f103r,5,1,<%>pocharal,308,666,358,nejiste oddeleni: prava hrana (kontrolni cteni deli token jinak)
+f103r,5,2,okedar,700,966,266,nejiste oddeleni: obe hrany (kontrolni cteni deli token jinak)
+f103r,5,3,shedy,,,,"neoddeleno: nejista mezera; pojmenovane cteni naslo shodu na radku nize, kontrolni cteni naznacuje ~278-352, ale hranice s okolnimi tokeny nejsou spolehlive"
+f103r,5,4,oteey,1186,1359,173,nejiste oddeleni: obe hrany (kontrolni cteni posunuto)
+f103r,5,5,qokey,1382,1578,196,nejiste oddeleni: prava hrana (kontrolni cteni slucuje s nasledujicim tokenem)
+f103r,5,6,lkar,1578,1775,197,nejiste oddeleni: obe hrany (kontrolni cteni slucuje s okolnimi tokeny)
+f103r,5,7,sheeky,,,,"neoddeleno: nejista mezera; pojmenovane cteni naslo shodu na radku nize, kontrolni cteni naznacuje ~622-708, ale hranice nejsou spolehlive"
+f103r,5,8,okalor,1959,2179,220,
+f103r,5,9,shedy,2179,2317,138,
+f103r,5,10,yt???,,,,skvrna: necitelne; pojmenovane cteni naslo shodu na radku nize
+f103r,5,11,rkar,,,,skvrna: necitelne; pojmenovane cteni naslo shodu na radku vyse
+f103r,5,12,ota?,,,,skvrna: necitelne; pojmenovane cteni naslo shodu na radku nize
+f103r,5,13,okdy,,,,skvrna: necitelne; pojmenovane cteni naslo shodu na radku vyse
+f103r,6,1,ocheey,481,643,162,"kontrolni cteni z celeho pasma prvni token preskocilo a posunulo se; kontrolou je cteni ze zvetseneho vyrezu, hrany souhlasi do 25"
+f103r,6,2,dain,654,758,104,
+f103r,6,3,shek,781,920,139,
+f103r,6,4,okeedy,931,1128,197,
+f103r,6,5,okey,1139,1278,139,
+f103r,6,6,shedy,1290,1417,127,
+f103r,6,7,qokealdy,1428,1539,111,nejiste oddeleni: prava hrana opravena podle vyrezu (pojmenovane cteni z celeho pasma 610); kontrolni cteni z celeho pasma posunuto
+f103r,6,8,shcthy,,,,"skvrna: necitelne; prava polovina radku ve skvrne, pojmenovane cteni rozptyleno pres vice radku"
+f103r,6,9,qotedy,,,,"skvrna: necitelne; prava polovina radku ve skvrne, cteni se neshoduji"
+f103r,6,10,qoto???,,,,"skvrna: necitelne; prava polovina radku ve skvrne, cteni se neshoduji"
+f103r,6,11,ota,,,,"skvrna: necitelne; prava polovina radku ve skvrne, cteni se neshoduji"
+f103r,6,12,???,,,,"skvrna: necitelne; prava polovina radku ve skvrne, cteni se neshoduji"
+f103r,6,13,san,,,,"neoddeleno: na konci radku jen slabe citelne utvary ve skvrne, cteni se neshoduji"
+f103r,6,14,am,,,,"neoddeleno: na konci radku jen slabe citelne utvary ve skvrne, cteni se neshoduji"
+f104r,1,1,<%>pchdar,347,654,307,slouceno: moje pojmenovane cteni 42-175; subagentem zaznamenane 0-128 zahozeno (posun po vyrezu)
+f104r,1,2,chedy,654,825,171,slouceno: moje 175-260; pojmenovane cteni subagenta (prava hrana 238)
+f104r,1,3,char,851,971,120,moje pojmenovane cteni 260-312
+f104r,1,4,qopchedy,1019,1280,261,"prumer dvou pojmenovanych cteni: subagent 328-452, moje 338-440; zaznamenanych 260-516 zahozeno (591 px, dva utvary)"
+f104r,1,5,ocphedy,1301,1497,196,"prumer pojmenovanych cteni: subagent 452-552, moje 458-535; spolecna hrana se slotem 6 v 540"
+f104r,1,6,qopchedy,1497,1754,257,moje pojmenovane cteni 545-635; spolecna hrana se sloty 5 a 7 (stred prekryvu/mezery)
+f104r,1,7,shedaiin,1754,1943,189,subagent 667-734; spolecne hrany se sloty 6 a 8 (stred)
+f104r,1,8,oteeochey,1943,2167,224,"prumer: moje 735-835, subagent 729-831; spolecne hrany (stred)"
+f104r,1,9,qopchedy,2167,2398,231,"prumer: moje 830-948, subagent 822-918; spolecne hrany (stred)"
+f104r,1,10,sain,2398,2558,160,"prumer: moje 940-998, subagent 918-1000; prava hrana u okraje pasu (2560)"
+f104r,2,1,o,361,407,46,nejiste oddeleni: prava hrana (kontrolni cteni slucuje s nasledujicim tokenem)
+f104r,2,2,ar,412,523,111,nejiste oddeleni: obe hrany (kontrolni cteni deli token jinak)
+f104r,2,3,aiin,532,647,115,
+f104r,2,4,yteeody,657,920,263,
+f104r,2,5,cheedaiin,929,1192,263,nejiste oddeleni: prava hrana (kontrolni cteni deli token jinak)
+f104r,2,6,cheodar,1202,1463,261,nejiste oddeleni: leva hrana (kontrolni cteni posunuto)
+f104r,2,7,s,1472,1516,44,
+f104r,2,8,aiin,1525,1694,169,
+f104r,2,9,chey,1705,1855,150,
+f104r,2,10,tair,1867,2006,139,
+f104r,2,11,os,2017,2086,69,nejiste oddeleni: prava hrana (kontrolni cteni slucuje s nasledujicim tokenem)
+f104r,2,12,aiin,2098,2237,139,
+f104r,2,13,chcthedy,2248,2421,173,
+f104r,2,14,teedaram,2433,2555,122,
+f104r,3,1,daiir,292,534,242,pojmenovane cteni naslo shodu na radku vyse; pouzit box kontrolniho cteni (stredni pasmo); spolecna hrana upravena na stred prekryvu (534)
+f104r,3,2,o,534,562,28,nejiste oddeleni: prava hrana (kontrolni cteni posunuto); spolecna hrana upravena na stred prekryvu (534)
+f104r,3,3,cthedy,592,747,155,nejiste oddeleni: prava hrana (kontrolni cteni slucuje s nasledujicim tokenem)
+f104r,3,4,otech,763,915,152,nejiste oddeleni: leva hrana (kontrolni cteni slucuje s predchozim tokenem)
+f104r,3,5,ykar,925,1077,152,nejiste oddeleni: prava hrana (kontrolni cteni slucuje s nasledujicim tokenem)
+f104r,3,6,otedy,1098,1271,173,nejiste oddeleni: obe hrany (kontrolni cteni deli token jinak)
+f104r,3,7,otody,1294,1456,162,nejiste oddeleni: leva hrana (kontrolni cteni slucuje s predchozim tokenem)
+f104r,3,8,qoteeor,1493,1687,194,
+f104r,3,9,yteeody,1710,1895,185,
+f104r,3,10,oteedy,,,,"skvrna: necitelne; prava cast radku ve skvrne, pojmenovane cteni naslo shodu na radku vyse"
+f104r,3,11,aky,,,,"skvrna: necitelne; prava cast radku ve skvrne, pojmenovane cteni naslo shodu na radku vyse"
+f104r,3,12,okal,,,,"skvrna: necitelne; prava cast radku ve skvrne, pojmenovane cteni naslo shodu na radku vyse"
+f104r,3,13,daram,,,,"skvrna: necitelne; prava cast radku ve skvrne, pojmenovane cteni naslo shodu na radku nize"
+f104r,4,1,o,319,386,67,spolecna hrana upravena na stred prekryvu (386)
+f104r,4,2,l,386,435,49,spolecna hrana upravena na stred prekryvu (386)
+f104r,4,3,sheedy,435,677,242,pojmenovane cteni naslo shodu na radku vyse; pouzit box kontrolniho cteni
+f104r,4,4,qokeedy,689,1001,312,
+f104r,4,5,chedal,1047,1324,277,"nejiste oddeleni: obe hrany (kontrolni cteni deli token jinak); pojmenovane cteni vratilo i druhy box na radku nize, pouzit box z tohoto radku"
+f104r,4,6,qodaiin,1336,1636,300,nejiste oddeleni: leva hrana (kontrolni cteni slucuje s predchozim tokenem)
+f104r,4,7,qodaiin,1671,1982,311,
+f104r,4,8,chry<$>,2186,2521,335,token zmeren ze zvetseneho vyrezu praveho konce (chry 838-923 + znacka <$>: 929-983); pojmenovane cteni z celeho pasma pro token nevratilo zadny box
+f104r,5,1,<%>kchdal,377,677,300,"mereno podle kontrolniho cteni; pojmenovane cteni posunuto (100-210), minulo tah <%>"
+f104r,5,2,qotaiin,689,920,231,mereno podle kontrolniho cteni; pojmenovane cteni posunuto (215-355)
+f104r,5,3,qoshedy,943,1162,219,mereno podle kontrolniho cteni; pojmenovane cteni posunuto (365-495)
+f104r,5,4,ol,1179,1266,87,mereno podle kontrolniho cteni; pojmenovane cteni posunuto (505-560)
+f104r,5,5,chl,1294,1417,123,mereno podle kontrolniho cteni; pojmenovane cteni posunuto (575-650)
+f104r,5,6,ol,1433,1539,106,mereno podle kontrolniho cteni; pojmenovane cteni posunuto (660-715)
+f104r,5,7,cheda{iph}y,1562,1786,224,mereno podle kontrolniho cteni; pojmenovane cteni posunuto (735-875)
+f104r,5,8,al,1802,1978,176,mereno podle kontrolniho cteni; pojmenovane cteni posunuto (880-935)
+f104r,5,9,lod,2001,2209,208,mereno podle kontrolniho cteni; pojmenovane cteni posunuto (940-1000)
+f104r,5,10,pchdair,2232,2375,143,mereno podle kontrolniho cteni; pojmenovane cteni naslo shodu na radku nize (880-1000)
+f104r,5,11,opchdy,2394,2514,120,mereno podle kontrolniho cteni; pojmenovane cteni naslo shodu na radku nize (620-750)
+f104r,5,12,qod,2518,2560,42,mereno podle kontrolniho cteni; pojmenovane cteni naslo shodu na radku nize (585-690); token useknut okrajem pasu (x_max je dolni odhad)
+f104r,6,1,y,414,477,63,mereno podle kontrolniho cteni na zvetsenem vyrezu; pojmenovane cteni naslo shodu na spatnem miste (aiin); spolecna hrana upravena na stred prekryvu (477)
+f104r,6,2,cheeody,477,705,228,mereno podle kontrolniho cteni na zvetsenem vyrezu; prava hrana nejista (pojmenovane 64-221); spolecna hrana upravena na stred prekryvu (705); spolecna hrana upravena na stred prekryvu (477)
+f104r,6,3,aiin,705,861,156,mereno podle kontrolniho cteni na zvetsenem vyrezu; nejiste oddeleni (pojmenovane 248-334); spolecna hrana upravena na stred prekryvu (705); spolecna hrana upravena na stred prekryvu (861)
+f104r,6,4,lkar,861,1216,355,"leva hrana podle kontrolniho cteni, prava hrana podle stredniho vyrezu; nejiste oddeleni (pojmenovane 345-454, kontrolni 263-353); spolecna hrana upravena na stred prekryvu (861)"
+f104r,6,5,cheeo,1246,1428,182,mereno podle kontrolniho cteni na strednim vyrezu; pojmenovane cteni naslo shodu na spatnem miste (ockhedy)
+f104r,6,6,dain,1447,1615,168,mereno podle kontrolniho cteni na strednim vyrezu; pojmenovane cteni posunuto (536-626); spolecna hrana upravena na stred prekryvu (1615)
+f104r,6,7,ockhedy,1615,1788,173,mereno podle kontrolniho cteni na zvetsenem vyrezu; pojmenovane cteni naslo shodu na spatnem miste (cheeo); spolecna hrana upravena na stred prekryvu (1788); spolecna hrana upravena na stred prekryvu (1615)
+f104r,6,8,qokeedy,1788,1948,160,mereno podle kontrolniho cteni na zvetsenem vyrezu; pojmenovane cteni naslo shodu na spatnem miste (dain); spolecna hrana upravena na stred prekryvu (1788)
+f104r,6,9,qotain,1948,2059,111,leva hrana odvozena od konce qokeedy (pravy okraj pasu usekl zacatek slova); prava hrana podle pojmenovaneho cteni; skvrna
+f104r,6,10,otchdy,2077,2232,155,mereno podle kontrolniho cteni na pravem vyrezu; nejiste oddeleni (pojmenovane 801-874); skvrna
+f104r,6,11,otain,2237,2384,147,mereno podle kontrolniho cteni na pravem vyrezu; nejiste oddeleni (pojmenovane 868-928); skvrna
+f104r,6,12,chedam,2391,2551,160,"mereno podle pojmenovaneho cteni na pravem vyrezu; skvrna, slovo castecne necitelne"
