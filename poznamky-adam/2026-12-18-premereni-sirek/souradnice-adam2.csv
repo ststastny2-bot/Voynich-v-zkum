@@ -1,0 +1,147 @@
+folio,radek,slot,token,x_min,x_max,sirka,poznamka
+f103r,1,1,<%>pchedal,333,501,168,vyrez z-L1a (250-650)
+f103r,1,2,shdy,512,624,112,vyrez z-L1a (250-650)
+f103r,1,3,ytechypchy,632,931,299,vyrez z-L1b (600-1050); leva hrana opravena na 632 podle zoomu 580-700
+f103r,1,4,otey,966,1075,109,vyrez z-L1a3 (900-1350)
+f103r,1,5,?lshey,1101,1247,146,vyrez z-L1a3 (900-1350)
+f103r,1,6,qoteey,1280,1435,155,vyrez z-L1qoteey (1200-1550)
+f103r,1,7,qotal,1470,1575,105,vyrez z-L1a4 (1300-1700); prava hrana podle mrizky 1500-1650
+f103r,1,8,shedy,1585,1735,150,vyrez zoom 1450-1800; leva hrana podle mrizky 1500-1650
+f103r,1,9,yshdal,1760,1934,174,vyrez zoom 1600-2000
+f103r,1,10,dain,1942,2042,100,vyrez zoom 1900-2300
+f103r,1,11,okal,2062,2174,112,vyrez zoom 1900-2300
+f103r,1,12,daldy,2197,2348,151,vyrez z-L1a6 (2100-2560)
+f103r,2,1,dain,350,443,93,visualne podle zoomu 330-540; ohraniceni minulo pocatecni d
+f103r,2,2,shek,463,555,92,vyrez z-L2-shek (450-820)
+f103r,2,3,ch{cphh}dy,570,768,198,vyrez z-L2-shek; prava hrana = spicka ocasu y podle zoomu 690-800
+f103r,2,4,daloky,793,938,145,vyrez z-L2b (570-970); shoda s vyr-c2
+f103r,2,5,opchedy,979,1131,152,vyrez z-L2c (890-1290)
+f103r,2,6,peshol,1135,1277,142,vyrez z-L2c (890-1290)
+f103r,2,7,chep,1310,1416,106,vyrez z-L2d (1210-1610); hranice s ar 1416
+f103r,2,8,ar,1416,1468,52,vyrez z-L2d (1210-1610)
+f103r,2,9,otchy,1475,1615,140,cteni podle mrizky na zoomu 1440-1680; ohraniceni pletlo s qotal z L1
+f103r,2,10,sal,1626,1721,95,vyrez z-L2-sal (1600-1820)
+f103r,2,11,lkeey,1745,1869,124,vyrez z-L2e (1530-1930)
+f103r,2,12,sar,1876,1988,112,vyrez z-L2f (1850-2250)
+f103r,2,13,ain,1996,2064,68,"vyrez z-L2-ain (1960-2140), prostedni pasmo"
+f103r,2,14,ok??,2088,2206,118,vyrez z-L2f (1850-2250)
+f103r,2,15,chedy,2207,2324,117,vyrez z-L2-chedy (2160-2400)
+f103r,3,1,yshdain,352,516,164,vyrez z-L3z1 (250-650)
+f103r,3,2,sheek,579,695,116,vyrez z-L3-sheek (500-900)
+f103r,3,3,cheoty,714,853,139,vyrez z-L3-sheek (500-900)
+f103r,3,4,eeokal,881,1011,130,vyrez z-L3-eeokal (830-1120)
+f103r,3,5,chedy,1035,1139,104,vyrez z-L3z3 (890-1290)
+f103r,3,6,chckhy,1197,1336,139,vyrez z-L3-chckhy (1150-1420)
+f103r,3,7,or,1364,1412,48,vyrez z-L3z4 (1210-1610)
+f103r,3,8,orol,1440,1560,120,vyrez z-L3z4 (1210-1610)
+f103r,3,9,okaiin,1592,1725,133,leva hrana single-zoom (1560-1700); prava hrana podle mrizky 1560-2400
+f103r,3,10,eeal,1750,1840,90,podle mrizky 1560-2400 (single-zoom selhal)
+f103r,3,11,ot,1870,1935,65,podle mrizky 1560-2400
+f103r,3,12,kar,1976,2059,83,vyrez z-L3-kar (1940-2070)
+f103r,3,13,otar,2080,2155,75,"vyrez z-L3-otar (2030-2200); ve skvrne, vyssi nejistota"
+f103r,3,14,cha[l:?],2200,2276,76,"vyrez z-L3-cha2 (2140-2320, pasmo y320-410)"
+f103r,4,1,ychedy,366,516,150,vyrez z-L4-ychedy (340-560)
+f103r,4,2,qokedy,542,680,138,vyrez zoom 540-730
+f103r,4,3,okedy,710,831,121,vyrez z-L4-okedy (690-860)
+f103r,4,4,qokeey,846,996,150,vyrez z-L4-qokeey (830-1140)
+f103r,4,5,okey,1010,1119,109,vyrez z-L4-qokeey (830-1140)
+f103r,4,6,chdar,1136,1244,108,vyrez z-L4z3 (890-1290)
+f103r,4,7,ol,1253,1298,45,vyrez z-L4-ol (1230-1340)
+f103r,4,8,loty,1329,1449,120,vyrez z-L4z4 (1210-1610)
+f103r,4,9,chedaraly<$>,1471,1725,254,vyrez z-L4z5 (1440-1900); za slovem neni dalsi znacka videt
+f103r,5,1,<%>pocharal,342,538,196,"vyrez z-L5z1 (250-650); <%> = sibenice, hvezda v okraji neni soucasti"
+f103r,5,2,okedar,596,734,138,vyrez z-L5z2 (570-970)
+f103r,5,3,shedy,742,846,104,vyrez z-L5z2 (570-970)
+f103r,5,4,oteey,900,1018,118,vyrez z-L5z3 (890-1290)
+f103r,5,5,qokey,1044,1144,100,vyrez z-L5z3 (890-1290)
+f103r,5,6,lkar,1178,1318,140,"vyrez z-L5z3+z-L5z4 (890-1290, 1210-1610)"
+f103r,5,7,sheeky,1322,1474,152,vyrez z-L5z4 (1210-1610)
+f103r,5,8,okalor,1490,1645,155,"vyrez z-L5z4+z-L5z5 (1210-1610, 1530-1930)"
+f103r,5,9,shedy,1661,1781,120,vyrez z-L5z5 (1530-1930)
+f103r,5,10,yt???,,,,"NEMERITELNE: ve skvrne, ohraniceni nic nenaslo (2 pokusy); hranice nelze spolehlive urcit; lezi mezi shedy (1781) a rkar (1928)"
+f103r,5,11,rkar,1928,2040,112,vyrez z-L5z6 (1850-2250); prava hrana podle mrizky
+f103r,5,12,ota?,2050,2180,130,"leva hrana podle mrizky; prava hrana smluvne 2180 (znaky se vertikalne prolinaji s okdy, skutecne ~2202)"
+f103r,5,13,okdy,2180,2290,110,podle mrizky 2130-2340; leva hrana smluvne 2180 (skutecne ~2160)
+f103r,6,1,ocheey,378,530,152,vyrez z-L6z1 (250-650); prava hrana opravena podle prekryvu (y-ocas)
+f103r,6,2,dain,550,640,90,vyrez z-L6z1 (250-650)
+f103r,6,3,shek,684,766,82,vyrez z-L6z2 (570-970)
+f103r,6,4,okeedy,786,908,122,vyrez z-L6z2 (570-970)
+f103r,6,5,okey,958,1078,120,vyrez z-L6z3 (890-1290)
+f103r,6,6,shedy,1086,1210,124,vyrez z-L6z3 (890-1290)
+f103r,6,7,qokealdy,1215,1404,189,vyrez z-L6z4 (1210-1610)
+f103r,6,8,shcthy,1438,1554,116,vyrez z-L6z4 (1210-1610)
+f103r,6,9,qotedy,1602,1738,136,vyrez z-L6z5 (1530-1930)
+f103r,6,10,qoto???,1774,1846,72,"vyrez z-L6z5 (1530-1930); jen viditelna cast qoto, znaky ??? ve skvrne necitelne, prava hrana nejista"
+f103r,6,11,ota,,,,NEMERITELNE: ve skvrne necitelne; ohraniceni naslo jen slova radku 7 (spatny radek)
+f103r,6,12,???,,,,NEMERITELNE: ve skvrne necitelne; ohraniceni naslo jen slova radku 7
+f103r,6,13,san,,,,NEMERITELNE: ve skvrne necitelne; ohraniceni naslo jen slova radku 7
+f103r,6,14,am,,,,NEMERITELNE: ve skvrne necitelne; ohraniceni naslo jen slova radku 7
+f104r,1,1,<%>pchdar,339,539,200,vyrez 1
+f104r,1,2,chedy,556,679,123,vyrez 1
+f104r,1,3,char,713,849,136,vyrez 1
+f104r,1,4,qopchedy,881,1124,243,vyrez 1+2; token presahuje hranici vyrezu - sestaveno z obou
+f104r,1,5,ocphedy,1137,1313,176,vyrez 2
+f104r,1,6,qopchedy,1324,1536,212,vyrez 2
+f104r,1,7,shedaiin,1545,1727,182,vyrez 2
+f104r,1,8,oteeochey,1797,2020,223,vyrez 2+3; token presahuje hranici vyrezu - sestaveno z obou
+f104r,1,9,qopchedy,2047,2291,244,vyrez 3
+f104r,1,10,sain,2296,2469,173,vyrez 3
+f104r,2,1,o,357,389,32,vyrez 1
+f104r,2,2,ar,407,466,59,vyrez 1
+f104r,2,3,aiin,474,536,62,vyrez 1
+f104r,2,4,yteeody,541,719,178,vyrez 1
+f104r,2,5,cheedaiin,725,895,170,vyrez 1
+f104r,2,6,cheodar,904,1153,249,vyrez 1+2; token presahuje hranici vyrezu - sestaveno z obou
+f104r,2,7,s,1159,1206,47,vyrez 2
+f104r,2,8,aiin,1212,1272,60,vyrez 2
+f104r,2,9,chey,1278,1419,141,vyrez 2
+f104r,2,10,tair,1425,1498,73,vyrez 2
+f104r,2,11,os,1509,1591,82,vyrez 2
+f104r,2,12,aiin,1627,1709,82,vyrez 2
+f104r,2,13,chcthedy,1722,1898,176,vyrez 2; shluk 1960-2150 bez tokenu (asi vzestupne tahy L3) - overit v L3
+f104r,2,14,teedaram,2220,2475,255,vyrez 3
+f104r,3,1,daiir,367,490,123,vyrez 1
+f104r,3,2,o,497,523,26,vyrez 1
+f104r,3,3,cthedy,543,710,167,vyrez 1
+f104r,3,4,otech,730,856,126,vyrez 1
+f104r,3,5,ykar,868,1010,142,vyrez 1
+f104r,3,6,otedy,1028,1190,162,vyrez 2
+f104r,3,7,otody,1225,1370,145,vyrez 2
+f104r,3,8,qoteeor,1372,1575,203,vyrez 2
+f104r,3,9,yteeody,1580,1810,230,vyrez 2
+f104r,3,10,oteedy,1825,2050,225,vyrez 2+3; token presahuje hranici vyrezu - sestaveno z obou
+f104r,3,11,aky,2100,2200,100,vyrez 3
+f104r,3,12,okal,2241,2370,129,vyrez 3
+f104r,3,13,daram,2400,2512,112,vyrez 3
+f104r,4,1,o,378,410,32,vyrez 1
+f104r,4,2,l,412,440,28,vyrez 1
+f104r,4,3,sheedy,445,628,183,vyrez 1
+f104r,4,4,qokeedy,640,910,270,vyrez 1
+f104r,4,5,chedal,935,1054,119,vyrez 1+2; token presahuje hranici vyrezu - sestaveno z obou
+f104r,4,6,qodaiin,1088,1279,191,vyrez 2
+f104r,4,7,qodaiin,1315,1544,229,vyrez 2
+f104r,4,8,chry<$>,1570,1677,107,vyrez 2; znacka <$> nerozlisena od ocasku y - konec 1677
+f104r,5,1,<%>kchdal,373,565,192,vyrez 1
+f104r,5,2,qotaiin,590,780,190,vyrez 1
+f104r,5,3,qoshedy,795,1045,250,vyrez 1+2; token presahuje hranici vyrezu - sestaveno z obou
+f104r,5,4,ol,1095,1165,70,vyrez 2
+f104r,5,5,chl,1210,1325,115,vyrez 2
+f104r,5,6,ol,1350,1430,80,vyrez 2
+f104r,5,7,cheda{iph}y,1445,1695,250,vyrez 2
+f104r,5,8,al,1700,1768,68,vyrez 2
+f104r,5,9,lod,1793,1860,67,vyrez 3
+f104r,5,10,pchdair,1900,2083,183,vyrez 3
+f104r,5,11,opchdy,2160,2290,130,vyrez 3
+f104r,5,12,qod,2340,2410,70,vyrez 3
+f104r,6,1,y,345,430,85,vyrez 1
+f104r,6,2,cheeody,443,635,192,vyrez 1
+f104r,6,3,aiin,640,693,53,vyrez 1
+f104r,6,4,lkar,735,850,115,vyrez 1
+f104r,6,5,cheeo,,,,NELZE ODDĚLIT: mezi lkar a dain neni na strance samostatne slovo cheeo; slovo na 875-1000 je dain (tvar 8am); cheeo pravdepodobne chybi v prepisu nebo splynulo
+f104r,6,6,dain,875,1000,125,vyrez 1
+f104r,6,7,ockhedy,1042,1234,192,vyrez 1+2; token presahuje hranici vyrezu - sestaveno z obou
+f104r,6,8,qokeedy,1264,1460,196,vyrez 2
+f104r,6,9,qotain,1475,1613,138,vyrez 2
+f104r,6,10,otchdy,1639,1790,151,vyrez 2
+f104r,6,11,otain,1807,1986,179,vyrez 2+3; token presahuje hranici vyrezu - sestaveno z obou
+f104r,6,12,chedam,2028,2230,202,vyrez 3
