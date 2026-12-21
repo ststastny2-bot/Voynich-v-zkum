@@ -74,6 +74,24 @@ starého běhu byla přesná):
 - Reprodukční srovnání s test-kody-ukonu.json (tolerance 0,001 nats).
 - main() = pouze validace; původní main() je zachován jako
   main_original() (nespouští se) pro referenci.
+
+Změny Dodatku A.1 (21. 12. 2026, předběžná statická kontrola Dáši,
+#18 komentář 7919054134; kritéria
+test-kody-ukonu-kriteria-dodatek-A1.md, neschváleno):
+- Společná permutační nula váženého kontrastu se staví po
+  jednotlivých replikacích z disjunktních held-out foldů týmiž
+  vahami n_eval; střed a kvantily se počítají z tohoto společného
+  rozdělení. Staré sloučení (průměr kvantilů foldů) zůstává jen
+  jako null_legacy / null_star_legacy pro srovnatelnost, ne jako
+  kalibrace. Necentrované ΔLL se zachovává pro reprodukční bránu.
+- Počty skupin s alespoň dvěma různými hodnotami V a podíl jejich
+  párů se evidují vedle počtu skupin velikosti >= 2; poziční nula
+  je degenerovaná i při podílu párů s >= 2 různými V pod 0,05
+  a pak je poziční kontrola nefunkční (funkcni je False).
+- F120: fnum je pořadové číslo bloku v souboru, ne hash(ref);
+  kontrola jedinečnosti referencí. Reprodukční brána vyžaduje
+  přítomnost všech povinných hodnot s ok=True; chybějící hodnota
+  bránu shodí, nevynechá se.
 """
 import collections
 import hashlib
@@ -649,6 +667,10 @@ def run_contrast(train_pairs, eval_pairs, family, direction,
             nulls = con.permutation_null(feat_ev, n_perm)
         null = null_stats(nulls)
         res["null"] = null
+        # jednotlivé permutační realizace pro společnou nulu
+        # váženého kontrastu (Dodatek A.1 §1); do JSON se
+        # nevybírají (_pick), slouží jen ke sloučení ve crossfitu
+        res["null_reps"] = np.asarray(nulls, dtype=np.float64)
         boot = bootstrap_ci(ll1v, ll0v, feat_ev["folio"])
         res["boot"] = boot
         # centrování na střed nuly (Dodatek A §2)
@@ -670,6 +692,49 @@ def run_contrast(train_pairs, eval_pairs, family, direction,
 
 
 # ------------------------------------------------------------------ kontroly
+def _merge_nulls(outs, n_tot):
+    """Sloučení permutačních nul disjunktních held-out foldů
+    (Dodatek A.1 §1): společná nula váženého kontrastu se staví
+    po jednotlivých replikacích — pro každou replikaci i se
+    vezme vážený průměr nul foldů týmiž vahami n_eval jako
+    u pozorovaného ΔLL; střed a kvantily se pak počítají
+    z tohoto společného nulového rozdělení. Párování replikací
+    podle indexu: foldy mají disjunktní folia a každý fold
+    používá čerstvý default_rng(42), takže i-tá dvojice je
+    jeden společný tah nulového rozdělení váženého kontrastu.
+    Staré sloučení (průměr kvantilů foldů) se vrací zvlášť
+    jako `legacy` jen pro srovnatelnost s původním během —
+    není to kalibrace a nesmí se prohlašovat za ni."""
+    w = [o["n_eval"] / n_tot for o in outs]
+    reps = sum(wi * np.asarray(o["null_reps"], dtype=np.float64)
+               for wi, o in zip(w, outs))
+    null = null_stats(reps)
+    null_star = {"mean": 0.0,
+                 "sd": float(null["sd"]),
+                 "p2.5": float(null["p2.5"] - null["mean"]),
+                 "p95": float(null["p95"] - null["mean"]),
+                 "p97.5": float(null["p97.5"] - null["mean"]),
+                 "max": float(null["max"] - null["mean"]),
+                 "n": null["n"]}
+    legacy = {"mean": float(np.mean(
+        [o["null"]["mean"] for o in outs])),
+        "p95": float(np.mean([o["null"]["p95"] for o in outs])),
+        "p2.5": float(np.mean([o["null"]["p2.5"] for o in outs])),
+        "p97.5": float(np.mean(
+            [o["null"]["p97.5"] for o in outs])),
+        "fold_nulls": [o["null"] for o in outs]}
+    legacy_star = {"mean": 0.0,
+                   "p95": float(np.mean(
+                       [o["null_star"]["p95"] for o in outs])),
+                   "p2.5": float(np.mean(
+                       [o["null_star"]["p2.5"] for o in outs])),
+                   "p97.5": float(np.mean(
+                       [o["null_star"]["p97.5"] for o in outs])),
+                   "fold_null_stars": [o["null_star"]
+                                       for o in outs]}
+    return null, null_star, legacy, legacy_star
+
+
 def split_calib_folds(pairs):
     """Kalibrační folia na poloviny: prvních 9 vs. posledních 10
     v pevném pořadí CALIB."""
@@ -683,7 +748,10 @@ def crossfit(pairs, family, direction, positional, feat_kind="var",
              n_perm=NPERM, perm_null=True):
     """2-násobné křížové dělení kalibračních párů: trénink A /
     test B a naopak; ΔLL i ΔLL* sloučeny váženým průměrem;
-    nuly sloučeny (průměr statistik foldů, jako v původním běhu).
+    nuly sloučeny po jednotlivých replikacích do společné
+    nuly váženého kontrastu (Dodatek A.1 §1); staré sloučení
+    (průměr kvantilů foldů) je uloženo zvlášť jako legacy
+    jen pro srovnatelnost s původním během.
     Vrací dict (včetně dll_star, null_star, boot_star, počtů
     permutovatelných skupin a tabulky po foliích)."""
     a, b = split_calib_folds(pairs)
@@ -723,30 +791,18 @@ def crossfit(pairs, family, direction, positional, feat_kind="var",
     if per_folio:
         res["per_folio"] = per_folio
     if perm_null:
-        # sloučená nula: průměr nul obou foldů (každá 2 000)
-        means = [o["null"]["mean"] for o in outs]
-        p95s = [o["null"]["p95"] for o in outs]
-        res["null"] = {"mean": float(np.mean(means)),
-                       "p95": float(np.mean(p95s)),
-                       "p2.5": float(np.mean(
-                           [o["null"]["p2.5"] for o in outs])),
-                       "p97.5": float(np.mean(
-                           [o["null"]["p97.5"] for o in outs])),
-                       "fold_nulls": [o["null"] for o in outs]}
-        # centrované: vážený průměr dll_star foldů; nula* je
-        # průměr nul* foldů (její střed je 0 z konstrukce)
+        # společná nula váženého kontrastu po replikacích
+        # (Dodatek A.1 §1); staré sloučení jen jako legacy
+        null, null_star, legacy, legacy_star = _merge_nulls(
+            outs, n_tot)
+        res["null"] = null
+        res["null_star"] = null_star
+        res["null_legacy"] = legacy
+        res["null_star_legacy"] = legacy_star
+        # centrované: vážený průměr dll_star foldů
         dll_star = sum(o["dll_star"] * o["n_eval"]
                        for o in outs) / n_tot
         res["dll_star"] = float(dll_star)
-        res["null_star"] = {
-            "mean": 0.0,
-            "p95": float(np.mean(
-                [o["null_star"]["p95"] for o in outs])),
-            "p2.5": float(np.mean(
-                [o["null_star"]["p2.5"] for o in outs])),
-            "p97.5": float(np.mean(
-                [o["null_star"]["p97.5"] for o in outs])),
-            "fold_null_stars": [o["null_star"] for o in outs]}
         # bootstrap ΔLL*: centrované párové hodnoty po foldech
         # (každý fold centrován vlastním středem nuly)
         d_star_all = np.concatenate([
@@ -886,19 +942,42 @@ def permute_v_within_pos(feat, rng):
 
 def permutable_group_stats(feat, key):
     """Počty skutečně permutovatelných skupin pro daný klíč
-    (Dodatek A §5): celkový počet skupin, počet skupin velikosti
-    >= 2, počet párů v nich a podíl párů, které se permutací
-    mohou změnit."""
+    (Dodatek A §5, Dodatek A.1 §2): celkový počet skupin, počet
+    skupin velikosti >= 2, počet párů v nich a podíl párů, které
+    se permutací mohou změnit; navíc počet skupin s alespoň dvěma
+    různými hodnotami V, počet párů v nich a jejich podíl.
+    Skupina velikosti >= 2 s jedinou hodnotou V se permutací
+    nezmění — její příspěvek k nule je pevný, stejně jako
+    u skupiny velikosti 1."""
+    v = np.asarray(feat["v"])
+    key = np.asarray(key)
     _, counts = np.unique(key, return_counts=True)
     perm = counts >= 2
     n_pairs_perm = int(counts[perm].sum())
     n_total = int(counts.sum())
+    # skupiny s >= 2 různými hodnotami V (Dodatek A.1 §2):
+    # v setřídění podle (klíč, V) má taková skupina dva sousedy
+    # se stejným klíčem a různým V
+    order = np.lexsort((v, key))
+    ks, vs = key[order], v[order]
+    if len(ks) > 1:
+        adj = (ks[1:] == ks[:-1]) & (vs[1:] != vs[:-1])
+        _, gid = np.unique(key, return_inverse=True)
+        groups_two_v = np.unique(gid[order][:-1][adj])
+    else:
+        groups_two_v = np.array([], dtype=np.int64)
+    n_two_v = int(len(groups_two_v))
+    n_pairs_two_v = int(counts[groups_two_v].sum()) if n_two_v else 0
     return {"n_skupin": int(len(counts)),
             "n_permutovatelnych": int(perm.sum()),
             "n_paru_v_permutovatelnych": n_pairs_perm,
             "n_paru_celkem": n_total,
             "podil_paru_permutovatelnych":
-                float(n_pairs_perm / n_total) if n_total else 0.0}
+                float(n_pairs_perm / n_total) if n_total else 0.0,
+            "n_skupin_s_2_ruznych_V": n_two_v,
+            "n_paru_v_skupinach_s_2_ruznych_V": n_pairs_two_v,
+            "podil_paru_s_2_ruznych_V":
+                float(n_pairs_two_v / n_total) if n_total else 0.0}
 
 
 def _sum_perm_stats(stats_list):
@@ -906,13 +985,20 @@ def _sum_perm_stats(stats_list):
     disjunktní folia, skupiny se přes foldy neslučují)."""
     n_pairs = sum(s["n_paru_v_permutovatelnych"] for s in stats_list)
     n_tot = sum(s["n_paru_celkem"] for s in stats_list)
+    n_pairs_two_v = sum(s["n_paru_v_skupinach_s_2_ruznych_V"]
+                        for s in stats_list)
     return {"n_skupin": sum(s["n_skupin"] for s in stats_list),
             "n_permutovatelnych": sum(
                 s["n_permutovatelnych"] for s in stats_list),
             "n_paru_v_permutovatelnych": n_pairs,
             "n_paru_celkem": n_tot,
             "podil_paru_permutovatelnych":
-                float(n_pairs / n_tot) if n_tot else 0.0}
+                float(n_pairs / n_tot) if n_tot else 0.0,
+            "n_skupin_s_2_ruznych_V": sum(
+                s["n_skupin_s_2_ruznych_V"] for s in stats_list),
+            "n_paru_v_skupinach_s_2_ruznych_V": n_pairs_two_v,
+            "podil_paru_s_2_ruznych_V":
+                float(n_pairs_two_v / n_tot) if n_tot else 0.0}
 
 
 def per_folio_dll_star(ll1, ll0, folios, null_mean):
@@ -1020,8 +1106,13 @@ def f120_pairs(path):
     (páry, počet bloků). Slova: whitespace, malá písmena,
     ořezaná interpunkce; jen tokeny s aspoň jedním písmenem."""
     texts, order = load_f120(path)
+    if len(order) != len(set(order)):
+        raise ValueError("F120: opakovaná reference bloku")
     pairs = []
-    for ref in order:
+    # fnum = pořadové číslo bloku v souboru (Dodatek A.1 §3):
+    # deterministické napříč procesy; dříve hash(ref) % 100000,
+    # což Python mezi procesy solí a ořez mohl sloučit různé bloky
+    for idx, ref in enumerate(order):
         toks = []
         for raw in texts[ref].split():
             t = raw.strip(PUNCT).lower()
@@ -1029,7 +1120,7 @@ def f120_pairs(path):
                 toks.append(t)
         for k in range(len(toks) - 1):
             pairs.append({"w_left": toks[k], "w_right": toks[k + 1],
-                          "fnum": hash(ref) % 100000,
+                          "fnum": idx,
                           "L": "?", "section": "F120",
                           "pos_left": k, "n_words": len(toks),
                           "page": ref, "_ref": ref})
@@ -1061,10 +1152,12 @@ def crossfit_f120(pairs, family, direction, positional,
                   feat_kind="var", n_perm=NPERM, split_kind="half"):
     """Křížové dělení pro F120 (dělení podle bloků, ne folií).
     split_kind="half" je původní N4; "odd_even" je nová N6
-    (Dodatek A §4.3). Vrací dict včetně dll_star, null_star,
+    (Dodatek A §4.3). Nuly sloučeny po jednotlivých replikacích
+    do společné nuly váženého kontrastu (Dodatek A.1 §1).
+    Vrací dict včetně dll_star, null_star,
     boot_star, počtů permutovatelných skupin a tabulky po
-    blocích (jednotkou je ReF-blok; "folio" je hash refu,
-    jako v původním běhu)."""
+    blocích (jednotkou je ReF-blok; "folio" je pořadové číslo
+    bloku v souboru, Dodatek A.1 §3)."""
     a, b = f120_split(pairs, split_kind)
     outs = []
     for tr, ev in ((a, b), (b, a)):
@@ -1096,25 +1189,17 @@ def crossfit_f120(pairs, family, direction, positional,
             per_folio.update(o["per_folio"])
     if per_folio:
         res["per_folio"] = per_folio
-    res["null"] = {"mean": float(np.mean(
-        [o["null"]["mean"] for o in outs])),
-        "p95": float(np.mean([o["null"]["p95"] for o in outs])),
-        "p2.5": float(np.mean([o["null"]["p2.5"] for o in outs])),
-        "p97.5": float(np.mean(
-            [o["null"]["p97.5"] for o in outs])),
-        "fold_nulls": [o["null"] for o in outs]}
+    # společná nula váženého kontrastu po replikacích
+    # (Dodatek A.1 §1); staré sloučení jen jako legacy
+    null, null_star, legacy, legacy_star = _merge_nulls(
+        outs, n_tot)
+    res["null"] = null
+    res["null_star"] = null_star
+    res["null_legacy"] = legacy
+    res["null_star_legacy"] = legacy_star
     dll_star = sum(o["dll_star"] * o["n_eval"]
                    for o in outs) / n_tot
     res["dll_star"] = float(dll_star)
-    res["null_star"] = {
-        "mean": 0.0,
-        "p95": float(np.mean(
-            [o["null_star"]["p95"] for o in outs])),
-        "p2.5": float(np.mean(
-            [o["null_star"]["p2.5"] for o in outs])),
-        "p97.5": float(np.mean(
-            [o["null_star"]["p97.5"] for o in outs])),
-        "fold_null_stars": [o["null_star"] for o in outs]}
     d_star_all = np.concatenate([
         np.asarray(o["delta_pairs"]) - o["null"]["mean"]
         for o in outs])
@@ -1490,7 +1575,8 @@ def main_original():
 def _pick(res):
     """Vybrané klíče kontrastu pro JSON (bez foldů a bez
     delta_pairs, aby JSON zůstal malý)."""
-    keys = ("dll", "dll_star", "sens", "null", "null_star", "boot",
+    keys = ("dll", "dll_star", "sens", "null", "null_star",
+            "null_legacy", "null_star_legacy", "boot",
             "boot_star", "per_folio", "perm_stats", "perm_stats_pos",
             "n_eval", "n_train")
     return {k: res[k] for k in keys if k in res}
@@ -1503,7 +1589,10 @@ def main():
     Původní soubor test-kody-ukonu.json se NIKDY nezapisuje."""
     out = {"test": "kody-ukonu-dodatekA-validace",
            "kriteria": "test-kody-ukonu-kriteria-dodatek-A.md",
-           "kriteria_stav": "zamčený návrh 20. 12. 2026, neschváleno",
+           "kriteria_dodatek_A1":
+               "test-kody-ukonu-kriteria-dodatek-A1.md",
+           "kriteria_stav": "zamčený návrh Dodatku A 20. 12. 2026 "
+                            "a Dodatku A.1 21. 12. 2026, neschváleno",
            "puvodni_beh": "test-kody-ukonu.json (19.–20. 12. 2026, "
                            "NEROZHODNUTO)",
            "seed": SEED, "seed_pos_null": SEED_POS_NULL,
@@ -1739,8 +1828,12 @@ def main():
                 "N4": f120.get("reprodukce_N4", {}),
                 "N4_pos": f120.get("reprodukce_N4_pos", {}),
             }
-            repro_ok = all(v.get("ok") for v in repro.values()
-                           if v.get("ok") is not None)
+            # reprodukční brána (Dodatek A.1 §3): vyžaduje se
+            # přítomnost VŠECH povinných hodnot s ok=True;
+            # chybějící hodnota (ok=None) bránu neshodí mlčky,
+            # ale shodí ji
+            repro_ok = all(v.get("ok") is True
+                           for v in repro.values())
             rec["reprodukce"] = repro
             # --- V1' (§3.1): P+_rep na ΔLL*
             v1 = (pp["dll_star"] >= THR_V1
@@ -1769,12 +1862,19 @@ def main():
                          for t, v in negs.items()}
             v2 = (not chybi
                   and all(d["ok"] for d in v2_detail.values()))
-            # --- poziční kontrola (§6): hlášeno zvlášť, není bránou
+            # --- poziční kontrola (§6, Dodatek A.1 §2): hlášeno
+            # zvlášť, není bránou; degenerovaná nula = slabá
+            # kontrola bez rozlišovací schopnosti, ne vyloučení
+            # pozičního vysvětlení; funkcni jen když není degenerovaná
             poz_star = pp_poz_pos["dll_star"]
-            poz_frac = pp_poz_pos["perm_stats_pos"][
+            poz_stats = pp_poz_pos["perm_stats_pos"]
+            poz_frac = poz_stats[
                 "podil_paru_permutovatelnych"]
-            poz_degenerovana = bool(poz_frac < 0.05)
-            poz_funkcni = bool(abs(poz_star) <= THR_POS)
+            poz_frac_v = poz_stats["podil_paru_s_2_ruznych_V"]
+            poz_degenerovana = bool(poz_frac < 0.05
+                                    or poz_frac_v < 0.05)
+            poz_funkcni = bool(abs(poz_star) <= THR_POS
+                               and not poz_degenerovana)
             rec["V1_prim"] = bool(v1)
             rec["V1b_stredni"] = bool(v1b)
             rec["V2_prim"] = bool(v2)
@@ -1783,6 +1883,11 @@ def main():
             rec["pozicni"] = {
                 "dll_star_P+_poz": float(poz_star),
                 "podil_permutovatelnych_poz": float(poz_frac),
+                "podil_paru_s_2_ruznych_V_poz": float(poz_frac_v),
+                "n_skupin_s_2_ruznych_V_poz": int(
+                    poz_stats["n_skupin_s_2_ruznych_V"]),
+                "n_paru_v_skupinach_s_2_ruznych_V_poz": int(
+                    poz_stats["n_paru_v_skupinach_s_2_ruznych_V"]),
                 "degenerovana_nula": poz_degenerovana,
                 "funkcni": poz_funkcni}
             rec["valid"] = bool(v1 and v1b and v2 and repro_ok)
@@ -1792,7 +1897,8 @@ def main():
                   f"{pp['boot_star']['p97.5']:.4f}]) V1'={v1}; "
                   f"P+_stredni dll*={pp_s['dll_star']:.4f} "
                   f"V1b'={v1b}; V2'={v2}; "
-                  f"pozicni_funkcni={poz_funkcni}; "
+                  f"pozicni_funkcni={poz_funkcni} "
+                  f"(degenerovana_nula={poz_degenerovana}); "
                   f"reprodukce_ok={repro_ok}; "
                   f"valid={rec['valid']}", flush=True)
             validation[family][name] = rec
