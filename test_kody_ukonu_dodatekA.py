@@ -92,6 +92,24 @@ test-kody-ukonu-kriteria-dodatek-A1.md, neschváleno):
   kontrola jedinečnosti referencí. Reprodukční brána vyžaduje
   přítomnost všech povinných hodnot s ok=True; chybějící hodnota
   bránu shodí, nevynechá se.
+
+Změny Dodatku A.2 (22. 12. 2026, druhá statická kontrola Dáši,
+#18 komentář 7932793693; kritéria
+test-kody-ukonu-kriteria-dodatek-A2.md, neschváleno):
+- Oprava synchronizace permutačních nul: oba foldy crossfitu
+  dosud znovu inicializovaly tentýž seed (42 prostá nula,
+  43 poziční nula), takže `_merge_nulls` párovala korelované
+  realizace podle indexu. Nyní každý fold dostane vlastní
+  deterministický podstream `SeedSequence(42/43).spawn(2)[k]`
+  (prostá / poziční nula zvlášť); párování podle indexu pak
+  spojuje nezávislé tahy součinové nulové distribuce.
+  Staré jednotlivé seedy 42/43 zůstávají výchozí hodnotou
+  pro jednotlivé (nepárované) kontrasty, např. reprodukční
+  diagnostiky a hodnocení na 80 foliích.
+- Prahy, kalibrační folia, NPERM, NBOOT a ostatní kritéria
+  beze změny. Bootstrap se nemění: sloučený bootstrap je
+  jediný čerstvý tah nad spojenými páry, párování podle
+  indexu se ho netýká.
 """
 import collections
 import hashlib
@@ -565,30 +583,36 @@ class Contrast:
         return (float((ll1 - ll0).mean()), sens,
                 float(ll0.mean()), float(ll1.mean()), ll0, ll1)
 
-    def permutation_null(self, feat_ev, n_perm=NPERM):
+    def permutation_null(self, feat_ev, n_perm=NPERM, seed=None):
         """Nulové rozdělení ΔLL: permutace V uvnitř (B, folio),
-        modely pevné. Vrací pole ΔLL."""
+        modely pevné. Vrací pole ΔLL. seed=None znamená starý
+        jednotlivý seed 42 (Dodatek A §6, jen pro jednotlivé
+        nepárované kontrasty); crossfit předává vlastní
+        podstream foldu (Dodatek A.2 §1)."""
         y = feat_ev["y"]
         ll0 = self.m0.logprob(self.keys_m0(feat_ev), y)
         base0 = float(ll0.mean())
         nulls = np.empty(n_perm, dtype=np.float64)
-        rng = np.random.default_rng(SEED)
+        rng = np.random.default_rng(SEED if seed is None else seed)
         for i in range(n_perm):
             fp = permute_v_within(feat_ev, rng)
             ll1 = self.m1.logprob(self.keys_m1(fp), y).mean()
             nulls[i] = float(ll1) - base0
         return nulls
 
-    def permutation_null_pos(self, feat_ev, n_perm=NPERM):
+    def permutation_null_pos(self, feat_ev, n_perm=NPERM, seed=None):
         """Nulové rozdělení ΔLL_pos: permutace V uvnitř
-        (B, folio, POS), seed 43 (Dodatek A §6). Používá se jen
-        pro poziční kontrast (self.positional musí být True);
-        zachovává vazbu V–POS, ničí vazbu V–Y."""
+        (B, folio, POS), starý jednotlivý seed 43 (Dodatek A §6)
+        jen pro jednotlivé nepárované kontrasty; crossfit
+        předává vlastní podstream foldu (Dodatek A.2 §1).
+        Používá se jen pro poziční kontrast (self.positional
+        musí být True); zachovává vazbu V–POS, ničí vazbu V–Y."""
         y = feat_ev["y"]
         ll0 = self.m0.logprob(self.keys_m0(feat_ev), y)
         base0 = float(ll0.mean())
         nulls = np.empty(n_perm, dtype=np.float64)
-        rng = np.random.default_rng(SEED_POS_NULL)
+        rng = np.random.default_rng(
+            SEED_POS_NULL if seed is None else seed)
         for i in range(n_perm):
             fp = permute_v_within_pos(feat_ev, rng)
             ll1 = self.m1.logprob(self.keys_m1(fp), y).mean()
@@ -635,15 +659,33 @@ def bootstrap_ci(ll1, ll0, folios, n_boot=NBOOT):
             "p97.5": float(np.percentile(vals, 97.5))}
 
 
+def _fold_null_seeds(base_seed):
+    """Dva různé deterministické podstreamy pro permutační nuly
+    foldů (Dodatek A.2 §1): SeedSequence(base_seed).spawn(2).
+    Fold k bere k-tý podstream; tahy foldů jsou pak nezávislé,
+    takže párování realizací podle indexu v _merge_nulls
+    spojuje nezávislé tahy součinové nulové distribuce.
+    Prostá a poziční nula mají oddělené odvození (42 / 43)."""
+    return list(np.random.SeedSequence(base_seed).spawn(2))
+
+
+def _fold_null_seed_ints(base_seed):
+    """První slovo stavu každého podstreamu (otisk pro manifest)."""
+    return [int(s.generate_state(1)[0])
+            for s in _fold_null_seeds(base_seed)]
+
+
 def run_contrast(train_pairs, eval_pairs, family, direction,
                  positional, feat_kind="var", n_perm=NPERM,
-                 perm_null=True):
+                 perm_null=True, null_seed=None):
     """Jeden kontrast. Vrací dict s ΔLL, ΔLL* (centrované na střed
     permutační nuly), permutační nulou, citlivostmi, N, počty
     permutovatelných skupin a tabulkou po foliích.
     Pro poziční kontrast je nulou permutace V uvnitř
-    (B, folio, POS), seed 43 (Dodatek A §6); pro prostý kontrast
-    permutace V uvnitř (B, folio), seed 42."""
+    (B, folio, POS); pro prostý kontrast permutace V uvnitř
+    (B, folio). null_seed=None znamená starý jednotlivý seed
+    (42 / 43, Dodatek A §6) — jen pro jednotlivé nepárované
+    kontrasty; crossfit předává podstream foldu (Dodatek A.2 §1)."""
     feats = encode_pair_features([train_pairs, eval_pairs], family,
                                  direction, positional, feat_kind)
     feat_tr, feat_ev = feats
@@ -662,9 +704,11 @@ def run_contrast(train_pairs, eval_pairs, family, direction,
             feat_ev, pos_key(feat_ev))
     if perm_null:
         if positional:
-            nulls = con.permutation_null_pos(feat_ev, n_perm)
+            nulls = con.permutation_null_pos(feat_ev, n_perm,
+                                             seed=null_seed)
         else:
-            nulls = con.permutation_null(feat_ev, n_perm)
+            nulls = con.permutation_null(feat_ev, n_perm,
+                                         seed=null_seed)
         null = null_stats(nulls)
         res["null"] = null
         # jednotlivé permutační realizace pro společnou nulu
@@ -699,9 +743,14 @@ def _merge_nulls(outs, n_tot):
     vezme vážený průměr nul foldů týmiž vahami n_eval jako
     u pozorovaného ΔLL; střed a kvantily se pak počítají
     z tohoto společného nulového rozdělení. Párování replikací
-    podle indexu: foldy mají disjunktní folia a každý fold
-    používá čerstvý default_rng(42), takže i-tá dvojice je
-    jeden společný tah nulového rozdělení váženého kontrastu.
+    podle indexu: každý fold používá vlastní deterministický
+    podstream (Dodatek A.2 §1: SeedSequence(42).spawn(2)
+    pro prostou nulu, SeedSequence(43).spawn(2) pro poziční),
+    takže i-tá dvojice je jeden nezávislý tah součinového
+    nulového rozdělení váženého kontrastu. (Dodatek A.1
+    původně zdůvodňoval párování shodným čerstvým seedem 42
+    v obou foldech — to je chyba: shodný RNG stream tahy
+    synchronizuje, ne osamostatňuje. Opraveno Dodatkem A.2.)
     Staré sloučení (průměr kvantilů foldů) se vrací zvlášť
     jako `legacy` jen pro srovnatelnost s původním během —
     není to kalibrace a nesmí se prohlašovat za ni."""
@@ -749,17 +798,23 @@ def crossfit(pairs, family, direction, positional, feat_kind="var",
     """2-násobné křížové dělení kalibračních párů: trénink A /
     test B a naopak; ΔLL i ΔLL* sloučeny váženým průměrem;
     nuly sloučeny po jednotlivých replikacích do společné
-    nuly váženého kontrastu (Dodatek A.1 §1); staré sloučení
+    nuly váženého kontrastu (Dodatek A.1 §1, podstreamy
+    foldů Dodatek A.2 §1); staré sloučení
     (průměr kvantilů foldů) je uloženo zvlášť jako legacy
     jen pro srovnatelnost s původním během.
     Vrací dict (včetně dll_star, null_star, boot_star, počtů
     permutovatelných skupin a tabulky po foliích)."""
     a, b = split_calib_folds(pairs)
+    null_seeds = _fold_null_seeds(SEED)
+    null_seeds_pos = _fold_null_seeds(SEED_POS_NULL)
     outs = []
-    for tr, ev in ((a, b), (b, a)):
+    for k, (tr, ev) in enumerate(((a, b), (b, a))):
         outs.append(run_contrast(tr, ev, family, direction,
                                  positional, feat_kind, n_perm,
-                                 perm_null))
+                                 perm_null,
+                                 null_seed=(null_seeds_pos[k]
+                                            if positional
+                                            else null_seeds[k])))
     n_tot = sum(o["n_eval"] for o in outs)
     dll = sum(o["dll"] * o["n_eval"] for o in outs) / n_tot
     sens = {}
@@ -1153,16 +1208,22 @@ def crossfit_f120(pairs, family, direction, positional,
     """Křížové dělení pro F120 (dělení podle bloků, ne folií).
     split_kind="half" je původní N4; "odd_even" je nová N6
     (Dodatek A §4.3). Nuly sloučeny po jednotlivých replikacích
-    do společné nuly váženého kontrastu (Dodatek A.1 §1).
+    do společné nuly váženého kontrastu (Dodatek A.1 §1,
+    podstreamy foldů Dodatek A.2 §1).
     Vrací dict včetně dll_star, null_star,
     boot_star, počtů permutovatelných skupin a tabulky po
     blocích (jednotkou je ReF-blok; "folio" je pořadové číslo
     bloku v souboru, Dodatek A.1 §3)."""
     a, b = f120_split(pairs, split_kind)
+    null_seeds = _fold_null_seeds(SEED)
+    null_seeds_pos = _fold_null_seeds(SEED_POS_NULL)
     outs = []
-    for tr, ev in ((a, b), (b, a)):
+    for k, (tr, ev) in enumerate(((a, b), (b, a))):
         outs.append(run_contrast(tr, ev, family, direction,
-                                 positional, feat_kind, n_perm))
+                                 positional, feat_kind, n_perm,
+                                 null_seed=(null_seeds_pos[k]
+                                            if positional
+                                            else null_seeds[k])))
     n_tot = sum(o["n_eval"] for o in outs)
     dll = sum(o["dll"] * o["n_eval"] for o in outs) / n_tot
     sens = {}
@@ -1591,11 +1652,20 @@ def main():
            "kriteria": "test-kody-ukonu-kriteria-dodatek-A.md",
            "kriteria_dodatek_A1":
                "test-kody-ukonu-kriteria-dodatek-A1.md",
-           "kriteria_stav": "zamčený návrh Dodatku A 20. 12. 2026 "
-                            "a Dodatku A.1 21. 12. 2026, neschváleno",
+           "kriteria_dodatek_A2":
+               "test-kody-ukonu-kriteria-dodatek-A2.md",
+           "kriteria_stav": "zamčený návrh Dodatku A 20. 12. 2026, "
+                            "Dodatku A.1 21. 12. 2026 a Dodatku A.2 "
+                            "22. 12. 2026, neschváleno",
            "puvodni_beh": "test-kody-ukonu.json (19.–20. 12. 2026, "
                            "NEROZHODNUTO)",
            "seed": SEED, "seed_pos_null": SEED_POS_NULL,
+           "null_podstreamy": {
+               "odvozeni": "SeedSequence(42).spawn(2) prostá nula; "
+                           "SeedSequence(43).spawn(2) poziční nula; "
+                           "fold k bere k-tý podstream (Dodatek A.2 §1)",
+               "prosta_nula": _fold_null_seed_ints(SEED),
+               "pozicni_nula": _fold_null_seed_ints(SEED_POS_NULL)},
            "seed_p_stredni": SEED_P_STREDNI,
            "seed_p_slaby": SEED_P_SLABY,
            "seed_n5": SEED_N5, "seed_n7": SEED_N7,
