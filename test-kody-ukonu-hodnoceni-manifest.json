@@ -1,0 +1,425 @@
+{
+ "test": "kody-ukonu-hodnoceni",
+ "stav": "NÁVRH",
+ "poznamka": "Návrh manifestu k posouzení (Dodatek B). Hodnoticí běh se nespustí, dokud není Dodatek B zamčen — viz dodatek_B.zamcena_verze (zatím prázdná). Intervaly null_star_validace jsou referenční intervaly z validačního běhu na 19 kalibračních foliích; podmínka NEPODPOŘENO používá vlastní vystředěný 95% permutační interval vypočtený v samotném hodnoticím běhu na 80 foliích.",
+ "dodatek_B": {
+  "stav": "NÁVRH",
+  "navrh_soubor": "test-kody-ukonu-kriteria-dodatek-B-navrh.md",
+  "navrh_sha256": "bb7283ba38ab7fa4a97fe7b4933e7522fdaa2e39419ebdf377bf11b79dfaa8b5",
+  "navrh_zdroj": "/tmp/dodatekB.md — soubor test-kody-ukonu-kriteria-dodatek-B-navrh.md v místní kopii repozitáře (ani v ~/workspace/voynich) zatím chybí; hash návrhu je spočítán z /tmp/dodatekB.md. Před zamčením je třeba návrh do repozitáře uložit a hash ověřit proti souboru v repozitáři.",
+  "zamcena_verze": {
+   "soubor": null,
+   "sha256": null,
+   "datum_zamceni": null
+  }
+ },
+ "kriteria_soubory": {
+  "puvodni": {
+   "soubor": "test-kody-ukonu-kriteria.md",
+   "sha256": "1e3ca0392f480e578d006226cf22c18a5d5d551d34f2e27edb1fb1fe9145f931"
+  },
+  "A": {
+   "soubor": "test-kody-ukonu-kriteria-dodatek-A.md",
+   "sha256": "922b134bbe6014e5327304594723cfac19e1de25f793b688a3522e65ad4fa03f"
+  },
+  "A1": {
+   "soubor": "test-kody-ukonu-kriteria-dodatek-A1.md",
+   "sha256": "2d94b0b722c476662e0b0378e12a93604856fb6ece8d2ff2daa972ea05d0e9ca"
+  },
+  "A2": {
+   "soubor": "test-kody-ukonu-kriteria-dodatek-A2.md",
+   "sha256": "5478ad312a6d8b5e70479a65d415141b7f125257521145ec9fdb893e28a9e255"
+  },
+  "A3": {
+   "soubor": "test-kody-ukonu-kriteria-dodatek-A3.md",
+   "sha256": "9d919172c1a3b5bf17b80af75e6455bf4fc6f2d6b0d858977daf5ff4eb740430"
+  }
+ },
+ "validacni_skript": {
+  "soubor": "test_kody_ukonu_dodatekA.py",
+  "sha256": "8b645f03b3fcde8e98b350e3fde913deec67adca343bd2c6d038c1cd99d22f17"
+ },
+ "hodnotici_skript": {
+  "soubor": "test_kody_ukonu_hodnoceni.py",
+  "cesta": "hidden_files/dodatekB-priprava/test_kody_ukonu_hodnoceni.py",
+  "sha256": "48537698a58257982764638cf8d28eacf448beb0fa2ed201fb90d09fb3452a6f"
+ },
+ "validacni_json": {
+  "soubor": "test-kody-ukonu-dodatekA-validace.json",
+  "sha256": "9097ae57672ea0c3f4e7aa2d05dab919654b09672adae856a0a179ce0a6abcaa",
+  "verdikt_validace": "VALIDOVÁNO"
+ },
+ "zmrazeny_manifest": {
+  "soubor": "test-kody-ukonu.json",
+  "sha256": "0c55e6e762d6f11871c5c13be7a9ec7483bcf6ff5298895e4ec12db3f01c8df0"
+ },
+ "vstupni_data": {
+  "ZL3b": {
+   "soubor": "data/ZL3b-n.txt",
+   "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+  },
+  "IT2a": {
+   "soubor": "data/IT2a-n.txt",
+   "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5"
+  },
+  "F120_dipl": {
+   "soubor": "data-historicke/F120_dipl.txt",
+   "sha256": "65e6d5981d8467d682d9a5c93a0eba6307bdf0339b43a0fc646de710a57762de"
+  }
+ },
+ "kalibracni_folia": [
+  3,
+  5,
+  10,
+  15,
+  17,
+  22,
+  24,
+  29,
+  34,
+  36,
+  46,
+  48,
+  58,
+  82,
+  84,
+  87,
+  96,
+  106,
+  108
+ ],
+ "hodnotici_folia": [
+  1,
+  2,
+  4,
+  6,
+  7,
+  8,
+  9,
+  11,
+  13,
+  14,
+  16,
+  18,
+  19,
+  20,
+  21,
+  23,
+  25,
+  26,
+  27,
+  28,
+  30,
+  31,
+  32,
+  33,
+  35,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  47,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  83,
+  85,
+  86,
+  88,
+  89,
+  90,
+  93,
+  94,
+  95,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  107,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116
+ ],
+ "ocekavane_pocty": {
+  "trojice": {
+   "ZL3b": {
+    "total": 20557,
+    "calib": 3852,
+    "eval": 16705
+   },
+   "IT2a": {
+    "total": 24783,
+    "calib": 4622,
+    "eval": 20161
+   }
+  },
+  "pocty_paru": {
+   "ZL3b": {
+    "kalibrace": 4999,
+    "hodnoceni": 21555
+   },
+   "IT2a": {
+    "kalibrace": 5509,
+    "hodnoceni": 23968
+   }
+  }
+ },
+ "seedy": {
+  "seed": 42,
+  "seed_pos_null": 43,
+  "null_podstreamy": {
+   "odvozeni": "SeedSequence(42).spawn(2) prostá nula; SeedSequence(43).spawn(2) poziční nula; fold k bere k-tý podstream (Dodatek A.2 §1)",
+   "prosta_nula": [
+    2684470948,
+    4091952314
+   ],
+   "pozicni_nula": [
+    3245521287,
+    1692733417
+   ]
+  },
+  "seed_p_stredni": 1042,
+  "seed_p_slaby": 2042,
+  "seed_n5": 3042,
+  "seed_n7": 5042,
+  "p_rep": 0.8,
+  "p_stredni": 0.5,
+  "p_slaby": 0.3,
+  "n_perm": 2000,
+  "n_boot": 1000,
+  "m_prior": 10.0,
+  "alpha": 0.1
+ },
+ "prahy": {
+  "podporeno_dll_star_min": 0.02,
+  "nepodporeno_abs_max": 0.01,
+  "marze_negativni": 0.015
+ },
+ "zmrazene_kontroly": {
+  "i": {
+   "ZL3b": {
+    "P+_rep_dll_star": 0.07758402665998063,
+    "P+_rep_boot_p2.5": 0.06778532424996048,
+    "P+_rep_boot_p97.5": 0.095660329194873,
+    "P+_rep_null_star_validace": [
+     -0.005778569096705131,
+     0.005580103397128977
+    ],
+    "N1": -0.0004933292514487558,
+    "N1_null_star_validace": [
+     -0.0010122488523271155,
+     0.0010812925563962149
+    ],
+    "N2": 4.6932958194028575e-05,
+    "N2_null_star_validace": [
+     -0.00012857316393264165,
+     0.00019168403577202175
+    ],
+    "N3": 0.00017116287580529383,
+    "N3_null_star_validace": [
+     -0.00017801256202234876,
+     0.00019075697139185957
+    ],
+    "N5": -7.519072341721487e-05,
+    "N5_null_star_validace": [
+     -0.00010134548844427382,
+     0.00011453624466439133
+    ],
+    "N7": 0.0004111428481112724,
+    "N7_null_star_validace": [
+     -0.0007597254941039376,
+     0.0008473985547778305
+    ],
+    "N4": -9.083986747986862e-05,
+    "N6": -7.883928579362985e-05,
+    "N4_null_star_validace": [
+     -8.962419948252073e-05,
+     7.705582569764863e-05
+    ],
+    "N6_null_star_validace": [
+     -0.00010089689720495926,
+     8.80596839210393e-05
+    ]
+   },
+   "IT2a": {
+    "P+_rep_dll_star": 0.07935717034416842,
+    "P+_rep_boot_p2.5": 0.06962102654745049,
+    "P+_rep_boot_p97.5": 0.09851756395071924,
+    "P+_rep_null_star_validace": [
+     -0.0053393196865815515,
+     0.0054329689630974645
+    ],
+    "N1": -0.00018580140360320915,
+    "N1_null_star_validace": [
+     -0.0007350066751488117,
+     0.0007581156228954854
+    ],
+    "N2": 0.00026275674212238964,
+    "N2_null_star_validace": [
+     -0.00020047743335008597,
+     0.00022483697333313887
+    ],
+    "N3": -0.0001118476338024485,
+    "N3_null_star_validace": [
+     -0.00033372356858893046,
+     0.0003277581685347166
+    ],
+    "N5": -0.00019731804188822513,
+    "N5_null_star_validace": [
+     -0.00016111233551153667,
+     0.00014466703867863258
+    ],
+    "N7": 0.0011298921373808445,
+    "N7_null_star_validace": [
+     -0.0008149538843549471,
+     0.0008039736777555595
+    ],
+    "N4": -9.083986747986862e-05,
+    "N6": -7.883928579362985e-05,
+    "N4_null_star_validace": [
+     -8.962419948252073e-05,
+     7.705582569764863e-05
+    ],
+    "N6_null_star_validace": [
+     -0.00010089689720495926,
+     8.80596839210393e-05
+    ]
+   }
+  },
+  "e": {
+   "ZL3b": {
+    "P+_rep_dll_star": 0.10800510562647467,
+    "P+_rep_boot_p2.5": 0.09449130563716097,
+    "P+_rep_boot_p97.5": 0.13160792282783076,
+    "P+_rep_null_star_validace": [
+     -0.00659481757331809,
+     0.006773914054753593
+    ],
+    "N1": 0.003297006695812155,
+    "N1_null_star_validace": [
+     -0.0018376163442221996,
+     0.001934403092196696
+    ],
+    "N2": -9.525597964134069e-06,
+    "N2_null_star_validace": [
+     -0.00024369690158220977,
+     0.00024153109585254434
+    ],
+    "N3": -0.0002909909974282506,
+    "N3_null_star_validace": [
+     -0.000623029186269785,
+     0.0006021612653815695
+    ],
+    "N5": -0.0001048461750749865,
+    "N5_null_star_validace": [
+     -0.0004282343254854836,
+     0.00045332291773911293
+    ],
+    "N7": -0.0008767707863805311,
+    "N7_null_star_validace": [
+     -0.0015311935534460478,
+     0.0014803856078117825
+    ],
+    "N4": -7.421460707194201e-06,
+    "N6": -1.6206636362608984e-05,
+    "N4_null_star_validace": [
+     -8.035063389386261e-05,
+     7.969141477065858e-05
+    ],
+    "N6_null_star_validace": [
+     -7.206934708235108e-05,
+     6.756926436801282e-05
+    ]
+   },
+   "IT2a": {
+    "P+_rep_dll_star": 0.10496903236521263,
+    "P+_rep_boot_p2.5": 0.09254740637552865,
+    "P+_rep_boot_p97.5": 0.12694138426809873,
+    "P+_rep_null_star_validace": [
+     -0.006416210164954466,
+     0.00624719144321325
+    ],
+    "N1": 0.0020976566445284786,
+    "N1_null_star_validace": [
+     -0.0017512010185706667,
+     0.001732985108727254
+    ],
+    "N2": 8.803721694554002e-05,
+    "N2_null_star_validace": [
+     -0.00024200562271304432,
+     0.00023443629252865167
+    ],
+    "N3": -2.0931511489300733e-05,
+    "N3_null_star_validace": [
+     -0.0005396511691213562,
+     0.000547300992150097
+    ],
+    "N5": -0.00018427080882569394,
+    "N5_null_star_validace": [
+     -0.0005965248400847303,
+     0.0005720123771156722
+    ],
+    "N7": 0.0012454001883684142,
+    "N7_null_star_validace": [
+     -0.0014999656390289016,
+     0.001526515984916682
+    ],
+    "N4": -7.421460707194201e-06,
+    "N6": -1.6206636362608984e-05,
+    "N4_null_star_validace": [
+     -8.035063389386261e-05,
+     7.969141477065858e-05
+    ],
+    "N6_null_star_validace": [
+     -7.206934708235108e-05,
+     6.756926436801282e-05
+    ]
+   }
+  }
+ },
+ "reprodukce_N4_oprava": {
+  "poznamka": "Oprava Adamova tvrzení z komentáře 8101917867: N4/N4_pos NEjsou přesně 0,0. Rozdíly reprodukce jsou malé a brána při toleranci 0,001 prošla.",
+  "i": {
+   "N4_rozdil": 7.539236856084208e-06,
+   "N4_pos_rozdil": 2.5795007074686654e-05,
+   "tolerance": 0.001,
+   "ok": true
+  },
+  "e": {
+   "N4_rozdil": 1.0566845753353683e-05,
+   "N4_pos_rozdil": 6.564107698196222e-05,
+   "tolerance": 0.001,
+   "ok": true
+  }
+ }
+}
