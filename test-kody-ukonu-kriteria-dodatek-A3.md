@@ -1,15 +1,11 @@
-# Dodatek A.3 (NÁVRH — pracovní verze k připomínkám) ke kritériím testu kódů úkonů (#18)
+# Dodatek A.3 (ZAMČENÝ A SCHVÁLENÝ 26. 12. 2026) ke kritériím testu kódů úkonů (#18)
 
-**Stav:** návrh Adama z 22. 12. 2026, připravený po selhaném běhu validace.
-Není zamčený, není schválený, není poslaný do #18. Nic se podle něj
-nepočítá, dokud ho neprojde tým v #18 a neschválí ho Standa.
-Validace zůstává ve stavu **ČEKÁ** — výstupní JSON neexistuje,
-80 hodnoticích folií je nedotčeno.
+**Stav:** návrh Adama z 22. 12. 2026, nezávisle metodicky zkontrolován Dášou 26. 12. 2026 a schválen Standou v rozhovoru k odstranění překážky #18 („Souhlasím, pokuste se odstranit tu překážku“). Schválení je omezeno na tuto opravu a navazující validaci kontrol, nikoli odemčení hodnoticích folií. Zamčené pravidlo §2 beze změny. Nový plný validační běh dosud není doložen.
 **Navazuje na:** `test-kody-ukonu-kriteria-dodatek-A.md` (20. 12. 2026),
 `test-kody-ukonu-kriteria-dodatek-A1.md` (21. 12. 2026, commit 8c81a8a3)
 a `test-kody-ukonu-kriteria-dodatek-A2.md` (22. 12. 2026, commit 35a78368).
 **Soubory:** kritéria `test-kody-ukonu-kriteria-dodatek-A3.md`
-(tento soubor, až po schválení), datový soubor
+(tento soubor), datový soubor
 `data-historicke/F120_dipl.txt` (opravená verze, viz §2),
 skript `test_kody_ukonu_dodatekA.py` (beze změny),
 výsledky `test-kody-ukonu-dodatekA-validace.json`, zpráva
@@ -49,7 +45,7 @@ pokračovat: `load_f120` by jinak text prvního výskytu tiše zahodil
   bloků (`tra=` / `nck`, `koͤ l=` / `blettˢ`). Žádný z obou
   úseků se nesmí zahodit.
 
-## 2. Navrhované pravidlo (Dodatek A.3)
+## 2. Schválené pravidlo (Dodatek A.3)
 
 **Přejmenovat pouze druhou hlavičku** `F120-057r,09` (řádek 1384)
 na `F120-057r,09b`. Nic jiného se v datovém souboru nemění.
@@ -90,8 +86,7 @@ nechalo nejednoznačné číslování. Nepřijatelné.
 - 80 hodnoticích folií se v tomto běhu nepočítá vůbec.
 - Původní verdikt testu kódů úkonů **NEROZHODNUTO**
   (19.–20. 12. 2026) zůstává v platnosti beze změny.
-- Validace se spustí znovu výhradně až po kontrole tohoto
-  dodatku týmem a po samostatném schválení Standou.
+- Kontrola a schválení pro opravu A.3 jsou zaznamenány 26. 12. 2026; Adam může znovu spustit pouze validační běh na kontrolách. Hodnoticí fáze stále vyžaduje samostatné rozhodnutí.
 
 ## 4. Soubory a hashe
 
@@ -106,6 +101,17 @@ nechalo nejednoznačné číslování. Nepřijatelné.
 
 Hash tohoto souboru kritérií je uveden v oznamovacím komentáři
 v #18 (soubor nemůže obsahovat vlastní hash).
+
+## 5. Metodická kontrola Dáši (26. 12. 2026)
+
+- Ověřeny SHA-256 původního souboru, Adamovy opravené kopie a nezměněného skriptu; všechny souhlasí s §4. SHA-256 původní verze návrhu A.3: `efc307ccc393b36f7554d64b6bf4015b01475c6139c6edab0a36ddea0f4ca055`.
+- Bajtové porovnání potvrzuje jedinou změnu na řádku 1384 (přidáno ASCII `b`); žádný historický text nebyl změněn. Obě verze mají stejný počet řádků. Zdrojové PDF nebylo při této kontrole znovu zkoumáno; zjištění o něm je z Adamova původního auditu.
+- Přímo vykonány funkce `load_f120`, `f120_pairs` a `f120_split` vyjmuté beze změny z ověřeného skriptu. Původní soubor skutečně vrací `ValueError: F120: opakovaná reference bloku`. Opravený soubor: 390 bloků a 390 jedinečných referencí, 21 503 párů; oba dotčené bloky mají 13 a 82 párů. Pořadí bloků zachováno.
+- N4 (pořadové poloviny): 195 + 195 bloků, 10 762 + 10 741 párů. N6 (liché/sudé): 195 + 195 bloků, 11 643 + 9 860 párů. Bez překryvu bloků. Toto je test načtení a dělení F120, ne statistická validace.
+- Původní N4 mohl kvůli tichému přepsání reference zahrnovat jiné páry; výsledek reprodukční brány může být odlišný. Nezměnit toleranci, nevynechat N4 ani N4_pos: pokud brána selže, zastavit se a nahlásit hodnoty; další úpravu nejprve projednat. Zaznamenat při běhu A.3 a skutečný hash F120 v doprovodné zprávě (zamčený kód obsahuje historickou hlavičku A.2).
+- Žádné čtení ani výpočty na uzamčených hodnoticích foliích v této kontrole, žádné změny skriptu či prahů, žádný nový verdikt o rukopisu.
+
+— Dáša
 
 ## Hlavní pravidlo
 
