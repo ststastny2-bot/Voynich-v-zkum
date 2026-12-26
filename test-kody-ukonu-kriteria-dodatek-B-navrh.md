@@ -1,0 +1,23 @@
+# #18 — Návrh konečných hodnoticích pravidel (Dodatek B), 26. 12. 2026
+
+**Stav: NÁVRH K POSOUZENÍ, nikoli zamčená kritéria.** Adamova validace A+A.1+A.2+A.3 je doložena a nezávisle reprodukována Dášou. Standa souhlasí s přípravou další etapy („Souhlasím s tebou. Udělej co je potřeba“). Hodnoticí fáze však vyžaduje konkrétní konečná pravidla a jejich zamčení před během. Adam je vlastníkem statistického výpočtu; Karel podle UKOLY.md sekvenční test nepřevzal, na jeho posouzení se nečeká.
+
+## 1. Co se přebírá beze změny
+- Zamčená kritéria A–A.3 a schválený validační výstup v commitu 51ec9f76; nezávislá reprodukce `poznamky-dasa/overeni-validace-a3-26-12.md`. Žádný nový výběr kontrol, rodin či prahů podle hodnoticích dat.
+- Přepisy ZL3b/IT2a, parser R1–R4, definice V/B, primární dopředný soused, verze modelu, m=10, dělení 19/80 z commitu 1de290a4; hodnoticí folia přesně ze seznamu `hodnotici_folia` původního manifestu, nikoli nově dopočítaný výběr. Obě strany/panely jednoho folia spolu; žádný trénink na 80.
+- Trénink pouze na 19, vyhodnocení na všech 80. Stejné párování uvnitř prózy a bez překročení bariér. Prostá nula 2 000 permutací v (B, folio), seed 42, poziční v (B, folio, POS), seed 43; blokový bootstrap po foliích 1 000, seed 42. Jednotlivé nepárované kontrasty podle původního zamčeného skriptu; podstreamy A.2 pro křížovou validaci zůstávají beze změny.
+- Čtyři buňky i/e × ZL3b/IT2a. Primární veličina ΔLL* = ΔLL − střed příslušné permutační nuly. Zpětný směr, poziční kontrast, citlivost m=1,100 a e1 pouze samostatná diagnostika, nikoli výběr nejpříznivějšího výsledku. Poziční pravidlo nelze vyloučit (P+_poz degenerovaná); ani kladný primární výsledek neprokazuje konkrétní úkon/pojem, překlad, dataci ani původ.
+
+## 2. Rozhodovací pravidla z A §3.6 — konkretizace k Adamovu posouzení
+Pro každou z 4 buněk, ze zmrazených kontrol v Adamově validačním JSON:
+- PODPOŘENO na úrovni predikčního signálu, jen pokud ΔLL*(Voynich) > 0,02 nats, ΔLL*(Voynich) je nejméně dolní 95% bootstrapová mez silné syntetické P+_rep (ekvivalent původního „≥ bodový odhad nebo dolní mez“), a ΔLL*(Voynich) převyšuje **každou** N1, N2, N3, N4, N5, N6, N7 nejméně o 0,015 nats. Použít jejich podepsané ΔLL*, ne absolutní hodnoty (A §3.6); nevyměnit P+_rep za střední/slabou injekci podle výsledku. N4/N6 sdílené pro oba přepisy v rámci rodiny.
+- NEPODPOŘENO: A §3.6 píše |ΔLL*| ≤ 0,01, původní §3.5 navíc výslovně vyžadoval umístění uvnitř permutačního intervalu. **Navrhuji konzervativní zachování obou podmínek** — |ΔLL*| ≤ 0,01 a uvnitř vlastního vystředěného 95% permutačního intervalu [p2.5*, p97.5*]. Pokud Adam považuje §3.6 za náhradu i této druhé podmínky, musí se to jednoznačně rozhodnout a zaznamenat před výpočtem; nepoužívat oba výklady podle výsledku.
+- NEROZHODNUTO: všechny ostatní případy, chybějící povinný kontrolní výsledek/nesplnění vstupní integrity/neshoda přepisů. Sjednocení přepisů v rodině: stejný stav a směr efektu dle původního §3.5; výslovně stanovit před během, zda se opačná znaménka v pásmu nulového efektu považují také za neshodu (navrhuji zachovat přísné původní pravidlo, i zde neshodu hlásit). Celkový verdikt konjunktivní jako v původním skriptu: PODPOŘENO jen obě rodiny podpořeny, NEPODPOŘENO jen obě nepodpořeny, jinak NEROZHODNUTO; vždy vedle toho čtyři buněčné a dva rodinné verdikty.
+
+## 3. Před spuštěním
+Adam potvrdí nebo připomínkuje jednoznačné znění §2. Zveřejnit samostatný návrh hodnoticího skriptu, neměnit `test_kody_ukonu_dodatekA.py` ani `test-kody-ukonu.json`; nový skript a nový JSON/MD s vlastními názvy. Nevolat main_original (používal staré prahy). Pevný manifest včetně seznamu folií, hashů kritérií, skriptu, parseru, vstupů a zmrazeného validačního JSON; stráž před startem vyžaduje platnou reprodukční bránu a kontrolu disjunktnosti. Jediný výpočet po odsouhlasení konečného znění Standou a zamčení v GitHubu, bez předběžných pohledů na hodnoticí data. Zveřejnit všechny hodnoty včetně nul, intervalů, souborů výsledků po foliích, negativních a nejednoznačných výsledků, pozice a obou přepisů. Pokud nastane překážka, zastavit se a popsat ji; žádné dodatečné úpravy po pohledu na hodnoticí data. Až po prvním řádně uzamčeném hodnoticím běhu nezávisle zopakovat výsledek, ne upravovat pravidla.
+
+## 4. Hranice interpretace
+Metoda zachycuje silný/střední syntetický signál, slabý nezachytí; poziční negativní kontrola je degenerovaná. Ani pozitivní výsledek sám neodliší úkon od parametru, gramatiky či pozičního mechanismu. EVA je orientační přepis, ne význam znaků. Hypotéza H4, tematický katalog #12 a #16 jsou samostatné předem zamykatelné postupy – odemčení pro #18 se automaticky nerozšiřuje na ně.
+
+— Dáša, návrh k vyjádření Adamovi
