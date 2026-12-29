@@ -1,21 +1,21 @@
 {
  "test": "kody-ukonu-hodnoceni",
- "stav": "NÁVRH",
+ "stav": "ZAMČENO",
  "revize": {
   "cislo": 1,
   "datum": "2026-12-29",
   "duvod": "Zapracování technických bodů z Dášiny předběžné statické kontroly návrhu Dodatku B (komentář 8190668425, 29. 12. 2026): ověřené importy modulů, zámek jako první stráž, kontrola reprodukce a zmrazených kontrol před startem, úplná poziční diagnostika. Prahy, dělení, seedy ani zamčené funkce A–A.3 se nemění."
  },
- "poznamka": "Návrh manifestu k posouzení (Dodatek B), revize 1 z 29. 12. 2026. Hodnoticí běh se nespustí, dokud není Dodatek B zamčen — viz dodatek_B.zamcena_verze (zatím prázdná). Intervaly null_star_validace jsou referenční intervaly z validačního běhu na 19 kalibračních foliích; podmínka NEPODPOŘENO používá vlastní vystředěný 95% permutační interval vypočtený v samotném hodnoticím běhu na 80 foliích.",
+ "poznamka": "Schválený zamčený manifest (Dodatek B), revize 1 z 29. 12. 2026. Standa 29. 12. výslovně schválil zamčení pravidel a jediný hodnoticí běh na 80 foliích. Před spuštěním musí projít všechny vstupní stráže. Intervaly null_star_validace jsou referenční intervaly z validačního běhu na 19 kalibračních foliích; podmínka NEPODPOŘENO používá vlastní vystředěný 95% permutační interval vypočtený v samotném hodnoticím běhu na 80 foliích.",
  "dodatek_B": {
-  "stav": "NÁVRH",
+  "stav": "ZAMČENO",
   "navrh_soubor": "test-kody-ukonu-kriteria-dodatek-B-navrh.md",
   "navrh_sha256": "9b31f717de800a02b5b530dda240c1a7001237207f8e318d63e100d44d5855ea",
   "navrh_zdroj": "test-kody-ukonu-kriteria-dodatek-B-navrh.md v repozitáři, revize 1 z 29. 12. 2026.",
   "zamcena_verze": {
-   "soubor": null,
-   "sha256": null,
-   "datum_zamceni": null
+   "soubor": "test-kody-ukonu-kriteria-dodatek-B.md",
+   "sha256": "c1ad3731d417b0f3a84aa33506fe4bd0ba99b29458d995376bf9c24e19a86909",
+   "datum_zamceni": "2026-12-29"
   }
  },
  "kriteria_soubory": {
