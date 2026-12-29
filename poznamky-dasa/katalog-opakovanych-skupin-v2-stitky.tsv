@@ -1,0 +1,1018 @@
+prepis	vrstva	oddil	folio	radek	pozice_segmentu	tvar_EVA	skupina_EVA	pocet_opakovani	offset_znaku_0	L	R	LR_bez_skupiny	L_samostatny_n	R_samostatny_n	LR_samostatny_n	predchozi_jisty	nasledujici_jisty	original	typ_lokusu	vrstva_lokusu
+ZL3b	A	H	f17r	f17r.13	1	oteeeon	eee	3	2	ot	on	oton	0	0	0		oiil	NEOVERENO	Lx	L
+ZL3b	B	H	f17r	f17r.13	1	oteeeon	eee	3	2	ot	on	oton	0	0	0		oiil	NEOVERENO	Lx	L
+ZL3b	A	H	f17r	f17r.13	2	oiil	ii	2	1	o	l	ol	3	0	2	oteeeon		NEOVERENO	Lx	L
+ZL3b	B	H	f17r	f17r.13	2	oiil	ii	2	1	o	l	ol	3	0	2	oteeeon		NEOVERENO	Lx	L
+ZL3b	A	A	f71r	f71r.1	3	okeeedy	eee	3	2	ok	dy	okdy	0	2	0	okody		NEOVERENO	Cc	C
+ZL3b	B	A	f71r	f71r.1	3	okeeedy	eee	3	2	ok	dy	okdy	0	2	0	okody		NEOVERENO	Cc	C
+ZL3b	A	A	f71r	f71r.1	10	oteeyar	ee	2	2	ot	yar	otyar	0	0	0	otol		NEOVERENO	Cc	C
+ZL3b	B	A	f71r	f71r.1	10	oteeyar	ee	2	2	ot	yar	otyar	0	0	0	otol		NEOVERENO	Cc	C
+ZL3b	A	A	f71r	f71r.1	12	aiin	ii	2	1	a	n	an	0	0	0		oekeeey	NEOVERENO	Cc	C
+ZL3b	B	A	f71r	f71r.1	12	aiin	ii	2	1	a	n	an	0	0	0		oekeeey	NEOVERENO	Cc	C
+ZL3b	A	A	f71r	f71r.1	13	oekeeey	eee	3	3	oek	y	oeky	0	3	0	aiin		NEOVERENO	Cc	C
+ZL3b	B	A	f71r	f71r.1	13	oekeeey	eee	3	3	oek	y	oeky	0	3	0	aiin		NEOVERENO	Cc	C
+ZL3b	A	A	f71r	f71r.1	17	aiin	ii	2	1	a	n	an	0	0	0	s	otokeoar	NEOVERENO	Cc	C
+ZL3b	B	A	f71r	f71r.1	17	aiin	ii	2	1	a	n	an	0	0	0	s	otokeoar	NEOVERENO	Cc	C
+ZL3b	A	A	f71r	f71r.1	25	oteeeodar	eee	3	2	ot	odar	otodar	0	0	0	shckhy	oteody	NEOVERENO	Cc	C
+ZL3b	B	A	f71r	f71r.1	25	oteeeodar	eee	3	2	ot	odar	otodar	0	0	0	shckhy	oteody	NEOVERENO	Cc	C
+ZL3b	A	A	f71r	f71r.1	30	cheeokeeo	ee	2	2	ch	okeeo	chokeeo	0	1	0	solalald		NEOVERENO	Cc	C
+ZL3b	A	A	f71r	f71r.1	30	cheeokeeo	ee	2	6	cheeok	o	cheeoko	0	3	0	solalald		NEOVERENO	Cc	C
+ZL3b	B	A	f71r	f71r.1	30	cheeokeeo	ee	2	2	ch	okeeo	chokeeo	0	1	0	solalald		NEOVERENO	Cc	C
+ZL3b	B	A	f71r	f71r.1	30	cheeokeeo	ee	2	6	cheeok	o	cheeoko	0	3	0	solalald		NEOVERENO	Cc	C
+ZL3b	A	A	f71r	f71r.12	4	oteeschey	ee	2	2	ot	schey	otschey	0	0	0		lsheotey	NEOVERENO	Cc	C
+ZL3b	B	A	f71r	f71r.12	4	oteeschey	ee	2	2	ot	schey	otschey	0	0	0		lsheotey	NEOVERENO	Cc	C
+ZL3b	A	A	f71r	f71r.12	9	oteey	ee	2	2	ot	y	oty	0	3	5	shey	otechar	NEOVERENO	Cc	C
+ZL3b	B	A	f71r	f71r.12	9	oteey	ee	2	2	ot	y	oty	0	3	5	shey	otechar	NEOVERENO	Cc	C
+ZL3b	A	A	f71r	f71r.12	13	eeedy	eee	3	0		dy	dy		2	2	okody	oteodal	NEOVERENO	Cc	C
+ZL3b	B	A	f71r	f71r.12	13	eeedy	eee	3	0		dy	dy		2	2	okody	oteodal	NEOVERENO	Cc	C
+ZL3b	A	A	f71r	f71r.12	15	eeokol	ee	2	0		okol	okol		2	2	oteodal	lkchol	NEOVERENO	Cc	C
+ZL3b	B	A	f71r	f71r.12	15	eeokol	ee	2	0		okol	okol		2	2	oteodal	lkchol	NEOVERENO	Cc	C
+ZL3b	A	A	f71r	f71r.12	17	daiin	ii	2	2	da	n	dan	0	0	1	lkchol	okeeees	NEOVERENO	Cc	C
+ZL3b	B	A	f71r	f71r.12	17	daiin	ii	2	2	da	n	dan	0	0	1	lkchol	okeeees	NEOVERENO	Cc	C
+ZL3b	A	A	f71r	f71r.12	18	okeeees	eeee	4	2	ok	s	oks	0	2	0	daiin	ykees	NEOVERENO	Cc	C
+ZL3b	B	A	f71r	f71r.12	18	okeeees	eeee	4	2	ok	s	oks	0	2	0	daiin	ykees	NEOVERENO	Cc	C
+ZL3b	A	A	f71r	f71r.12	19	ykees	ee	2	2	yk	s	yks	0	2	0	okeeees	al	NEOVERENO	Cc	C
+ZL3b	B	A	f71r	f71r.12	19	ykees	ee	2	2	yk	s	yks	0	2	0	okeeees	al	NEOVERENO	Cc	C
+ZL3b	A	A	f71r	f71r.18	6	okeeody	ee	2	2	ok	ody	okody	0	0	2	chotshy	oteey	NEOVERENO	Cc	C
+ZL3b	B	A	f71r	f71r.18	6	okeeody	ee	2	2	ok	ody	okody	0	0	2	chotshy	oteey	NEOVERENO	Cc	C
+ZL3b	A	A	f71r	f71r.18	7	oteey	ee	2	2	ot	y	oty	0	3	5	okeeody		NEOVERENO	Cc	C
+ZL3b	B	A	f71r	f71r.18	7	oteey	ee	2	2	ot	y	oty	0	3	5	okeeody		NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.1	3	oteeodaiin	ee	2	2	ot	odaiin	otodaiin	0	0	0	parar	she	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.1	3	oteeodaiin	ii	2	7	oteeoda	n	oteeodan	0	0	0	parar	she	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.1	3	oteeodaiin	ee	2	2	ot	odaiin	otodaiin	0	0	0	parar	she	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.1	3	oteeodaiin	ii	2	7	oteeoda	n	oteeodan	0	0	0	parar	she	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.1	5	ateey	ee	2	2	at	y	aty	0	3	0	she	daiin	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.1	5	ateey	ee	2	2	at	y	aty	0	3	0	she	daiin	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.1	6	daiin	ii	2	2	da	n	dan	0	0	1	ateey	oteokeey	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.1	6	daiin	ii	2	2	da	n	dan	0	0	1	ateey	oteokeey	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.1	7	oteokeey	ee	2	5	oteok	y	oteoky	0	3	0	daiin	dal	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.1	7	oteokeey	ee	2	5	oteok	y	oteoky	0	3	0	daiin	dal	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.1	10	oteey	ee	2	2	ot	y	oty	0	3	5	al		NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.1	10	oteey	ee	2	2	ot	y	oty	0	3	5	al		NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.1	13	keey	ee	2	1	k	y	ky	0	3	0	otchy	sheeo	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.1	13	keey	ee	2	1	k	y	ky	0	3	0	otchy	sheeo	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.1	14	sheeo	ee	2	2	sh	o	sho	0	3	1	keey	ochey	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.1	14	sheeo	ee	2	2	sh	o	sho	0	3	1	keey	ochey	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.1	18	sheealody	ee	2	2	sh	alody	shalody	0	0	0	otcheodal	cheol	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.1	18	sheealody	ee	2	2	sh	alody	shalody	0	0	0	otcheodal	cheol	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.1	26	aiin	ii	2	1	a	n	an	0	0	0	al	oteoshar	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.1	26	aiin	ii	2	1	a	n	an	0	0	0	al	oteoshar	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.1	29	oteey	ee	2	2	ot	y	oty	0	3	5	okeodaly	teeey	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.1	29	oteey	ee	2	2	ot	y	oty	0	3	5	okeodaly	teeey	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.1	30	teeey	eee	3	1	t	y	ty	0	3	0	oteey	oteey	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.1	30	teeey	eee	3	1	t	y	ty	0	3	0	oteey	oteey	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.1	31	oteey	ee	2	2	ot	y	oty	0	3	5	teeey	keor	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.1	31	oteey	ee	2	2	ot	y	oty	0	3	5	teeey	keor	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.12	2	oteeos	ee	2	2	ot	os	otos	0	0	1		al	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.12	2	oteeos	ee	2	2	ot	os	otos	0	0	1		al	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.12	20	cheey	ee	2	2	ch	y	chy	0	3	2	okeo	otal	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.12	20	cheey	ee	2	2	ch	y	chy	0	3	2	okeo	otal	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.12	26	sheeor	ee	2	2	sh	or	shor	0	3	0	okol		NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.12	26	sheeor	ee	2	2	sh	or	shor	0	3	0	okol		NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.18	3	otaiin	ii	2	3	ota	n	otan	0	0	0	okeosar	chkeeal	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.18	3	otaiin	ii	2	3	ota	n	otan	0	0	0	okeosar	chkeeal	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.18	4	chkeeal	ee	2	3	chk	al	chkal	0	14	0	otaiin	okal	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.18	4	chkeeal	ee	2	3	chk	al	chkal	0	14	0	otaiin	okal	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.18	6	cheekaiin	ee	2	2	ch	kaiin	chkaiin	0	0	0	okal	okaiin	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.18	6	cheekaiin	ii	2	6	cheeka	n	cheekan	0	0	0	okal	okaiin	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.18	6	cheekaiin	ee	2	2	ch	kaiin	chkaiin	0	0	0	okal	okaiin	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.18	6	cheekaiin	ii	2	6	cheeka	n	cheekan	0	0	0	okal	okaiin	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.18	7	okaiin	ii	2	3	oka	n	okan	0	0	0	cheekaiin	okchor	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.18	7	okaiin	ii	2	3	oka	n	okan	0	0	0	cheekaiin	okchor	NEOVERENO	Cc	C
+ZL3b	A	A	f71v	f71v.18	10	oteey	ee	2	2	ot	y	oty	0	3	5	dar	kal	NEOVERENO	Cc	C
+ZL3b	B	A	f71v	f71v.18	10	oteey	ee	2	2	ot	y	oty	0	3	5	dar	kal	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.1	7	oteey	ee	2	2	ot	y	oty	0	3	5	al	chedal	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.1	7	oteey	ee	2	2	ot	y	oty	0	3	5	al	chedal	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.1	9	oteedy	ee	2	2	ot	dy	otdy	0	2	0	chedal	okeodaly	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.1	9	oteedy	ee	2	2	ot	dy	otdy	0	2	0	chedal	okeodaly	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.1	14	okaiir	ii	2	3	oka	r	okar	0	2	0		okeedy	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.1	14	okaiir	ii	2	3	oka	r	okar	0	2	0		okeedy	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.1	15	okeedy	ee	2	2	ok	dy	okdy	0	2	0	okaiir	sheoltey	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.1	15	okeedy	ee	2	2	ok	dy	okdy	0	2	0	okaiir	sheoltey	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.1	18	aiin	ii	2	1	a	n	an	0	0	0	cheor	ydal	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.1	18	aiin	ii	2	1	a	n	an	0	0	0	cheor	ydal	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.1	24	chalaiin	ii	2	5	chala	n	chalan	0	0	0	shol	chekeol	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.1	24	chalaiin	ii	2	5	chala	n	chalan	0	0	0	shol	chekeol	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.1	29	aiin	ii	2	1	a	n	an	0	0	0	ar	otam	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.1	29	aiin	ii	2	1	a	n	an	0	0	0	ar	otam	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.1	39	okeeas	ee	2	2	ok	as	okas	0	0	0	dar	aiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.1	39	okeeas	ee	2	2	ok	as	okas	0	0	0	dar	aiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.1	40	aiin	ii	2	1	a	n	an	0	0	0	okeeas	oteey	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.1	40	aiin	ii	2	1	a	n	an	0	0	0	okeeas	oteey	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.1	41	oteey	ee	2	2	ot	y	oty	0	3	5	aiin	okaiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.1	41	oteey	ee	2	2	ot	y	oty	0	3	5	aiin	okaiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.1	42	okaiin	ii	2	3	oka	n	okan	0	0	0	oteey		NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.1	42	okaiin	ii	2	3	oka	n	okan	0	0	0	oteey		NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.12	7	otaiin	ii	2	3	ota	n	otan	0	0	0	okalal	sheolaiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.12	7	otaiin	ii	2	3	ota	n	otan	0	0	0	okalal	sheolaiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.12	8	sheolaiin	ii	2	6	sheola	n	sheolan	0	0	0	otaiin	otaiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.12	8	sheolaiin	ii	2	6	sheola	n	sheolan	0	0	0	otaiin	otaiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.12	9	otaiin	ii	2	3	ota	n	otan	0	0	0	sheolaiin	chetey	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.12	9	otaiin	ii	2	3	ota	n	otan	0	0	0	sheolaiin	chetey	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.12	14	chokaiin	ii	2	5	choka	n	chokan	0	0	0	otar	okaiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.12	14	chokaiin	ii	2	5	choka	n	chokan	0	0	0	otar	okaiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.12	15	okaiin	ii	2	3	oka	n	okan	0	0	0	chokaiin	al	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.12	15	okaiin	ii	2	3	oka	n	okan	0	0	0	chokaiin	al	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.12	18	cheedy	ee	2	2	ch	dy	chdy	0	2	1	alo		NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.12	18	cheedy	ee	2	2	ch	dy	chdy	0	2	1	alo		NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.18	3	okees	ee	2	2	ok	s	oks	0	2	0	aroly	alaiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.18	3	okees	ee	2	2	ok	s	oks	0	2	0	aroly	alaiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.18	4	alaiin	ii	2	3	ala	n	alan	0	0	0	okees	okeor	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.18	4	alaiin	ii	2	3	ala	n	alan	0	0	0	okees	okeor	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.18	9	aiin	ii	2	1	a	n	an	0	0	0	oteos	chal	NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.18	9	aiin	ii	2	1	a	n	an	0	0	0	oteos	chal	NEOVERENO	Cc	C
+ZL3b	A	A	f72r1	f72r1.18	11	otaiin	ii	2	3	ota	n	otan	0	0	0	chal		NEOVERENO	Cc	C
+ZL3b	B	A	f72r1	f72r1.18	11	otaiin	ii	2	3	ota	n	otan	0	0	0	chal		NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.6	2	aiin	ii	2	1	a	n	an	0	0	0			NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.6	2	aiin	ii	2	1	a	n	an	0	0	0			NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.6	4	okeey	ee	2	2	ok	y	oky	0	3	0		cheo	NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.6	4	okeey	ee	2	2	ok	y	oky	0	3	0		cheo	NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.6	10	oteeykeey	ee	2	2	ot	ykeey	otykeey	0	1	0		tey	NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.6	10	oteeykeey	ee	2	6	oteeyk	y	oteeyky	0	3	0		tey	NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.6	10	oteeykeey	ee	2	2	ot	ykeey	otykeey	0	1	0		tey	NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.6	10	oteeykeey	ee	2	6	oteeyk	y	oteeyky	0	3	0		tey	NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.6	12	okalaiin	ii	2	5	okala	n	okalan	0	0	0	tey		NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.6	12	okalaiin	ii	2	5	okala	n	okalan	0	0	0	tey		NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.6	16	keey	ee	2	1	k	y	ky	0	3	0		daiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.6	16	keey	ee	2	1	k	y	ky	0	3	0		daiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.6	17	daiin	ii	2	2	da	n	dan	0	0	1	keey	otar	NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.6	17	daiin	ii	2	2	da	n	dan	0	0	1	keey	otar	NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.6	20	chotaiin	ii	2	5	chota	n	chotan	0	0	0	al	otchey	NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.6	20	chotaiin	ii	2	5	chota	n	chotan	0	0	0	al	otchey	NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.6	24	chekaiin	ii	2	5	cheka	n	chekan	0	0	0		otaiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.6	24	chekaiin	ii	2	5	cheka	n	chekan	0	0	0		otaiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.6	25	otaiin	ii	2	3	ota	n	otan	0	0	0	chekaiin	chy	NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.6	25	otaiin	ii	2	3	ota	n	otan	0	0	0	chekaiin	chy	NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.6	29	aiin	ii	2	1	a	n	an	0	0	0	r	al	NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.6	29	aiin	ii	2	1	a	n	an	0	0	0	r	al	NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.6	33	chekaiin	ii	2	5	cheka	n	chekan	0	0	0		okedal	NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.6	33	chekaiin	ii	2	5	cheka	n	chekan	0	0	0		okedal	NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.6	36	saiin	ii	2	2	sa	n	san	0	0	0	qokeodal	otois	NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.6	36	saiin	ii	2	2	sa	n	san	0	0	0	qokeodal	otois	NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.6	38	otees	ee	2	2	ot	s	ots	0	2	0	otois		NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.6	38	otees	ee	2	2	ot	s	ots	0	2	0	otois		NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.22	8	aiin	ii	2	1	a	n	an	0	0	0	ol		NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.22	8	aiin	ii	2	1	a	n	an	0	0	0	ol		NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.22	12	otaiin	ii	2	3	ota	n	otan	0	0	0	otey		NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.22	12	otaiin	ii	2	3	ota	n	otan	0	0	0	otey		NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.22	19	qoteeody	ee	2	3	qot	ody	qotody	0	0	0	shey	sheycthy	NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.22	19	qoteeody	ee	2	3	qot	ody	qotody	0	0	0	shey	sheycthy	NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.22	22	otoees	ee	2	3	oto	s	otos	2	2	1		aiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.22	22	otoees	ee	2	3	oto	s	otos	2	2	1		aiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.22	23	aiin	ii	2	1	a	n	an	0	0	0	otoees		NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.22	23	aiin	ii	2	1	a	n	an	0	0	0	otoees		NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.32	4	otees	ee	2	2	ot	s	ots	0	2	0		chs	NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.32	4	otees	ee	2	2	ot	s	ots	0	2	0		chs	NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.32	11	okaiin	ii	2	3	oka	n	okan	0	0	0	otchey	olaiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.32	11	okaiin	ii	2	3	oka	n	okan	0	0	0	otchey	olaiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72r2	f72r2.32	12	olaiin	ii	2	3	ola	n	olan	0	0	0	okaiin		NEOVERENO	Cc	C
+ZL3b	B	A	f72r2	f72r2.32	12	olaiin	ii	2	3	ola	n	olan	0	0	0	okaiin		NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.1	4	ykeey	ee	2	2	yk	y	yky	0	3	0	oteo	chedaiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.1	4	ykeey	ee	2	2	yk	y	yky	0	3	0	oteo	chedaiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.1	5	chedaiin	ii	2	5	cheda	n	chedan	0	0	0	ykeey	okeeol	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.1	5	chedaiin	ii	2	5	cheda	n	chedan	0	0	0	ykeey	okeeol	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.1	6	okeeol	ee	2	2	ok	ol	okol	0	2	2	chedaiin	cheeor	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.1	6	okeeol	ee	2	2	ok	ol	okol	0	2	2	chedaiin	cheeor	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.1	7	cheeor	ee	2	2	ch	or	chor	0	3	0	okeeol	chocthar	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.1	7	cheeor	ee	2	2	ch	or	chor	0	3	0	okeeol	chocthar	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.1	11	oteedy	ee	2	2	ot	dy	otdy	0	2	0	oteody	okeolaiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.1	11	oteedy	ee	2	2	ot	dy	otdy	0	2	0	oteody	okeolaiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.1	12	okeolaiin	ii	2	6	okeola	n	okeolan	0	0	0	oteedy	oteey	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.1	12	okeolaiin	ii	2	6	okeola	n	okeolan	0	0	0	oteedy	oteey	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.1	13	oteey	ee	2	2	ot	y	oty	0	3	5	okeolaiin	okarar	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.1	13	oteey	ee	2	2	ot	y	oty	0	3	5	okeolaiin	okarar	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.1	19	alaiiin	iii	3	3	ala	n	alan	0	0	0	al	okeos	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.1	19	alaiiin	iii	3	3	ala	n	alan	0	0	0	al	okeos	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.1	21	alaiin	ii	2	3	ala	n	alan	0	0	0	okeos	okor	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.1	21	alaiin	ii	2	3	ala	n	alan	0	0	0	okeos	okor	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.1	24	okee	ee	2	2	ok		ok	0		0			NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.1	24	okee	ee	2	2	ok		ok	0		0			NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.1	27	chokees	ee	2	4	chok	s	choks	0	2	0	chekackhy	oteedy	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.1	27	chokees	ee	2	4	chok	s	choks	0	2	0	chekackhy	oteedy	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.1	28	oteedy	ee	2	2	ot	dy	otdy	0	2	0	chokees	chekar	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.1	28	oteedy	ee	2	2	ot	dy	otdy	0	2	0	chokees	chekar	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.1	32	oiin	ii	2	1	o	n	on	3	0	0		okeeey	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.1	32	oiin	ii	2	1	o	n	on	3	0	0		okeeey	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.1	33	okeeey	eee	3	2	ok	y	oky	0	3	0	oiin	cheey	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.1	33	okeeey	eee	3	2	ok	y	oky	0	3	0	oiin	cheey	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.1	34	cheey	ee	2	2	ch	y	chy	0	3	2	okeeey	ches	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.1	34	cheey	ee	2	2	ch	y	chy	0	3	2	okeeey	ches	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.1	39	choteey	ee	2	4	chot	y	choty	0	3	2	shocthy	sheoly	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.1	39	choteey	ee	2	4	chot	y	choty	0	3	2	shocthy	sheoly	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.1	42	sheey	ee	2	2	sh	y	shy	0	3	0		chorain	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.1	42	sheey	ee	2	2	sh	y	shy	0	3	0		chorain	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.12	2	okaiin	ii	2	3	oka	n	okan	0	0	0			NEOVERENO	Lz	L
+ZL3b	B	A	f72r3	f72r3.12	2	okaiin	ii	2	3	oka	n	okan	0	0	0			NEOVERENO	Lz	L
+ZL3b	A	A	f72r3	f72r3.14	4	sheedy	ee	2	2	sh	dy	shdy	0	2	0		oteodar	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.14	4	sheedy	ee	2	2	sh	dy	shdy	0	2	0		oteodar	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.14	10	ykeeoly	ee	2	2	yk	oly	ykoly	0	0	1		otaiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.14	10	ykeeoly	ee	2	2	yk	oly	ykoly	0	0	1		otaiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.14	11	otaiin	ii	2	3	ota	n	otan	0	0	0	ykeeoly	shear	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.14	11	otaiin	ii	2	3	ota	n	otan	0	0	0	ykeeoly	shear	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.14	13	oiiin	iii	3	1	o	n	on	3	0	0	shear	oral	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.14	13	oiiin	iii	3	1	o	n	on	3	0	0	shear	oral	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.14	23	cheeg	ee	2	2	ch	g	chg	0	0	0	shol	okeody	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.14	23	cheeg	ee	2	2	ch	g	chg	0	0	0	shol	okeody	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.14	28	shoteey	ee	2	4	shot	y	shoty	0	3	1	sheysy	cheor	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.14	28	shoteey	ee	2	4	shot	y	shoty	0	3	1	sheysy	cheor	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.14	30	yoeteey	ee	2	4	yoet	y	yoety	0	3	0	cheor	okeeol	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.14	30	yoeteey	ee	2	4	yoet	y	yoety	0	3	0	cheor	okeeol	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.14	31	okeeol	ee	2	2	ok	ol	okol	0	2	2	yoeteey	chy	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.14	31	okeeol	ee	2	2	ok	ol	okol	0	2	2	yoeteey	chy	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.14	33	okeeo	ee	2	2	ok	o	oko	0	3	0	chy	ykoly	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.14	33	okeeo	ee	2	2	ok	o	oko	0	3	0	chy	ykoly	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.20	3	eeesaly	eee	3	0		saly	saly		1	1	o		NEOVERENO	Lz	L
+ZL3b	B	A	f72r3	f72r3.20	3	eeesaly	eee	3	0		saly	saly		1	1	o		NEOVERENO	Lz	L
+ZL3b	A	A	f72r3	f72r3.26	4	opcholalaiin	ii	2	9	opcholala	n	opcholalan	0	0	0		oteeor	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.26	4	opcholalaiin	ii	2	9	opcholala	n	opcholalan	0	0	0		oteeor	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.26	5	oteeor	ee	2	2	ot	or	otor	0	3	1	opcholalaiin	am	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.26	5	oteeor	ee	2	2	ot	or	otor	0	3	1	opcholalaiin	am	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.26	11	olaiin	ii	2	3	ola	n	olan	0	0	0	am	otedar	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.26	11	olaiin	ii	2	3	ola	n	olan	0	0	0	am	otedar	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.26	21	eedy	ee	2	0		dy	dy		2	2	shes	sheol	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.26	21	eedy	ee	2	0		dy	dy		2	2	shes	sheol	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.34	3	oraiin	ii	2	3	ora	n	oran	0	0	0		octheolarl	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.34	3	oraiin	ii	2	3	ora	n	oran	0	0	0		octheolarl	NEOVERENO	Cc	C
+ZL3b	A	A	f72r3	f72r3.34	5	okeeody	ee	2	2	ok	ody	okody	0	0	2	octheolarl	oteos	NEOVERENO	Cc	C
+ZL3b	B	A	f72r3	f72r3.34	5	okeeody	ee	2	2	ok	ody	okody	0	0	2	octheolarl	oteos	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.1	8	sheokeey	ee	2	5	sheok	y	sheoky	0	3	0	oteody	sheody	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.1	8	sheokeey	ee	2	5	sheok	y	sheoky	0	3	0	oteody	sheody	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.1	12	okoleeolar	ee	2	4	okol	olar	okololar	2	0	0	ckhodys	okeey	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.1	12	okoleeolar	ee	2	4	okol	olar	okololar	2	0	0	ckhodys	okeey	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.1	13	okeey	ee	2	2	ok	y	oky	0	3	0	okoleeolar	shedy	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.1	13	okeey	ee	2	2	ok	y	oky	0	3	0	okoleeolar	shedy	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.1	22	olaiin	ii	2	3	ola	n	olan	0	0	0	okechdy	shokeedy	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.1	22	olaiin	ii	2	3	ola	n	olan	0	0	0	okechdy	shokeedy	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.1	23	shokeedy	ee	2	4	shok	dy	shokdy	0	2	0	olaiin	chol	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.1	23	shokeedy	ee	2	4	shok	dy	shokdy	0	2	0	olaiin	chol	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.1	31	cheey	ee	2	2	ch	y	chy	0	3	2	cheor	daiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.1	31	cheey	ee	2	2	ch	y	chy	0	3	2	cheor	daiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.1	32	daiin	ii	2	2	da	n	dan	0	0	1	cheey	oyteeedar	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.1	32	daiin	ii	2	2	da	n	dan	0	0	1	cheey	oyteeedar	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.1	33	oyteeedar	eee	3	3	oyt	dar	oytdar	0	5	0	daiin		NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.1	33	oyteeedar	eee	3	3	oyt	dar	oytdar	0	5	0	daiin		NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.1	36	otycheedy	ee	2	5	otych	dy	otychdy	0	2	0	shecthy	oteeoly	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.1	36	otycheedy	ee	2	5	otych	dy	otychdy	0	2	0	shecthy	oteeoly	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.1	37	oteeoly	ee	2	2	ot	oly	otoly	0	0	0	otycheedy	chokary	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.1	37	oteeoly	ee	2	2	ot	oly	otoly	0	0	0	otycheedy	chokary	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.14	2	deeal	ee	2	1	d	al	dal	1	14	2			NEOVERENO	Lz	L
+ZL3b	B	A	f72v3	f72v3.14	2	deeal	ee	2	1	d	al	dal	1	14	2			NEOVERENO	Lz	L
+ZL3b	A	A	f72v3	f72v3.20	3	chlyiintee	ii	2	4	chly	ntee	chlyntee	0	0	0	r	or	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.20	3	chlyiintee	ee	2	8	chlyiint		chlyiint	0		0	r	or	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.20	3	chlyiintee	ii	2	4	chly	ntee	chlyntee	0	0	0	r	or	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.20	3	chlyiintee	ee	2	8	chlyiint		chlyiint	0		0	r	or	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.20	5	oteey	ee	2	2	ot	y	oty	0	3	5	or	oteeody	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.20	5	oteey	ee	2	2	ot	y	oty	0	3	5	or	oteeody	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.20	6	oteeody	ee	2	2	ot	ody	otody	0	0	1	oteey	cheokey	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.20	6	oteeody	ee	2	2	ot	ody	otody	0	0	1	oteey	cheokey	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.20	10	aiin	ii	2	1	a	n	an	0	0	0	oteor	yoleeedy	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.20	10	aiin	ii	2	1	a	n	an	0	0	0	oteor	yoleeedy	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.20	11	yoleeedy	eee	3	3	yol	dy	yoldy	0	2	0	aiin		NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.20	11	yoleeedy	eee	3	3	yol	dy	yoldy	0	2	0	aiin		NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.20	13	okeey	ee	2	2	ok	y	oky	0	3	0		okeeey	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.20	13	okeey	ee	2	2	ok	y	oky	0	3	0		okeeey	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.20	14	okeeey	eee	3	2	ok	y	oky	0	3	0	okeey	okeedaly	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.20	14	okeeey	eee	3	2	ok	y	oky	0	3	0	okeey	okeedaly	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.20	15	okeedaly	ee	2	2	ok	daly	okdaly	0	1	0	okeeey	cholainy	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.20	15	okeedaly	ee	2	2	ok	daly	okdaly	0	1	0	okeeey	cholainy	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.20	19	okeeol	ee	2	2	ok	ol	okol	0	2	2		chey	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.20	19	okeeol	ee	2	2	ok	ol	okol	0	2	2		chey	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.20	24	okeeoloky	ee	2	2	ok	oloky	okoloky	0	0	0		oty	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.20	24	okeeoloky	ee	2	2	ok	oloky	okoloky	0	0	0		oty	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.20	26	aiin	ii	2	1	a	n	an	0	0	0	oty	chas	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.20	26	aiin	ii	2	1	a	n	an	0	0	0	oty	chas	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.20	28	oteey	ee	2	2	ot	y	oty	0	3	5	chas		NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.20	28	oteey	ee	2	2	ot	y	oty	0	3	5	chas		NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.33	2	okeolaiin	ii	2	6	okeola	n	okeolan	0	0	0		chalal	NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.33	2	okeolaiin	ii	2	6	okeola	n	okeolan	0	0	0		chalal	NEOVERENO	Cc	C
+ZL3b	A	A	f72v3	f72v3.33	4	ykeeodarar	ee	2	2	yk	odarar	ykodarar	0	0	0	chalal		NEOVERENO	Cc	C
+ZL3b	B	A	f72v3	f72v3.33	4	ykeeodarar	ee	2	2	yk	odarar	ykodarar	0	0	0	chalal		NEOVERENO	Cc	C
+ZL3b	A	A	f72v2	f72v2.1	11	choraiin	ii	2	5	chora	n	choran	0	0	0			NEOVERENO	Cc	C
+ZL3b	B	A	f72v2	f72v2.1	11	choraiin	ii	2	5	chora	n	choran	0	0	0			NEOVERENO	Cc	C
+ZL3b	A	A	f72v2	f72v2.1	14	okeedy	ee	2	2	ok	dy	okdy	0	2	0		cheockhy	NEOVERENO	Cc	C
+ZL3b	B	A	f72v2	f72v2.1	14	okeedy	ee	2	2	ok	dy	okdy	0	2	0		cheockhy	NEOVERENO	Cc	C
+ZL3b	A	A	f72v2	f72v2.1	21	okeeor	ee	2	2	ok	or	okor	0	3	2	sheos	cheey	NEOVERENO	Cc	C
+ZL3b	B	A	f72v2	f72v2.1	21	okeeor	ee	2	2	ok	or	okor	0	3	2	sheos	cheey	NEOVERENO	Cc	C
+ZL3b	A	A	f72v2	f72v2.1	22	cheey	ee	2	2	ch	y	chy	0	3	2	okeeor	okeey	NEOVERENO	Cc	C
+ZL3b	B	A	f72v2	f72v2.1	22	cheey	ee	2	2	ch	y	chy	0	3	2	okeeor	okeey	NEOVERENO	Cc	C
+ZL3b	A	A	f72v2	f72v2.1	23	okeey	ee	2	2	ok	y	oky	0	3	0	cheey	teey	NEOVERENO	Cc	C
+ZL3b	B	A	f72v2	f72v2.1	23	okeey	ee	2	2	ok	y	oky	0	3	0	cheey	teey	NEOVERENO	Cc	C
+ZL3b	A	A	f72v2	f72v2.1	24	teey	ee	2	1	t	y	ty	0	3	0	okeey	cheeey	NEOVERENO	Cc	C
+ZL3b	B	A	f72v2	f72v2.1	24	teey	ee	2	1	t	y	ty	0	3	0	okeey	cheeey	NEOVERENO	Cc	C
+ZL3b	A	A	f72v2	f72v2.1	25	cheeey	eee	3	2	ch	y	chy	0	3	2	teey	okeolol	NEOVERENO	Cc	C
+ZL3b	B	A	f72v2	f72v2.1	25	cheeey	eee	3	2	ch	y	chy	0	3	2	teey	okeolol	NEOVERENO	Cc	C
+ZL3b	A	A	f72v2	f72v2.1	27	sheeoeky	ee	2	2	sh	oeky	shoeky	0	0	0	okeolol		NEOVERENO	Cc	C
+ZL3b	B	A	f72v2	f72v2.1	27	sheeoeky	ee	2	2	sh	oeky	shoeky	0	0	0	okeolol		NEOVERENO	Cc	C
+ZL3b	A	A	f72v2	f72v2.1	30	okolsaiin	ii	2	6	okolsa	n	okolsan	0	0	0			NEOVERENO	Cc	C
+ZL3b	B	A	f72v2	f72v2.1	30	okolsaiin	ii	2	6	okolsa	n	okolsan	0	0	0			NEOVERENO	Cc	C
+ZL3b	A	A	f72v2	f72v2.20	3	oteeos	ee	2	2	ot	os	otos	0	0	1	otey	sheoty	NEOVERENO	Cc	C
+ZL3b	B	A	f72v2	f72v2.20	3	oteeos	ee	2	2	ot	os	otos	0	0	1	otey	sheoty	NEOVERENO	Cc	C
+ZL3b	A	A	f72v2	f72v2.20	5	yteeg	ee	2	2	yt	g	ytg	0	0	0	sheoty	dchsaiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72v2	f72v2.20	5	yteeg	ee	2	2	yt	g	ytg	0	0	0	sheoty	dchsaiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72v2	f72v2.20	6	dchsaiin	ii	2	5	dchsa	n	dchsan	0	0	0	yteeg	shol	NEOVERENO	Cc	C
+ZL3b	B	A	f72v2	f72v2.20	6	dchsaiin	ii	2	5	dchsa	n	dchsan	0	0	0	yteeg	shol	NEOVERENO	Cc	C
+ZL3b	A	A	f72v2	f72v2.20	8	okeees	eee	3	2	ok	s	oks	0	2	0	shol		NEOVERENO	Cc	C
+ZL3b	B	A	f72v2	f72v2.20	8	okeees	eee	3	2	ok	s	oks	0	2	0	shol		NEOVERENO	Cc	C
+ZL3b	A	A	f72v2	f72v2.33	3	chokeedy	ee	2	4	chok	dy	chokdy	0	2	0	otshedy		NEOVERENO	Cc	C
+ZL3b	B	A	f72v2	f72v2.33	3	chokeedy	ee	2	4	chok	dy	chokdy	0	2	0	otshedy		NEOVERENO	Cc	C
+ZL3b	A	A	f72v1	f72v1.1	10	oleealy	ee	2	2	ol	aly	olaly	2	2	0	alshey		NEOVERENO	Cc	C
+ZL3b	B	A	f72v1	f72v1.1	10	oleealy	ee	2	2	ol	aly	olaly	2	2	0	alshey		NEOVERENO	Cc	C
+ZL3b	A	A	f72v1	f72v1.1	15	ytolaiin	ii	2	5	ytola	n	ytolan	0	0	0		ydaiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72v1	f72v1.1	15	ytolaiin	ii	2	5	ytola	n	ytolan	0	0	0		ydaiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72v1	f72v1.1	16	ydaiin	ii	2	3	yda	n	ydan	0	0	0	ytolaiin	chotar	NEOVERENO	Cc	C
+ZL3b	B	A	f72v1	f72v1.1	16	ydaiin	ii	2	3	yda	n	ydan	0	0	0	ytolaiin	chotar	NEOVERENO	Cc	C
+ZL3b	A	A	f72v1	f72v1.1	31	cheedy	ee	2	2	ch	dy	chdy	0	2	1	otar	otaraiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72v1	f72v1.1	31	cheedy	ee	2	2	ch	dy	chdy	0	2	1	otar	otaraiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72v1	f72v1.1	32	otaraiin	ii	2	5	otara	n	otaran	0	0	0	cheedy	cheeky	NEOVERENO	Cc	C
+ZL3b	B	A	f72v1	f72v1.1	32	otaraiin	ii	2	5	otara	n	otaran	0	0	0	cheedy	cheeky	NEOVERENO	Cc	C
+ZL3b	A	A	f72v1	f72v1.1	33	cheeky	ee	2	2	ch	ky	chky	0	0	0	otaraiin	okolar	NEOVERENO	Cc	C
+ZL3b	B	A	f72v1	f72v1.1	33	cheeky	ee	2	2	ch	ky	chky	0	0	0	otaraiin	okolar	NEOVERENO	Cc	C
+ZL3b	A	A	f72v1	f72v1.22	3	oteolaiin	ii	2	6	oteola	n	oteolan	0	0	0			NEOVERENO	Cc	C
+ZL3b	B	A	f72v1	f72v1.22	3	oteolaiin	ii	2	6	oteola	n	oteolan	0	0	0			NEOVERENO	Cc	C
+ZL3b	A	A	f72v1	f72v1.22	15	otolopaiin	ii	2	7	otolopa	n	otolopan	0	0	0		shaldy	NEOVERENO	Cc	C
+ZL3b	B	A	f72v1	f72v1.22	15	otolopaiin	ii	2	7	otolopa	n	otolopan	0	0	0		shaldy	NEOVERENO	Cc	C
+ZL3b	A	A	f72v1	f72v1.33	6	oteey	ee	2	2	ot	y	oty	0	3	5	yotoam	saiin	NEOVERENO	Cc	C
+ZL3b	B	A	f72v1	f72v1.33	6	oteey	ee	2	2	ot	y	oty	0	3	5	yotoam	saiin	NEOVERENO	Cc	C
+ZL3b	A	A	f72v1	f72v1.33	7	saiin	ii	2	2	sa	n	san	0	0	0	oteey		NEOVERENO	Cc	C
+ZL3b	B	A	f72v1	f72v1.33	7	saiin	ii	2	2	sa	n	san	0	0	0	oteey		NEOVERENO	Cc	C
+ZL3b	A	A	f73r	f73r.5	13	choteey	ee	2	4	chot	y	choty	0	3	2		cheteey	NEOVERENO	Cc	C
+ZL3b	B	A	f73r	f73r.5	13	choteey	ee	2	4	chot	y	choty	0	3	2		cheteey	NEOVERENO	Cc	C
+ZL3b	A	A	f73r	f73r.5	14	cheteey	ee	2	4	chet	y	chety	0	3	0	choteey		NEOVERENO	Cc	C
+ZL3b	B	A	f73r	f73r.5	14	cheteey	ee	2	4	chet	y	chety	0	3	0	choteey		NEOVERENO	Cc	C
+ZL3b	A	A	f73r	f73r.5	19	cheteey	ee	2	4	chet	y	chety	0	3	0	ar		NEOVERENO	Cc	C
+ZL3b	B	A	f73r	f73r.5	19	cheteey	ee	2	4	chet	y	chety	0	3	0	ar		NEOVERENO	Cc	C
+ZL3b	A	A	f73r	f73r.5	22	shetee	ee	2	4	shet		shet	0		0	airalor	yteey	NEOVERENO	Cc	C
+ZL3b	B	A	f73r	f73r.5	22	shetee	ee	2	4	shet		shet	0		0	airalor	yteey	NEOVERENO	Cc	C
+ZL3b	A	A	f73r	f73r.5	23	yteey	ee	2	2	yt	y	yty	0	3	0	shetee	cheody	NEOVERENO	Cc	C
+ZL3b	B	A	f73r	f73r.5	23	yteey	ee	2	2	yt	y	yty	0	3	0	shetee	cheody	NEOVERENO	Cc	C
+ZL3b	A	A	f73r	f73r.22	4	opaiin	ii	2	3	opa	n	opan	0	0	0	al	olalaiin	NEOVERENO	Cc	C
+ZL3b	B	A	f73r	f73r.22	4	opaiin	ii	2	3	opa	n	opan	0	0	0	al	olalaiin	NEOVERENO	Cc	C
+ZL3b	A	A	f73r	f73r.22	5	olalaiin	ii	2	5	olala	n	olalan	0	0	0	opaiin	s	NEOVERENO	Cc	C
+ZL3b	B	A	f73r	f73r.22	5	olalaiin	ii	2	5	olala	n	olalan	0	0	0	opaiin	s	NEOVERENO	Cc	C
+ZL3b	A	A	f73r	f73r.22	11	otareees	eee	3	4	otar	s	otars	6	2	0	oram	olteey	NEOVERENO	Cc	C
+ZL3b	B	A	f73r	f73r.22	11	otareees	eee	3	4	otar	s	otars	6	2	0	oram	olteey	NEOVERENO	Cc	C
+ZL3b	A	A	f73r	f73r.22	12	olteey	ee	2	3	olt	y	olty	0	3	0	otareees	okees	NEOVERENO	Cc	C
+ZL3b	B	A	f73r	f73r.22	12	olteey	ee	2	3	olt	y	olty	0	3	0	otareees	okees	NEOVERENO	Cc	C
+ZL3b	A	A	f73r	f73r.22	13	okees	ee	2	2	ok	s	oks	0	2	0	olteey		NEOVERENO	Cc	C
+ZL3b	B	A	f73r	f73r.22	13	okees	ee	2	2	ok	s	oks	0	2	0	olteey		NEOVERENO	Cc	C
+ZL3b	A	A	f73r	f73r.22	17	daiin	ii	2	2	da	n	dan	0	0	1	oparchey	qocheey	NEOVERENO	Cc	C
+ZL3b	B	A	f73r	f73r.22	17	daiin	ii	2	2	da	n	dan	0	0	1	oparchey	qocheey	NEOVERENO	Cc	C
+ZL3b	A	A	f73r	f73r.22	18	qocheey	ee	2	4	qoch	y	qochy	0	3	0	daiin		NEOVERENO	Cc	C
+ZL3b	B	A	f73r	f73r.22	18	qocheey	ee	2	4	qoch	y	qochy	0	3	0	daiin		NEOVERENO	Cc	C
+ZL3b	A	A	f73r	f73r.22	21	cheesy	ee	2	2	ch	sy	chsy	0	0	0	dal		NEOVERENO	Cc	C
+ZL3b	B	A	f73r	f73r.22	21	cheesy	ee	2	2	ch	sy	chsy	0	0	0	dal		NEOVERENO	Cc	C
+ZL3b	A	A	f73r	f73r.33	3	oteey	ee	2	2	ot	y	oty	0	3	5	chedain	chedaly	NEOVERENO	Cc	C
+ZL3b	B	A	f73r	f73r.33	3	oteey	ee	2	2	ot	y	oty	0	3	5	chedain	chedaly	NEOVERENO	Cc	C
+ZL3b	A	A	f73r	f73r.33	6	chepcheesaly	ee	2	6	chepch	saly	chepchsaly	0	1	0	okechs	oteodal	NEOVERENO	Cc	C
+ZL3b	B	A	f73r	f73r.33	6	chepcheesaly	ee	2	6	chepch	saly	chepchsaly	0	1	0	okechs	oteodal	NEOVERENO	Cc	C
+ZL3b	A	A	f73v	f73v.5	3	okodeey	ee	2	4	okod	y	okody	0	3	2	ykeody	qopchey	NEOVERENO	Cc	C
+ZL3b	B	A	f73v	f73v.5	3	okodeey	ee	2	4	okod	y	okody	0	3	2	ykeody	qopchey	NEOVERENO	Cc	C
+ZL3b	A	A	f73v	f73v.5	5	opaiin	ii	2	3	opa	n	opan	0	0	0	qopchey	qoteedy	NEOVERENO	Cc	C
+ZL3b	B	A	f73v	f73v.5	5	opaiin	ii	2	3	opa	n	opan	0	0	0	qopchey	qoteedy	NEOVERENO	Cc	C
+ZL3b	A	A	f73v	f73v.5	6	qoteedy	ee	2	3	qot	dy	qotdy	0	2	0	opaiin	dpy	NEOVERENO	Cc	C
+ZL3b	B	A	f73v	f73v.5	6	qoteedy	ee	2	3	qot	dy	qotdy	0	2	0	opaiin	dpy	NEOVERENO	Cc	C
+ZL3b	A	A	f73v	f73v.5	16	ykeesaly	ee	2	2	yk	saly	yksaly	0	1	0		y	NEOVERENO	Cc	C
+ZL3b	B	A	f73v	f73v.5	16	ykeesaly	ee	2	2	yk	saly	yksaly	0	1	0		y	NEOVERENO	Cc	C
+ZL3b	A	A	f73v	f73v.5	24	eeey	eee	3	0		y	y		3	3	ytedar	qokeey	NEOVERENO	Cc	C
+ZL3b	B	A	f73v	f73v.5	24	eeey	eee	3	0		y	y		3	3	ytedar	qokeey	NEOVERENO	Cc	C
+ZL3b	A	A	f73v	f73v.5	25	qokeey	ee	2	3	qok	y	qoky	0	3	0	eeey	oty	NEOVERENO	Cc	C
+ZL3b	B	A	f73v	f73v.5	25	qokeey	ee	2	3	qok	y	qoky	0	3	0	eeey	oty	NEOVERENO	Cc	C
+ZL3b	A	A	f73v	f73v.5	27	yteedy	ee	2	2	yt	dy	ytdy	0	2	0	oty	choldy	NEOVERENO	Cc	C
+ZL3b	B	A	f73v	f73v.5	27	yteedy	ee	2	2	yt	dy	ytdy	0	2	0	oty	choldy	NEOVERENO	Cc	C
+ZL3b	A	A	f73v	f73v.5	29	qokalaiin	ii	2	6	qokala	n	qokalan	0	0	0	choldy	ykaipy	NEOVERENO	Cc	C
+ZL3b	B	A	f73v	f73v.5	29	qokalaiin	ii	2	6	qokala	n	qokalan	0	0	0	choldy	ykaipy	NEOVERENO	Cc	C
+ZL3b	A	A	f73v	f73v.22	4	chokeedam	ee	2	4	chok	dam	chokdam	0	0	0	oteolain	otody	NEOVERENO	Cc	C
+ZL3b	B	A	f73v	f73v.22	4	chokeedam	ee	2	4	chok	dam	chokdam	0	0	0	oteolain	otody	NEOVERENO	Cc	C
+ZL3b	A	A	f73v	f73v.22	16	chodaiin	ii	2	5	choda	n	chodan	0	0	0	otey	chey	NEOVERENO	Cc	C
+ZL3b	B	A	f73v	f73v.22	16	chodaiin	ii	2	5	choda	n	chodan	0	0	0	otey	chey	NEOVERENO	Cc	C
+ZL3b	A	A	f73v	f73v.22	18	okeedy	ee	2	2	ok	dy	okdy	0	2	0	chey	saly	NEOVERENO	Cc	C
+ZL3b	B	A	f73v	f73v.22	18	okeedy	ee	2	2	ok	dy	okdy	0	2	0	chey	saly	NEOVERENO	Cc	C
+ZL3b	A	B	f82r	f82r.44	1	olaiin	ii	2	3	ola	n	olan	0	0	0			NEOVERENO	Ln	L
+ZL3b	B	B	f82r	f82r.44	1	olaiin	ii	2	3	ola	n	olan	0	0	0			NEOVERENO	Ln	L
+ZL3b	A	B	f82r	f82r.45	1	okeear	ee	2	2	ok	ar	okar	0	8	0			NEOVERENO	Ln	L
+ZL3b	B	B	f82r	f82r.45	1	okeear	ee	2	2	ok	ar	okar	0	8	0			NEOVERENO	Ln	L
+ZL3b	A	B	f82v	f82v.3	1	daiinoty	ii	2	2	da	noty	danoty	0	0	0			NEOVERENO	Lt	L
+ZL3b	B	B	f82v	f82v.3	1	daiinoty	ii	2	2	da	noty	danoty	0	0	0			NEOVERENO	Lt	L
+ZL3b	A	B	f82v	f82v.39	1	olkeedy	ee	2	3	olk	dy	olkdy	0	2	0			NEOVERENO	Ln	L
+ZL3b	B	B	f82v	f82v.39	1	olkeedy	ee	2	3	olk	dy	olkdy	0	2	0			NEOVERENO	Ln	L
+ZL3b	A	B	f82v	f82v.48	1	oteedy	ee	2	2	ot	dy	otdy	0	2	0			NEOVERENO	Lt	L
+ZL3b	B	B	f82v	f82v.48	1	oteedy	ee	2	2	ot	dy	otdy	0	2	0			NEOVERENO	Lt	L
+IT2a	A	A	f71r	f71r.1	1	olkeeody	ee	2	3	olk	ody	olkody	0	1	0		okody	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.1	1	olkeeody	ee	2	3	olk	ody	olkody	0	1	0		okody	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.1	5	eey	ee	2	0		y	y		3	3	oky	okeodar	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.1	5	eey	ee	2	0		y	y		3	3	oky	okeodar	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.1	11	oteey	ee	2	2	ot	y	oty	0	3	6	otol	ar	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.1	11	oteey	ee	2	2	ot	y	oty	0	3	6	otol	ar	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.1	13	ykooar	oo	2	2	yk	ar	ykar	0	19	0	ar	aiin	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.1	13	ykooar	oo	2	2	yk	ar	ykar	0	19	0	ar	aiin	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.1	14	aiin	ii	2	1	a	n	an	0	0	1	ykooar	aekeeey	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.1	14	aiin	ii	2	1	a	n	an	0	0	1	ykooar	aekeeey	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.1	15	aekeeey	eee	3	3	aek	y	aeky	0	3	0	aiin	okeokeokeody	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.1	15	aekeeey	eee	3	3	aek	y	aeky	0	3	0	aiin	okeokeokeody	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.1	20	aiin	ii	2	1	a	n	an	0	0	1	s	otokeoar	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.1	20	aiin	ii	2	1	a	n	an	0	0	1	s	otokeoar	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.1	28	oteeeodar	eee	3	2	ot	odar	otodar	0	0	0	shckhey	oteody	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.1	28	oteeeodar	eee	3	2	ot	odar	otodar	0	0	0	shckhey	oteody	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.1	31	aiin	ii	2	1	a	n	an	0	0	1	otol	shoekey	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.1	31	aiin	ii	2	1	a	n	an	0	0	1	otol	shoekey	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.1	36	cheeokseo	ee	2	2	ch	okseo	chokseo	0	0	0	ald	qorky	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.1	36	cheeokseo	ee	2	2	ch	okseo	chokseo	0	0	0	ald	qorky	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.12	4	oteesaey	ee	2	2	ot	saey	otsaey	0	0	0	ockhey	lsheotey	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.12	4	oteesaey	ee	2	2	ot	saey	otsaey	0	0	0	ockhey	lsheotey	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.12	9	oteey	ee	2	2	ot	y	oty	0	3	6	shey	otechar	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.12	9	oteey	ee	2	2	ot	y	oty	0	3	6	shey	otechar	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.12	13	eeedy	eee	3	0		dy	dy		8	8	okody	oteodal	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.12	13	eeedy	eee	3	0		dy	dy		8	8	okody	oteodal	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.12	17	daiin	ii	2	2	da	n	dan	0	0	1	lkchol	okeeees	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.12	17	daiin	ii	2	2	da	n	dan	0	0	1	lkchol	okeeees	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.12	18	okeeees	eeee	4	2	ok	s	oks	0	2	0	daiin	ykees	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.12	18	okeeees	eeee	4	2	ok	s	oks	0	2	0	daiin	ykees	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.12	19	ykees	ee	2	2	yk	s	yks	0	2	0	okeeees	al	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.12	19	ykees	ee	2	2	yk	s	yks	0	2	0	okeeees	al	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.15	1	oteeol	ee	2	2	ot	ol	otol	0	2	5			NEOVERENO	Lz	L
+IT2a	B	A	f71r	f71r.15	1	oteeol	ee	2	2	ot	ol	otol	0	2	5			NEOVERENO	Lz	L
+IT2a	A	A	f71r	f71r.18	1	oteeol	ee	2	2	ot	ol	otol	0	2	5		otal	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.18	1	oteeol	ee	2	2	ot	ol	otol	0	2	5		otal	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.18	7	okeeody	ee	2	2	ok	ody	okody	0	1	2	chetshy	oteey	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.18	7	okeeody	ee	2	2	ok	ody	okody	0	1	2	chetshy	oteey	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.18	8	oteey	ee	2	2	ot	y	oty	0	3	6	okeeody	chekeen	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.18	8	oteey	ee	2	2	ot	y	oty	0	3	6	okeeody	chekeen	NEOVERENO	Cc	C
+IT2a	A	A	f71r	f71r.18	9	chekeen	ee	2	4	chek	n	chekn	0	0	0	oteey	okeol	NEOVERENO	Cc	C
+IT2a	B	A	f71r	f71r.18	9	chekeen	ee	2	4	chek	n	chekn	0	0	0	oteey	okeol	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.1	3	oteeodaiin	ee	2	2	ot	odaiin	otodaiin	0	0	0	parar	she	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.1	3	oteeodaiin	ii	2	7	oteeoda	n	oteeodan	0	0	0	parar	she	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.1	3	oteeodaiin	ee	2	2	ot	odaiin	otodaiin	0	0	0	parar	she	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.1	3	oteeodaiin	ii	2	7	oteeoda	n	oteeodan	0	0	0	parar	she	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.1	5	ateey	ee	2	2	at	y	aty	0	3	0	she	daiin	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.1	5	ateey	ee	2	2	at	y	aty	0	3	0	she	daiin	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.1	6	daiin	ii	2	2	da	n	dan	0	0	1	ateey	oteokeey	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.1	6	daiin	ii	2	2	da	n	dan	0	0	1	ateey	oteokeey	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.1	7	oteokeey	ee	2	5	oteok	y	oteoky	0	3	0	daiin	dal	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.1	7	oteokeey	ee	2	5	oteok	y	oteoky	0	3	0	daiin	dal	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.1	10	oteey	ee	2	2	ot	y	oty	0	3	6	al	teey	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.1	10	oteey	ee	2	2	ot	y	oty	0	3	6	al	teey	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.1	11	teey	ee	2	1	t	y	ty	0	3	0	oteey	dy	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.1	11	teey	ee	2	1	t	y	ty	0	3	0	oteey	dy	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.1	14	keey	ee	2	1	k	y	ky	0	3	1	otchy	shseor	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.1	14	keey	ee	2	1	k	y	ky	0	3	1	otchy	shseor	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.1	19	sheeolody	ee	2	2	sh	olody	sholody	0	0	0		alody	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.1	19	sheeolody	ee	2	2	sh	olody	sholody	0	0	0		alody	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.1	28	aiin	ii	2	1	a	n	an	0	0	1	al	oteochor	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.1	28	aiin	ii	2	1	a	n	an	0	0	1	al	oteochor	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.1	31	oteey	ee	2	2	ot	y	oty	0	3	6	okeodaly	teeey	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.1	31	oteey	ee	2	2	ot	y	oty	0	3	6	okeodaly	teeey	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.1	32	teeey	eee	3	1	t	y	ty	0	3	0	oteey	okeey	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.1	32	teeey	eee	3	1	t	y	ty	0	3	0	oteey	okeey	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.1	33	okeey	ee	2	2	ok	y	oky	0	3	4	teeey	keor	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.1	33	okeey	ee	2	2	ok	y	oky	0	3	4	teeey	keor	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.7	1	otaiin	ii	2	3	ota	n	otan	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f71v	f71v.7	1	otaiin	ii	2	3	ota	n	otan	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f71v	f71v.8	1	okaraiin	ii	2	5	okara	n	okaran	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f71v	f71v.8	1	okaraiin	ii	2	5	okara	n	okaran	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f71v	f71v.12	2	oteeos	ee	2	2	ot	os	otos	0	2	1	chal	al	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.12	2	oteeos	ee	2	2	ot	os	otos	0	2	1	chal	al	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.12	11	kaiin	ii	2	2	ka	n	kan	0	0	0	oto	chey	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.12	11	kaiin	ii	2	2	ka	n	kan	0	0	0	oto	chey	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.12	24	cheey	ee	2	2	ch	y	chy	0	3	5	okeo	otal	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.12	24	cheey	ee	2	2	ch	y	chy	0	3	5	okeo	otal	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.12	30	sheeor	ee	2	2	sh	or	shor	0	8	2	okol		NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.12	30	sheeor	ee	2	2	sh	or	shor	0	8	2	okol		NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.15	1	otalaiin	ii	2	5	otala	n	otalan	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f71v	f71v.15	1	otalaiin	ii	2	5	otala	n	otalan	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f71v	f71v.18	1	okeey	ee	2	2	ok	y	oky	0	3	4		okeosar	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.18	1	okeey	ee	2	2	ok	y	oky	0	3	4		okeosar	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.18	3	otaiin	ii	2	3	ota	n	otan	0	0	0	okeosar	chkeeal	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.18	3	otaiin	ii	2	3	ota	n	otan	0	0	0	okeosar	chkeeal	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.18	4	chkeeal	ee	2	3	chk	al	chkal	0	23	0	otaiin	okal	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.18	4	chkeeal	ee	2	3	chk	al	chkal	0	23	0	otaiin	okal	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.18	6	cheekaiin	ee	2	2	ch	kaiin	chkaiin	0	1	0	okal	okaiin	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.18	6	cheekaiin	ii	2	6	cheeka	n	cheekan	0	0	0	okal	okaiin	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.18	6	cheekaiin	ee	2	2	ch	kaiin	chkaiin	0	1	0	okal	okaiin	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.18	6	cheekaiin	ii	2	6	cheeka	n	cheekan	0	0	0	okal	okaiin	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.18	7	okaiin	ii	2	3	oka	n	okan	0	0	0	cheekaiin	okchor	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.18	7	okaiin	ii	2	3	oka	n	okan	0	0	0	cheekaiin	okchor	NEOVERENO	Cc	C
+IT2a	A	A	f71v	f71v.18	10	oteey	ee	2	2	ot	y	oty	0	3	6	dar	kal	NEOVERENO	Cc	C
+IT2a	B	A	f71v	f71v.18	10	oteey	ee	2	2	ot	y	oty	0	3	6	dar	kal	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.1	1	oteeo	ee	2	2	ot	o	oto	0	3	5		ckhey	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.1	1	oteeo	ee	2	2	ot	o	oto	0	3	5		ckhey	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.1	7	oteey	ee	2	2	ot	y	oty	0	3	6	al	chedal	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.1	7	oteey	ee	2	2	ot	y	oty	0	3	6	al	chedal	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.1	9	oteedy	ee	2	2	ot	dy	otdy	0	8	0	chedal	okeodaly	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.1	9	oteedy	ee	2	2	ot	dy	otdy	0	8	0	chedal	okeodaly	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.1	14	okaiis	ii	2	3	oka	s	okas	0	2	0	cheolky	okeedy	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.1	14	okaiis	ii	2	3	oka	s	okas	0	2	0	cheolky	okeedy	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.1	15	okeedy	ee	2	2	ok	dy	okdy	0	8	0	okaiis	sheoltey	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.1	15	okeedy	ee	2	2	ok	dy	okdy	0	8	0	okaiis	sheoltey	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.1	18	aiin	ii	2	1	a	n	an	0	0	1	cheor	ydal	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.1	18	aiin	ii	2	1	a	n	an	0	0	1	cheor	ydal	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.1	24	chalaiin	ii	2	5	chala	n	chalan	0	0	0	shol	chekeol	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.1	24	chalaiin	ii	2	5	chala	n	chalan	0	0	0	shol	chekeol	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.1	29	aiin	ii	2	1	a	n	an	0	0	1	ar	otar	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.1	29	aiin	ii	2	1	a	n	an	0	0	1	ar	otar	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.1	39	okeeas	ee	2	2	ok	as	okas	0	2	0	dar	aiin	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.1	39	okeeas	ee	2	2	ok	as	okas	0	2	0	dar	aiin	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.1	40	aiin	ii	2	1	a	n	an	0	0	1	okeeas	oteey	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.1	40	aiin	ii	2	1	a	n	an	0	0	1	okeeas	oteey	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.1	41	oteey	ee	2	2	ot	y	oty	0	3	6	aiin	okoiin	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.1	41	oteey	ee	2	2	ot	y	oty	0	3	6	aiin	okoiin	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.1	42	okoiin	ii	2	3	oko	n	okon	0	0	0	oteey		NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.1	42	okoiin	ii	2	3	oko	n	okon	0	0	0	oteey		NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.3	1	chdaiirsainy	ii	2	4	chda	rsainy	chdarsainy	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72r1	f72r1.3	1	chdaiirsainy	ii	2	4	chda	rsainy	chdarsainy	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72r1	f72r1.4	1	oaiin	ii	2	2	oa	n	oan	0	0	0		ar	NEOVERENO	Lz	L
+IT2a	B	A	f72r1	f72r1.4	1	oaiin	ii	2	2	oa	n	oan	0	0	0		ar	NEOVERENO	Lz	L
+IT2a	A	A	f72r1	f72r1.9	1	otaiin	ii	2	3	ota	n	otan	0	0	0		otain	NEOVERENO	Lz	L
+IT2a	B	A	f72r1	f72r1.9	1	otaiin	ii	2	3	ota	n	otan	0	0	0		otain	NEOVERENO	Lz	L
+IT2a	A	A	f72r1	f72r1.12	7	otaiin	ii	2	3	ota	n	otan	0	0	0	okalal	sheol	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.12	7	otaiin	ii	2	3	ota	n	otan	0	0	0	okalal	sheol	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.12	9	aiin	ii	2	1	a	n	an	0	0	1	sheol	otaiin	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.12	9	aiin	ii	2	1	a	n	an	0	0	1	sheol	otaiin	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.12	10	otaiin	ii	2	3	ota	n	otan	0	0	0	aiin	chetey	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.12	10	otaiin	ii	2	3	ota	n	otan	0	0	0	aiin	chetey	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.12	13	oteoteeody	ee	2	5	oteot	ody	oteotody	0	1	0	cheolor	otor	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.12	13	oteoteeody	ee	2	5	oteot	ody	oteotody	0	1	0	cheolor	otor	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.12	15	chokaiin	ii	2	5	choka	n	chokan	0	0	0	otor	okaiin	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.12	15	chokaiin	ii	2	5	choka	n	chokan	0	0	0	otor	okaiin	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.12	16	okaiin	ii	2	3	oka	n	okan	0	0	0	chokaiin	al	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.12	16	okaiin	ii	2	3	oka	n	okan	0	0	0	chokaiin	al	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.12	19	cheedy	ee	2	2	ch	dy	chdy	0	8	4	alo	oteorar	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.12	19	cheedy	ee	2	2	ch	dy	chdy	0	8	4	alo	oteorar	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.16	1	okeey	ee	2	2	ok	y	oky	0	3	4		ary	NEOVERENO	Lz	L
+IT2a	B	A	f72r1	f72r1.16	1	okeey	ee	2	2	ok	y	oky	0	3	4		ary	NEOVERENO	Lz	L
+IT2a	A	A	f72r1	f72r1.18	1	oteeols	ee	2	2	ot	ols	otols	0	0	0		yroly	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.18	1	oteeols	ee	2	2	ot	ols	otols	0	0	0		yroly	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.18	3	okees	ee	2	2	ok	s	oks	0	2	0		al	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.18	3	okees	ee	2	2	ok	s	oks	0	2	0		al	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.18	5	aiin	ii	2	1	a	n	an	0	0	1	al	okeor	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.18	5	aiin	ii	2	1	a	n	an	0	0	1	al	okeor	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.18	10	aiin	ii	2	1	a	n	an	0	0	1	oteos	chal	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.18	10	aiin	ii	2	1	a	n	an	0	0	1	oteos	chal	NEOVERENO	Cc	C
+IT2a	A	A	f72r1	f72r1.18	12	otaiin	ii	2	3	ota	n	otan	0	0	0	chal	otchor	NEOVERENO	Cc	C
+IT2a	B	A	f72r1	f72r1.18	12	otaiin	ii	2	3	ota	n	otan	0	0	0	chal	otchor	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	2	aiin	ii	2	1	a	n	an	0	0	1	oteos	okeo	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	2	aiin	ii	2	1	a	n	an	0	0	1	oteos	okeo	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	4	daiin	ii	2	2	da	n	dan	0	0	1	okeo	okeey	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	4	daiin	ii	2	2	da	n	dan	0	0	1	okeo	okeey	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	5	okeey	ee	2	2	ok	y	oky	0	3	4	daiin	cheokeodal	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	5	okeey	ee	2	2	ok	y	oky	0	3	4	daiin	cheokeodal	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	9	olcthhy	hh	2	4	olct	y	olcty	0	3	0	okeol	oteeykeey	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	10	oteeykeey	ee	2	2	ot	ykeey	otykeey	0	1	0	olcthhy	tey	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	10	oteeykeey	ee	2	6	oteeyk	y	oteeyky	0	3	0	olcthhy	tey	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	10	oteeykeey	ee	2	2	ot	ykeey	otykeey	0	1	0	olcthhy	tey	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	10	oteeykeey	ee	2	6	oteeyk	y	oteeyky	0	3	0	olcthhy	tey	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	12	okalaiin	ii	2	5	okala	n	okalan	0	0	0	tey	okalchal	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	12	okalaiin	ii	2	5	okala	n	okalan	0	0	0	tey	okalchal	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	16	okeey	ee	2	2	ok	y	oky	0	3	4	al	daiin	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	16	okeey	ee	2	2	ok	y	oky	0	3	4	al	daiin	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	17	daiin	ii	2	2	da	n	dan	0	0	1	okeey	otar	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	17	daiin	ii	2	2	da	n	dan	0	0	1	okeey	otar	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	20	chtaiin	ii	2	4	chta	n	chtan	0	0	0	al	otseey	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	20	chtaiin	ii	2	4	chta	n	chtan	0	0	0	al	otseey	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	21	otseey	ee	2	3	ots	y	otsy	0	3	0	chtaiin	qooeel	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	21	otseey	ee	2	3	ots	y	otsy	0	3	0	chtaiin	qooeel	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	22	qooeel	oo	2	1	q	eel	qeel	0	0	0	otseey	ckhal	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	22	qooeel	ee	2	3	qoo	l	qool	0	0	0	otseey	ckhal	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	22	qooeel	oo	2	1	q	eel	qeel	0	0	0	otseey	ckhal	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	22	qooeel	ee	2	3	qoo	l	qool	0	0	0	otseey	ckhal	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	24	chekaiin	ii	2	5	cheka	n	chekan	0	0	0	ckhal	otaiin	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	24	chekaiin	ii	2	5	cheka	n	chekan	0	0	0	ckhal	otaiin	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	25	otaiin	ii	2	3	ota	n	otan	0	0	0	chekaiin	chy	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	25	otaiin	ii	2	3	ota	n	otan	0	0	0	chekaiin	chy	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	29	aiin	ii	2	1	a	n	an	0	0	1	r	al	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	29	aiin	ii	2	1	a	n	an	0	0	1	r	al	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	33	chekaiin	ii	2	5	cheka	n	chekan	0	0	0	sho		NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	33	chekaiin	ii	2	5	cheka	n	chekan	0	0	0	sho		NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	36	saiin	ii	2	2	sa	n	san	0	0	0	qokeodal		NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	36	saiin	ii	2	2	sa	n	san	0	0	0	qokeodal		NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.6	38	otees	ee	2	2	ot	s	ots	0	2	0	otais		NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.6	38	otees	ee	2	2	ot	s	ots	0	2	0	otais		NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.12	1	okeey	ee	2	2	ok	y	oky	0	3	4		ary	NEOVERENO	Lz	L
+IT2a	B	A	f72r2	f72r2.12	1	okeey	ee	2	2	ok	y	oky	0	3	4		ary	NEOVERENO	Lz	L
+IT2a	A	A	f72r2	f72r2.13	1	oteeary	ee	2	2	ot	ary	otary	0	3	0			NEOVERENO	Lz	L
+IT2a	B	A	f72r2	f72r2.13	1	oteeary	ee	2	2	ot	ary	otary	0	3	0			NEOVERENO	Lz	L
+IT2a	A	A	f72r2	f72r2.22	1	oteey	ee	2	2	ot	y	oty	0	3	6		tey	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.22	1	oteey	ee	2	2	ot	y	oty	0	3	6		tey	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.22	7	yaiin	ii	2	2	ya	n	yan	1	0	0	cheol	oteodaiin	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.22	7	yaiin	ii	2	2	ya	n	yan	1	0	0	cheol	oteodaiin	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.22	8	oteodaiin	ii	2	6	oteoda	n	oteodan	0	0	0	yaiin	shokal	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.22	8	oteodaiin	ii	2	6	oteoda	n	oteodan	0	0	0	yaiin	shokal	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.22	11	otaiin	ii	2	3	ota	n	otan	0	0	0	otey	otal	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.22	11	otaiin	ii	2	3	ota	n	otan	0	0	0	otey	otal	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.22	17	cseteeey	eee	3	4	cset	y	csety	0	3	0	dalchdy	okal	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.22	17	cseteeey	eee	3	4	cset	y	csety	0	3	0	dalchdy	okal	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.22	20	qoteeody	ee	2	3	qot	ody	qotody	0	1	0	shey	sheycthy	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.22	20	qoteeody	ee	2	3	qot	ody	qotody	0	1	0	shey	sheycthy	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.22	23	chees	ee	2	2	ch	s	chs	0	2	2	chotal	otoees	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.22	23	chees	ee	2	2	ch	s	chs	0	2	2	chotal	otoees	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.22	24	otoees	ee	2	3	oto	s	otos	5	2	1	chees	aiin	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.22	24	otoees	ee	2	3	oto	s	otos	5	2	1	chees	aiin	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.22	25	aiin	ii	2	1	a	n	an	0	0	1	otoees		NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.22	25	aiin	ii	2	1	a	n	an	0	0	1	otoees		NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.32	4	okaiin	ii	2	3	oka	n	okan	0	0	0	aloy	otees	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.32	4	okaiin	ii	2	3	oka	n	okan	0	0	0	aloy	otees	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.32	5	otees	ee	2	2	ot	s	ots	0	2	0	okaiin	chs	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.32	5	otees	ee	2	2	ot	s	ots	0	2	0	okaiin	chs	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.32	7	chchs	chch	2	0		s	s		2	2	chs	ar	NEOVERENO	Cc	C
+IT2a	A	A	f72r2	f72r2.32	13	okaiin	ii	2	3	oka	n	okan	0	0	0	otchey	ola	NEOVERENO	Cc	C
+IT2a	B	A	f72r2	f72r2.32	13	okaiin	ii	2	3	oka	n	okan	0	0	0	otchey	ola	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	1	okeey	ee	2	2	ok	y	oky	0	3	4		cheky	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	1	okeey	ee	2	2	ok	y	oky	0	3	4		cheky	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	4	ykeey	ee	2	2	yk	y	yky	0	3	0	oteo	chedaiin	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	4	ykeey	ee	2	2	yk	y	yky	0	3	0	oteo	chedaiin	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	5	chedaiin	ii	2	5	cheda	n	chedan	0	0	0	ykeey	okeeol	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	5	chedaiin	ii	2	5	cheda	n	chedan	0	0	0	ykeey	okeeol	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	6	okeeol	ee	2	2	ok	ol	okol	0	2	4	chedaiin	cheeor	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	6	okeeol	ee	2	2	ok	ol	okol	0	2	4	chedaiin	cheeor	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	7	cheeor	ee	2	2	ch	or	chor	0	8	0	okeeol	chocthar	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	7	cheeor	ee	2	2	ch	or	chor	0	8	0	okeeol	chocthar	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	11	oteedy	ee	2	2	ot	dy	otdy	0	8	0	oteody	okeolaiin	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	11	oteedy	ee	2	2	ot	dy	otdy	0	8	0	oteody	okeolaiin	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	12	okeolaiin	ii	2	6	okeola	n	okeolan	0	0	0	oteedy	oteey	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	12	okeolaiin	ii	2	6	okeola	n	okeolan	0	0	0	oteedy	oteey	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	13	oteey	ee	2	2	ot	y	oty	0	3	6	okeolaiin	okarar	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	13	oteey	ee	2	2	ot	y	oty	0	3	6	okeolaiin	okarar	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	18	alaiiin	iii	3	3	ala	n	alan	0	0	0	al	okeos	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	18	alaiiin	iii	3	3	ala	n	alan	0	0	0	al	okeos	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	20	olaiin	ii	2	3	ola	n	olan	1	0	0	okeos	okos	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	20	olaiin	ii	2	3	ola	n	olan	1	0	0	okeos	okos	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	25	aiin	ii	2	1	a	n	an	0	0	1	sar	chekaithhy	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	25	aiin	ii	2	1	a	n	an	0	0	1	sar	chekaithhy	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	26	chekaithhy	hh	2	7	chekait	y	chekaity	0	3	0	aiin	chokees	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	26	chekaithhy	hh	2	7	chekait	y	chekaity	0	3	0	aiin	chokees	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	27	chokees	ee	2	4	chok	s	choks	0	2	0	chekaithhy	oteedy	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	27	chokees	ee	2	4	chok	s	choks	0	2	0	chekaithhy	oteedy	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	28	oteedy	ee	2	2	ot	dy	otdy	0	8	0	chokees	chekar	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	28	oteedy	ee	2	2	ot	dy	otdy	0	8	0	chokees	chekar	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	34	oiin	ii	2	1	o	n	on	3	0	0	os	okeeey	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	34	oiin	ii	2	1	o	n	on	3	0	0	os	okeeey	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	35	okeeey	eee	3	2	ok	y	oky	0	3	4	oiin	cheey	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	35	okeeey	eee	3	2	ok	y	oky	0	3	4	oiin	cheey	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	36	cheey	ee	2	2	ch	y	chy	0	3	5	okeeey	ches	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	36	cheey	ee	2	2	ch	y	chy	0	3	5	okeeey	ches	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	42	choteey	ee	2	4	chot	y	choty	0	3	2	shocthy	ereoly	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	42	choteey	ee	2	4	chot	y	choty	0	3	2	shocthy	ereoly	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.1	45	sheey	ee	2	2	sh	y	shy	0	3	2	oheol	chorain	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.1	45	sheey	ee	2	2	sh	y	shy	0	3	2	oheol	chorain	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.2	1	olkalaiin	ii	2	6	olkala	n	olkalan	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.2	1	olkalaiin	ii	2	6	olkala	n	olkalan	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.4	2	aiin	ii	2	1	a	n	an	0	0	1	or	am	NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.4	2	aiin	ii	2	1	a	n	an	0	0	1	or	am	NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.5	3	sheeen	eee	3	2	sh	n	shn	0	0	0	as		NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.5	3	sheeen	eee	3	2	sh	n	shn	0	0	0	as		NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.6	1	otosaiin	ii	2	5	otosa	n	otosan	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.6	1	otosaiin	ii	2	5	otosa	n	otosan	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.7	1	opoiisooin	ii	2	3	opo	sooin	oposooin	0	0	0		al	NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.7	1	opoiisooin	oo	2	6	opoiis	in	opoiisin	0	1	0		al	NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.7	1	opoiisooin	ii	2	3	opo	sooin	oposooin	0	0	0		al	NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.7	1	opoiisooin	oo	2	6	opoiis	in	opoiisin	0	1	0		al	NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.8	1	ypaiin	ii	2	3	ypa	n	ypan	0	0	0		aloly	NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.8	1	ypaiin	ii	2	3	ypa	n	ypan	0	0	0		aloly	NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.9	1	oteey	ee	2	2	ot	y	oty	0	3	6		daiin	NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.9	1	oteey	ee	2	2	ot	y	oty	0	3	6		daiin	NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.9	2	daiin	ii	2	2	da	n	dan	0	0	1	oteey		NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.9	2	daiin	ii	2	2	da	n	dan	0	0	1	oteey		NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.10	1	oeeeodaiin	eee	3	1	o	odaiin	oodaiin	3	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.10	1	oeeeodaiin	ii	2	7	oeeeoda	n	oeeeodan	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.10	1	oeeeodaiin	eee	3	1	o	odaiin	oodaiin	3	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.10	1	oeeeodaiin	ii	2	7	oeeeoda	n	oeeeodan	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.12	1	opoeey	ee	2	3	opo	y	opoy	0	3	0		okaiin	NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.12	1	opoeey	ee	2	3	opo	y	opoy	0	3	0		okaiin	NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.12	2	okaiin	ii	2	3	oka	n	okan	0	0	0	opoeey		NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.12	2	okaiin	ii	2	3	oka	n	okan	0	0	0	opoeey		NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.14	4	sheedy	ee	2	2	sh	dy	shdy	0	8	0	okoey	oteodar	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.14	4	sheedy	ee	2	2	sh	dy	shdy	0	8	0	okoey	oteodar	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.14	10	cheolaiin	ii	2	6	cheola	n	cheolan	0	0	0	oteos	ykeeoly	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.14	10	cheolaiin	ii	2	6	cheola	n	cheolan	0	0	0	oteos	ykeeoly	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.14	11	ykeeoly	ee	2	2	yk	oly	ykoly	0	0	1	cheolaiin	otaiin	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.14	11	ykeeoly	ee	2	2	yk	oly	ykoly	0	0	1	cheolaiin	otaiin	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.14	12	otaiin	ii	2	3	ota	n	otan	0	0	0	ykeeoly	shear	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.14	12	otaiin	ii	2	3	ota	n	otan	0	0	0	ykeeoly	shear	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.14	14	oiin	ii	2	1	o	n	on	3	0	0	shear	or	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.14	14	oiin	ii	2	1	o	n	on	3	0	0	shear	or	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.14	21	otees	ee	2	2	ot	s	ots	0	2	0	oekes	oeteos	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.14	21	otees	ee	2	2	ot	s	ots	0	2	0	oekes	oeteos	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.14	27	cheem	ee	2	2	ch	m	chm	0	0	0	shol	okeody	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.14	27	cheem	ee	2	2	ch	m	chm	0	0	0	shol	okeody	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.14	33	teey	ee	2	1	t	y	ty	0	3	0	sho	cheor	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.14	33	teey	ee	2	1	t	y	ty	0	3	0	sho	cheor	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.14	35	yoeteey	ee	2	4	yoet	y	yoety	0	3	0	cheor	okeeoy	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.14	35	yoeteey	ee	2	4	yoet	y	yoety	0	3	0	cheor	okeeoy	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.14	36	okeeoy	ee	2	2	ok	oy	okoy	0	0	0	yoeteey	chy	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.14	36	okeeoy	ee	2	2	ok	oy	okoy	0	0	0	yoeteey	chy	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.14	38	okeeo	ee	2	2	ok	o	oko	0	3	0	chy	ykoly	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.14	38	okeeo	ee	2	2	ok	o	oko	0	3	0	chy	ykoly	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.17	1	oeees	eee	3	1	o	s	os	3	2	2		aiin	NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.17	1	oeees	eee	3	1	o	s	os	3	2	2		aiin	NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.17	2	aiin	ii	2	1	a	n	an	0	0	1	oeees		NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.17	2	aiin	ii	2	1	a	n	an	0	0	1	oeees		NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.20	3	seesaly	ee	2	1	s	saly	ssaly	2	1	0	o		NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.20	3	seesaly	ee	2	1	s	saly	ssaly	2	1	0	o		NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.21	1	ykairaiin	ii	2	6	ykaira	n	ykairan	0	0	0		oiral	NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.21	1	ykairaiin	ii	2	6	ykaira	n	ykairan	0	0	0		oiral	NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.24	1	oeaiin	ii	2	3	oea	n	oean	0	0	0		olaikhy	NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.24	1	oeaiin	ii	2	3	oea	n	oean	0	0	0		olaikhy	NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.26	1	oteey	ee	2	2	ot	y	oty	0	3	6		arary	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.26	1	oteey	ee	2	2	ot	y	oty	0	3	6		arary	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.26	3	eeer	eee	3	0		r	r		2	2	arary	chem	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.26	3	eeer	eee	3	0		r	r		2	2	arary	chem	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.26	6	opcholalaiin	ii	2	9	opcholala	n	opcholalan	0	0	0	shses	oteeor	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.26	6	opcholalaiin	ii	2	9	opcholala	n	opcholalan	0	0	0	shses	oteeor	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.26	7	oteeor	ee	2	2	ot	or	otor	0	8	2	opcholalaiin	am	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.26	7	oteeor	ee	2	2	ot	or	otor	0	8	2	opcholalaiin	am	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.26	11	oteees	eee	3	2	ot	s	ots	0	2	0	otaipchy	ar	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.26	11	oteees	eee	3	2	ot	s	ots	0	2	0	otaipchy	ar	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.26	14	olaiin	ii	2	3	ola	n	olan	1	0	0	am	otedas	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.26	14	olaiin	ii	2	3	ola	n	olan	1	0	0	am	otedas	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.26	24	eedy	ee	2	0		dy	dy		8	8	shes	sheol	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.26	24	eedy	ee	2	0		dy	dy		8	8	shes	sheol	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.29	1	osaiisal	ii	2	3	osa	sal	osasal	0	2	0			NEOVERENO	Lz	L
+IT2a	B	A	f72r3	f72r3.29	1	osaiisal	ii	2	3	osa	sal	osasal	0	2	0			NEOVERENO	Lz	L
+IT2a	A	A	f72r3	f72r3.34	2	aiin	ii	2	1	a	n	an	0	0	1	okeos	olaiin	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.34	2	aiin	ii	2	1	a	n	an	0	0	1	okeos	olaiin	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.34	3	olaiin	ii	2	3	ola	n	olan	1	0	0	aiin	oraiin	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.34	3	olaiin	ii	2	3	ola	n	olan	1	0	0	aiin	oraiin	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.34	4	oraiin	ii	2	3	ora	n	oran	0	0	0	olaiin	octheol	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.34	4	oraiin	ii	2	3	ora	n	oran	0	0	0	olaiin	octheol	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.34	7	okeeody	ee	2	2	ok	ody	okody	0	1	2	arl	oteos	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.34	7	okeeody	ee	2	2	ok	ody	okody	0	1	2	arl	oteos	NEOVERENO	Cc	C
+IT2a	A	A	f72r3	f72r3.34	9	aiin	ii	2	1	a	n	an	0	0	1	oteos	koly	NEOVERENO	Cc	C
+IT2a	B	A	f72r3	f72r3.34	9	aiin	ii	2	1	a	n	an	0	0	1	oteos	koly	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.1	1	soees	ee	2	2	so	s	sos	0	2	0		otchs	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.1	1	soees	ee	2	2	so	s	sos	0	2	0		otchs	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.1	13	okoleeolar	ee	2	4	okol	olar	okololar	4	0	0	eteodys	okeey	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.1	13	okoleeolar	ee	2	4	okol	olar	okololar	4	0	0	eteodys	okeey	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.1	14	okeey	ee	2	2	ok	y	oky	0	3	4	okoleeolar	shedy	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.1	14	okeey	ee	2	2	ok	y	oky	0	3	4	okoleeolar	shedy	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.1	23	olaiin	ii	2	3	ola	n	olan	1	0	0	okechly		NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.1	23	olaiin	ii	2	3	ola	n	olan	1	0	0	okechly		NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.1	27	teey	ee	2	1	t	y	ty	0	3	0	chopchey	teoda	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.1	27	teey	ee	2	1	t	y	ty	0	3	0	chopchey	teoda	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.1	33	cheey	ee	2	2	ch	y	chy	0	3	5	chsor	daein	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.1	33	cheey	ee	2	2	ch	y	chy	0	3	5	chsor	daein	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.1	38	otycheedy	ee	2	5	otych	dy	otychdy	0	8	0	cthy	oteeoly	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.1	38	otycheedy	ee	2	5	otych	dy	otychdy	0	8	0	cthy	oteeoly	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.1	39	oteeoly	ee	2	2	ot	oly	otoly	0	0	5	otycheedy	chokory	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.1	39	oteeoly	ee	2	2	ot	oly	otoly	0	0	5	otycheedy	chokory	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.3	1	oreeey	eee	3	2	or	y	ory	8	3	1			NEOVERENO	Lz	L
+IT2a	B	A	f72v3	f72v3.3	1	oreeey	eee	3	2	or	y	ory	8	3	1			NEOVERENO	Lz	L
+IT2a	A	A	f72v3	f72v3.6	1	oteeeody	eee	3	2	ot	ody	otody	0	1	1			NEOVERENO	Lz	L
+IT2a	B	A	f72v3	f72v3.6	1	oteeeody	eee	3	2	ot	ody	otody	0	1	1			NEOVERENO	Lz	L
+IT2a	A	A	f72v3	f72v3.7	1	okyeeshy	ee	2	3	oky	shy	okyshy	4	2	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v3	f72v3.7	1	okyeeshy	ee	2	3	oky	shy	okyshy	4	2	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v3	f72v3.12	1	reeeos	eee	3	1	r	os	ros	2	2	0		ocfhey	NEOVERENO	Lz	L
+IT2a	B	A	f72v3	f72v3.12	1	reeeos	eee	3	1	r	os	ros	2	2	0		ocfhey	NEOVERENO	Lz	L
+IT2a	A	A	f72v3	f72v3.13	1	daiin	ii	2	2	da	n	dan	0	0	1		chcpy	NEOVERENO	Lz	L
+IT2a	B	A	f72v3	f72v3.13	1	daiin	ii	2	2	da	n	dan	0	0	1		chcpy	NEOVERENO	Lz	L
+IT2a	A	A	f72v3	f72v3.14	1	oteey	ee	2	2	ot	y	oty	0	3	6		dchyr	NEOVERENO	Lz	L
+IT2a	B	A	f72v3	f72v3.14	1	oteey	ee	2	2	ot	y	oty	0	3	6		dchyr	NEOVERENO	Lz	L
+IT2a	A	A	f72v3	f72v3.16	1	okeeol	ee	2	2	ok	ol	okol	0	2	4			NEOVERENO	Lz	L
+IT2a	B	A	f72v3	f72v3.16	1	okeeol	ee	2	2	ok	ol	okol	0	2	4			NEOVERENO	Lz	L
+IT2a	A	A	f72v3	f72v3.20	1	etoteear	ee	2	4	etot	ar	etotar	0	19	0		shos	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.20	1	etoteear	ee	2	4	etot	ar	etotar	0	19	0		shos	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.20	8	aiin	ii	2	1	a	n	an	0	0	1	oteos	yal	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.20	8	aiin	ii	2	1	a	n	an	0	0	1	oteos	yal	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.20	10	eeedy	eee	3	0		dy	dy		8	8	yal	okeos	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.20	10	eeedy	eee	3	0		dy	dy		8	8	yal	okeos	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.20	15	okeeey	eee	3	2	ok	y	oky	0	3	4	okay	okeedaly	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.20	15	okeeey	eee	3	2	ok	y	oky	0	3	4	okay	okeedaly	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.20	16	okeedaly	ee	2	2	ok	daly	okdaly	0	1	0	okeeey	cholairy	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.20	16	okeedaly	ee	2	2	ok	daly	okdaly	0	1	0	okeeey	cholairy	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.20	19	cheesy	ee	2	2	ch	sy	chsy	0	0	0	oke	okeeol	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.20	19	cheesy	ee	2	2	ch	sy	chsy	0	0	0	oke	okeeol	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.20	20	okeeol	ee	2	2	ok	ol	okol	0	2	4	cheesy	chey	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.20	20	okeeol	ee	2	2	ok	ol	okol	0	2	4	cheesy	chey	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.20	28	aiin	ii	2	1	a	n	an	0	0	1	oty	cheis	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.20	28	aiin	ii	2	1	a	n	an	0	0	1	oty	cheis	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.21	1	sholeey	ee	2	4	shol	y	sholy	4	3	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v3	f72v3.21	1	sholeey	ee	2	4	shol	y	sholy	4	3	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v3	f72v3.23	1	chcthhy	hh	2	4	chct	y	chcty	0	3	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v3	f72v3.25	1	oeemy	ee	2	1	o	my	omy	3	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v3	f72v3.25	1	oeemy	ee	2	1	o	my	omy	3	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v3	f72v3.28	2	aiin	ii	2	1	a	n	an	0	0	1	oecs		NEOVERENO	Lz	L
+IT2a	B	A	f72v3	f72v3.28	2	aiin	ii	2	1	a	n	an	0	0	1	oecs		NEOVERENO	Lz	L
+IT2a	A	A	f72v3	f72v3.29	1	oteesod	ee	2	2	ot	sod	otsod	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v3	f72v3.29	1	oteesod	ee	2	2	ot	sod	otsod	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v3	f72v3.33	1	okeserr	rr	2	5	okese		okese	0		0		or	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.33	1	okeserr	rr	2	5	okese		okese	0		0		or	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.33	5	yiin	ii	2	1	y	n	yn	3	0	0	okeol	cholal	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.33	5	yiin	ii	2	1	y	n	yn	3	0	0	okeol	cholal	NEOVERENO	Cc	C
+IT2a	A	A	f72v3	f72v3.33	8	oleeo	ee	2	2	ol	o	olo	2	3	0	ykesodarar	dy	NEOVERENO	Cc	C
+IT2a	B	A	f72v3	f72v3.33	8	oleeo	ee	2	2	ol	o	olo	2	3	0	ykesodarar	dy	NEOVERENO	Cc	C
+IT2a	A	A	f72v2	f72v2.1	12	choraiin	ii	2	5	chora	n	choran	0	0	0	tchols	chekaiphy	NEOVERENO	Cc	C
+IT2a	B	A	f72v2	f72v2.1	12	choraiin	ii	2	5	chora	n	choran	0	0	0	tchols	chekaiphy	NEOVERENO	Cc	C
+IT2a	A	A	f72v2	f72v2.1	14	oteeos	ee	2	2	ot	os	otos	0	2	1	chekaiphy	yly	NEOVERENO	Cc	C
+IT2a	B	A	f72v2	f72v2.1	14	oteeos	ee	2	2	ot	os	otos	0	2	1	chekaiphy	yly	NEOVERENO	Cc	C
+IT2a	A	A	f72v2	f72v2.1	22	okeeel	eee	3	2	ok	l	okl	0	0	0		okedy	NEOVERENO	Cc	C
+IT2a	B	A	f72v2	f72v2.1	22	okeeel	eee	3	2	ok	l	okl	0	0	0		okedy	NEOVERENO	Cc	C
+IT2a	A	A	f72v2	f72v2.1	25	okeeor	ee	2	2	ok	or	okor	0	8	0	cheos	cheey	NEOVERENO	Cc	C
+IT2a	B	A	f72v2	f72v2.1	25	okeeor	ee	2	2	ok	or	okor	0	8	0	cheos	cheey	NEOVERENO	Cc	C
+IT2a	A	A	f72v2	f72v2.1	26	cheey	ee	2	2	ch	y	chy	0	3	5	okeeor	okeey	NEOVERENO	Cc	C
+IT2a	B	A	f72v2	f72v2.1	26	cheey	ee	2	2	ch	y	chy	0	3	5	okeeor	okeey	NEOVERENO	Cc	C
+IT2a	A	A	f72v2	f72v2.1	27	okeey	ee	2	2	ok	y	oky	0	3	4	cheey	tchy	NEOVERENO	Cc	C
+IT2a	B	A	f72v2	f72v2.1	27	okeey	ee	2	2	ok	y	oky	0	3	4	cheey	tchy	NEOVERENO	Cc	C
+IT2a	A	A	f72v2	f72v2.1	29	cheeey	eee	3	2	ch	y	chy	0	3	5	tchy	ekeolol	NEOVERENO	Cc	C
+IT2a	B	A	f72v2	f72v2.1	29	cheeey	eee	3	2	ch	y	chy	0	3	5	tchy	ekeolol	NEOVERENO	Cc	C
+IT2a	A	A	f72v2	f72v2.1	31	sheeoeky	ee	2	2	sh	oeky	shoeky	0	0	0	ekeolol	oekeeor	NEOVERENO	Cc	C
+IT2a	B	A	f72v2	f72v2.1	31	sheeoeky	ee	2	2	sh	oeky	shoeky	0	0	0	ekeolol	oekeeor	NEOVERENO	Cc	C
+IT2a	A	A	f72v2	f72v2.1	32	oekeeor	ee	2	3	oek	or	oekor	0	8	0	sheeoeky	aiin	NEOVERENO	Cc	C
+IT2a	B	A	f72v2	f72v2.1	32	oekeeor	ee	2	3	oek	or	oekor	0	8	0	sheeoeky	aiin	NEOVERENO	Cc	C
+IT2a	A	A	f72v2	f72v2.1	33	aiin	ii	2	1	a	n	an	0	0	1	oekeeor	olal	NEOVERENO	Cc	C
+IT2a	B	A	f72v2	f72v2.1	33	aiin	ii	2	1	a	n	an	0	0	1	oekeeor	olal	NEOVERENO	Cc	C
+IT2a	A	A	f72v2	f72v2.1	37	okolraiin	ii	2	6	okolra	n	okolran	0	0	0	kair		NEOVERENO	Cc	C
+IT2a	B	A	f72v2	f72v2.1	37	okolraiin	ii	2	6	okolra	n	okolran	0	0	0	kair		NEOVERENO	Cc	C
+IT2a	A	A	f72v2	f72v2.2	1	oeedey	ee	2	1	o	dey	odey	3	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v2	f72v2.2	1	oeedey	ee	2	1	o	dey	odey	3	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v2	f72v2.3	1	oeeo	ee	2	1	o	o	oo	3	3	0		daiin	NEOVERENO	Lz	L
+IT2a	B	A	f72v2	f72v2.3	1	oeeo	ee	2	1	o	o	oo	3	3	0		daiin	NEOVERENO	Lz	L
+IT2a	A	A	f72v2	f72v2.3	2	daiin	ii	2	2	da	n	dan	0	0	1	oeeo		NEOVERENO	Lz	L
+IT2a	B	A	f72v2	f72v2.3	2	daiin	ii	2	2	da	n	dan	0	0	1	oeeo		NEOVERENO	Lz	L
+IT2a	A	A	f72v2	f72v2.9	1	eeoeety	ee	2	0		oeety	oeety		0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v2	f72v2.9	1	eeoeety	ee	2	3	eeo	ty	eeoty	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v2	f72v2.9	1	eeoeety	ee	2	0		oeety	oeety		0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v2	f72v2.9	1	eeoeety	ee	2	3	eeo	ty	eeoty	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v2	f72v2.13	1	oeeod	ee	2	1	o	od	ood	3	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v2	f72v2.13	1	oeeod	ee	2	1	o	od	ood	3	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v2	f72v2.17	1	ykeeol	ee	2	2	yk	ol	ykol	0	2	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v2	f72v2.17	1	ykeeol	ee	2	2	yk	ol	ykol	0	2	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v2	f72v2.18	1	opaiinar	ii	2	3	opa	nar	opanar	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v2	f72v2.18	1	opaiinar	ii	2	3	opa	nar	opanar	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v2	f72v2.19	1	eeeoloy	eee	3	0		oloy	oloy		1	1			NEOVERENO	Lz	L
+IT2a	B	A	f72v2	f72v2.19	1	eeeoloy	eee	3	0		oloy	oloy		1	1			NEOVERENO	Lz	L
+IT2a	A	A	f72v2	f72v2.20	1	otees	ee	2	2	ot	s	ots	0	2	0		ody	NEOVERENO	Cc	C
+IT2a	B	A	f72v2	f72v2.20	1	otees	ee	2	2	ot	s	ots	0	2	0		ody	NEOVERENO	Cc	C
+IT2a	A	A	f72v2	f72v2.20	6	yteed	ee	2	2	yt	d	ytd	0	1	0		dchsaiin	NEOVERENO	Cc	C
+IT2a	B	A	f72v2	f72v2.20	6	yteed	ee	2	2	yt	d	ytd	0	1	0		dchsaiin	NEOVERENO	Cc	C
+IT2a	A	A	f72v2	f72v2.20	7	dchsaiin	ii	2	5	dchsa	n	dchsan	0	0	0	yteed	shol	NEOVERENO	Cc	C
+IT2a	B	A	f72v2	f72v2.20	7	dchsaiin	ii	2	5	dchsa	n	dchsan	0	0	0	yteed	shol	NEOVERENO	Cc	C
+IT2a	A	A	f72v2	f72v2.20	21	saraiin	ii	2	4	sara	n	saran	0	0	0	cheol	cheokaidy	NEOVERENO	Cc	C
+IT2a	B	A	f72v2	f72v2.20	21	saraiin	ii	2	4	sara	n	saran	0	0	0	cheol	cheokaidy	NEOVERENO	Cc	C
+IT2a	A	A	f72v2	f72v2.21	1	okaiin	ii	2	3	oka	n	okan	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v2	f72v2.21	1	okaiin	ii	2	3	oka	n	okan	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v2	f72v2.23	1	oeedy	ee	2	1	o	dy	ody	3	8	1			NEOVERENO	Lz	L
+IT2a	B	A	f72v2	f72v2.23	1	oeedy	ee	2	1	o	dy	ody	3	8	1			NEOVERENO	Lz	L
+IT2a	A	A	f72v2	f72v2.25	1	okeeom	ee	2	2	ok	om	okom	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v2	f72v2.25	1	okeeom	ee	2	2	ok	om	okom	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v2	f72v2.27	1	oeedaly	ee	2	1	o	daly	odaly	3	1	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v2	f72v2.27	1	oeedaly	ee	2	1	o	daly	odaly	3	1	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v2	f72v2.30	1	yteedy	ee	2	2	yt	dy	ytdy	0	8	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v2	f72v2.30	1	yteedy	ee	2	2	yt	dy	ytdy	0	8	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v2	f72v2.31	1	oraiin	ii	2	3	ora	n	oran	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v2	f72v2.31	1	oraiin	ii	2	3	ora	n	oran	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v2	f72v2.33	1	otaiin	ii	2	3	ota	n	otan	0	0	0		otshedy	NEOVERENO	Cc	C
+IT2a	B	A	f72v2	f72v2.33	1	otaiin	ii	2	3	ota	n	otan	0	0	0		otshedy	NEOVERENO	Cc	C
+IT2a	A	A	f72v2	f72v2.33	3	chokeedy	ee	2	4	chok	dy	chokdy	0	8	0	otshedy	otes	NEOVERENO	Cc	C
+IT2a	B	A	f72v2	f72v2.33	3	chokeedy	ee	2	4	chok	dy	chokdy	0	8	0	otshedy	otes	NEOVERENO	Cc	C
+IT2a	A	A	f72v1	f72v1.1	10	oleealy	ee	2	2	ol	aly	olaly	2	5	0	alshey		NEOVERENO	Cc	C
+IT2a	B	A	f72v1	f72v1.1	10	oleealy	ee	2	2	ol	aly	olaly	2	5	0	alshey		NEOVERENO	Cc	C
+IT2a	A	A	f72v1	f72v1.1	16	ytolaiin	ii	2	5	ytola	n	ytolan	0	0	0	alchol	ydaiin	NEOVERENO	Cc	C
+IT2a	B	A	f72v1	f72v1.1	16	ytolaiin	ii	2	5	ytola	n	ytolan	0	0	0	alchol	ydaiin	NEOVERENO	Cc	C
+IT2a	A	A	f72v1	f72v1.1	17	ydaiin	ii	2	3	yda	n	ydan	0	0	0	ytolaiin	chotar	NEOVERENO	Cc	C
+IT2a	B	A	f72v1	f72v1.1	17	ydaiin	ii	2	3	yda	n	ydan	0	0	0	ytolaiin	chotar	NEOVERENO	Cc	C
+IT2a	A	A	f72v1	f72v1.1	34	cheedy	ee	2	2	ch	dy	chdy	0	8	4	otar	otalaiin	NEOVERENO	Cc	C
+IT2a	B	A	f72v1	f72v1.1	34	cheedy	ee	2	2	ch	dy	chdy	0	8	4	otar	otalaiin	NEOVERENO	Cc	C
+IT2a	A	A	f72v1	f72v1.1	35	otalaiin	ii	2	5	otala	n	otalan	0	0	0	cheedy	cheeky	NEOVERENO	Cc	C
+IT2a	B	A	f72v1	f72v1.1	35	otalaiin	ii	2	5	otala	n	otalan	0	0	0	cheedy	cheeky	NEOVERENO	Cc	C
+IT2a	A	A	f72v1	f72v1.1	36	cheeky	ee	2	2	ch	ky	chky	0	1	0	otalaiin	okalar	NEOVERENO	Cc	C
+IT2a	B	A	f72v1	f72v1.1	36	cheeky	ee	2	2	ch	ky	chky	0	1	0	otalaiin	okalar	NEOVERENO	Cc	C
+IT2a	A	A	f72v1	f72v1.2	1	oeeoty	ee	2	1	o	oty	ooty	3	6	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v1	f72v1.2	1	oeeoty	ee	2	1	o	oty	ooty	3	6	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v1	f72v1.6	1	oeees	eee	3	1	o	s	os	3	2	2			NEOVERENO	Lz	L
+IT2a	B	A	f72v1	f72v1.6	1	oeees	eee	3	1	o	s	os	3	2	2			NEOVERENO	Lz	L
+IT2a	A	A	f72v1	f72v1.8	1	oees	ee	2	1	o	s	os	3	2	2			NEOVERENO	Lz	L
+IT2a	B	A	f72v1	f72v1.8	1	oees	ee	2	1	o	s	os	3	2	2			NEOVERENO	Lz	L
+IT2a	A	A	f72v1	f72v1.9	1	okeeoly	ee	2	2	ok	oly	okoly	0	0	1			NEOVERENO	Lz	L
+IT2a	B	A	f72v1	f72v1.9	1	okeeoly	ee	2	2	ok	oly	okoly	0	0	1			NEOVERENO	Lz	L
+IT2a	A	A	f72v1	f72v1.11	1	aiinod	ii	2	1	a	nod	anod	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v1	f72v1.11	1	aiinod	ii	2	1	a	nod	anod	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v1	f72v1.21	1	ykeedy	ee	2	2	yk	dy	ykdy	0	8	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v1	f72v1.21	1	ykeedy	ee	2	2	yk	dy	ykdy	0	8	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v1	f72v1.22	1	otariir	ii	2	4	otar	r	otarr	7	2	0		otoltopar	NEOVERENO	Cc	C
+IT2a	B	A	f72v1	f72v1.22	1	otariir	ii	2	4	otar	r	otarr	7	2	0		otoltopar	NEOVERENO	Cc	C
+IT2a	A	A	f72v1	f72v1.22	4	aiin	ii	2	1	a	n	an	0	0	1	oteol	ofas	NEOVERENO	Cc	C
+IT2a	B	A	f72v1	f72v1.22	4	aiin	ii	2	1	a	n	an	0	0	1	oteol	ofas	NEOVERENO	Cc	C
+IT2a	A	A	f72v1	f72v1.22	11	aiin	ii	2	1	a	n	an	0	0	1	chpar	okaly	NEOVERENO	Cc	C
+IT2a	B	A	f72v1	f72v1.22	11	aiin	ii	2	1	a	n	an	0	0	1	chpar	okaly	NEOVERENO	Cc	C
+IT2a	A	A	f72v1	f72v1.22	18	otolopaiin	ii	2	7	otolopa	n	otolopan	0	0	0	cheoekey	shaldy	NEOVERENO	Cc	C
+IT2a	B	A	f72v1	f72v1.22	18	otolopaiin	ii	2	7	otolopa	n	otolopan	0	0	0	cheoekey	shaldy	NEOVERENO	Cc	C
+IT2a	A	A	f72v1	f72v1.23	1	oeeoly	ee	2	1	o	oly	ooly	3	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v1	f72v1.23	1	oeeoly	ee	2	1	o	oly	ooly	3	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v1	f72v1.25	1	okeey	ee	2	2	ok	y	oky	0	3	4			NEOVERENO	Lz	L
+IT2a	B	A	f72v1	f72v1.25	1	okeey	ee	2	2	ok	y	oky	0	3	4			NEOVERENO	Lz	L
+IT2a	A	A	f72v1	f72v1.26	1	oiiny	ii	2	1	o	ny	ony	3	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v1	f72v1.26	1	oiiny	ii	2	1	o	ny	ony	3	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v1	f72v1.27	1	oeey	ee	2	1	o	y	oy	3	3	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v1	f72v1.27	1	oeey	ee	2	1	o	y	oy	3	3	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v1	f72v1.31	1	oeeody	ee	2	1	o	ody	oody	3	1	0			NEOVERENO	Lz	L
+IT2a	B	A	f72v1	f72v1.31	1	oeeody	ee	2	1	o	ody	oody	3	1	0			NEOVERENO	Lz	L
+IT2a	A	A	f72v1	f72v1.33	5	aiin	ii	2	1	a	n	an	0	0	1	oteos	yotoam	NEOVERENO	Cc	C
+IT2a	B	A	f72v1	f72v1.33	5	aiin	ii	2	1	a	n	an	0	0	1	oteos	yotoam	NEOVERENO	Cc	C
+IT2a	A	A	f72v1	f72v1.33	7	oteey	ee	2	2	ot	y	oty	0	3	6	yotoam	saiin	NEOVERENO	Cc	C
+IT2a	B	A	f72v1	f72v1.33	7	oteey	ee	2	2	ot	y	oty	0	3	6	yotoam	saiin	NEOVERENO	Cc	C
+IT2a	A	A	f72v1	f72v1.33	8	saiin	ii	2	2	sa	n	san	0	0	0	oteey	oteoos	NEOVERENO	Cc	C
+IT2a	B	A	f72v1	f72v1.33	8	saiin	ii	2	2	sa	n	san	0	0	0	oteey	oteoos	NEOVERENO	Cc	C
+IT2a	A	A	f72v1	f72v1.33	9	oteoos	oo	2	3	ote	s	otes	0	2	2	saiin	am	NEOVERENO	Cc	C
+IT2a	B	A	f72v1	f72v1.33	9	oteoos	oo	2	3	ote	s	otes	0	2	2	saiin	am	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.4	1	yteeody	ee	2	2	yt	ody	ytody	0	1	0			NEOVERENO	Lz	L
+IT2a	B	A	f73r	f73r.4	1	yteeody	ee	2	2	yt	ody	ytody	0	1	0			NEOVERENO	Lz	L
+IT2a	A	A	f73r	f73r.5	1	ypolcheey	ee	2	6	ypolch	y	ypolchy	0	3	0		salchedal	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.5	1	ypolcheey	ee	2	6	ypolch	y	ypolchy	0	3	0		salchedal	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.5	10	soteees	eee	3	3	sot	s	sots	0	2	0	chotchy	alshey	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.5	10	soteees	eee	3	3	sot	s	sots	0	2	0	chotchy	alshey	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.5	14	chees	ee	2	2	ch	s	chs	0	2	2	al	cheoly	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.5	14	chees	ee	2	2	ch	s	chs	0	2	2	al	cheoly	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.5	17	choteey	ee	2	4	chot	y	choty	0	3	2		cheteey	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.5	17	choteey	ee	2	4	chot	y	choty	0	3	2		cheteey	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.5	18	cheteey	ee	2	4	chet	y	chety	0	3	0	choteey	cheteeeosaiin	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.5	18	cheteey	ee	2	4	chet	y	chety	0	3	0	choteey	cheteeeosaiin	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.5	19	cheteeeosaiin	eee	3	4	chet	osaiin	chetosaiin	0	1	0	cheteey	chetchody	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.5	19	cheteeeosaiin	ii	2	10	cheteeeosa	n	cheteeeosan	0	0	0	cheteey	chetchody	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.5	19	cheteeeosaiin	eee	3	4	chet	osaiin	chetosaiin	0	1	0	cheteey	chetchody	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.5	19	cheteeeosaiin	ii	2	10	cheteeeosa	n	cheteeeosan	0	0	0	cheteey	chetchody	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.5	23	cheteey	ee	2	4	chet	y	chety	0	3	0	ar	oteor	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.5	23	cheteey	ee	2	4	chet	y	chety	0	3	0	ar	oteor	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.8	1	oteedyl	ee	2	2	ot	dyl	otdyl	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f73r	f73r.8	1	oteedyl	ee	2	2	ot	dyl	otdyl	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f73r	f73r.12	1	ykeeory	ee	2	2	yk	ory	ykory	0	1	0			NEOVERENO	Lz	L
+IT2a	B	A	f73r	f73r.12	1	ykeeory	ee	2	2	yk	ory	ykory	0	1	0			NEOVERENO	Lz	L
+IT2a	A	A	f73r	f73r.13	1	oteeosy	ee	2	2	ot	osy	otosy	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f73r	f73r.13	1	oteeosy	ee	2	2	ot	osy	otosy	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f73r	f73r.15	1	oteedyg	ee	2	2	ot	dyg	otdyg	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f73r	f73r.15	1	oteedyg	ee	2	2	ot	dyg	otdyg	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f73r	f73r.19	1	opaiin	ii	2	3	opa	n	opan	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f73r	f73r.19	1	opaiin	ii	2	3	opa	n	opan	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f73r	f73r.22	1	oteey	ee	2	2	ot	y	oty	0	3	6		dar	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.22	1	oteey	ee	2	2	ot	y	oty	0	3	6		dar	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.22	4	opaiin	ii	2	3	opa	n	opan	0	0	0	al	olalaiin	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.22	4	opaiin	ii	2	3	opa	n	opan	0	0	0	al	olalaiin	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.22	5	olalaiin	ii	2	5	olala	n	olalan	0	0	0	opaiin	sair	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.22	5	olalaiin	ii	2	5	olala	n	olalan	0	0	0	opaiin	sair	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.22	11	otoreees	eee	3	4	otor	s	otors	2	2	0	orom	olteey	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.22	11	otoreees	eee	3	4	otor	s	otors	2	2	0	orom	olteey	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.22	12	olteey	ee	2	3	olt	y	olty	0	3	0	otoreees	okees	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.22	12	olteey	ee	2	3	olt	y	olty	0	3	0	otoreees	okees	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.22	13	okees	ee	2	2	ok	s	oks	0	2	0	olteey	otar	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.22	13	okees	ee	2	2	ok	s	oks	0	2	0	olteey	otar	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.22	20	daiin	ii	2	2	da	n	dan	0	0	1	chey	qoiheey	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.22	20	daiin	ii	2	2	da	n	dan	0	0	1	chey	qoiheey	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.22	21	qoiheey	ee	2	4	qoih	y	qoihy	0	3	0	daiin	scheey	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.22	21	qoiheey	ee	2	4	qoih	y	qoihy	0	3	0	daiin	scheey	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.22	22	scheey	ee	2	3	sch	y	schy	0	3	0	qoiheey	dal	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.22	22	scheey	ee	2	3	sch	y	schy	0	3	0	qoiheey	dal	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.22	24	cheesy	ee	2	2	ch	sy	chsy	0	0	0	dal		NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.22	24	cheesy	ee	2	2	ch	sy	chsy	0	0	0	dal		NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.25	1	ootady	oo	2	0		tady	tady		0	0			NEOVERENO	Lz	L
+IT2a	B	A	f73r	f73r.25	1	ootady	oo	2	0		tady	tady		0	0			NEOVERENO	Lz	L
+IT2a	A	A	f73r	f73r.33	1	osaiin	ii	2	3	osa	n	osan	0	0	0		chedain	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.33	1	osaiin	ii	2	3	osa	n	osan	0	0	0		chedain	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.33	3	oteey	ee	2	2	ot	y	oty	0	3	6	chedain	chedaly	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.33	3	oteey	ee	2	2	ot	y	oty	0	3	6	chedain	chedaly	NEOVERENO	Cc	C
+IT2a	A	A	f73r	f73r.33	6	chepchees	ee	2	6	chepch	s	chepchs	0	2	0	okechs	aly	NEOVERENO	Cc	C
+IT2a	B	A	f73r	f73r.33	6	chepchees	ee	2	6	chepch	s	chepchs	0	2	0	okechs	aly	NEOVERENO	Cc	C
+IT2a	A	A	f73v	f73v.5	3	okodeey	ee	2	4	okod	y	okody	0	3	2	ykeody	qopchey	NEOVERENO	Cc	C
+IT2a	B	A	f73v	f73v.5	3	okodeey	ee	2	4	okod	y	okody	0	3	2	ykeody	qopchey	NEOVERENO	Cc	C
+IT2a	A	A	f73v	f73v.5	5	opaiin	ii	2	3	opa	n	opan	0	0	0	qopchey	qoteedy	NEOVERENO	Cc	C
+IT2a	B	A	f73v	f73v.5	5	opaiin	ii	2	3	opa	n	opan	0	0	0	qopchey	qoteedy	NEOVERENO	Cc	C
+IT2a	A	A	f73v	f73v.5	6	qoteedy	ee	2	3	qot	dy	qotdy	0	8	0	opaiin	dpy	NEOVERENO	Cc	C
+IT2a	B	A	f73v	f73v.5	6	qoteedy	ee	2	3	qot	dy	qotdy	0	8	0	opaiin	dpy	NEOVERENO	Cc	C
+IT2a	A	A	f73v	f73v.5	28	qokeey	ee	2	3	qok	y	qoky	0	3	0	echy	oty	NEOVERENO	Cc	C
+IT2a	B	A	f73v	f73v.5	28	qokeey	ee	2	3	qok	y	qoky	0	3	0	echy	oty	NEOVERENO	Cc	C
+IT2a	A	A	f73v	f73v.5	30	yteedy	ee	2	2	yt	dy	ytdy	0	8	0	oty	choldy	NEOVERENO	Cc	C
+IT2a	B	A	f73v	f73v.5	30	yteedy	ee	2	2	yt	dy	ytdy	0	8	0	oty	choldy	NEOVERENO	Cc	C
+IT2a	A	A	f73v	f73v.5	32	qokalaiin	ii	2	6	qokala	n	qokalan	0	0	0	choldy	ykaipy	NEOVERENO	Cc	C
+IT2a	B	A	f73v	f73v.5	32	qokalaiin	ii	2	6	qokala	n	qokalan	0	0	0	choldy	ykaipy	NEOVERENO	Cc	C
+IT2a	A	A	f73v	f73v.8	1	odees	ee	2	2	od	s	ods	0	2	0			NEOVERENO	Lz	L
+IT2a	B	A	f73v	f73v.8	1	odees	ee	2	2	od	s	ods	0	2	0			NEOVERENO	Lz	L
+IT2a	A	A	f73v	f73v.14	1	ypaiin	ii	2	3	ypa	n	ypan	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f73v	f73v.14	1	ypaiin	ii	2	3	ypa	n	ypan	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f73v	f73v.15	1	yfaiin	ii	2	3	yfa	n	yfan	0	0	0		y	NEOVERENO	Lz	L
+IT2a	B	A	f73v	f73v.15	1	yfaiin	ii	2	3	yfa	n	yfan	0	0	0		y	NEOVERENO	Lz	L
+IT2a	A	A	f73v	f73v.16	1	ofcheesy	ee	2	4	ofch	sy	ofchsy	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f73v	f73v.16	1	ofcheesy	ee	2	4	ofch	sy	ofchsy	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f73v	f73v.17	1	oraiiny	ii	2	3	ora	ny	orany	0	0	0			NEOVERENO	Lz	L
+IT2a	B	A	f73v	f73v.17	1	oraiiny	ii	2	3	ora	ny	orany	0	0	0			NEOVERENO	Lz	L
+IT2a	A	A	f73v	f73v.18	1	ykeeody	ee	2	2	yk	ody	ykody	0	1	0			NEOVERENO	Lz	L
+IT2a	B	A	f73v	f73v.18	1	ykeeody	ee	2	2	yk	ody	ykody	0	1	0			NEOVERENO	Lz	L
+IT2a	A	A	f73v	f73v.20	1	ykeear	ee	2	2	yk	ar	ykar	0	19	0			NEOVERENO	Lz	L
+IT2a	B	A	f73v	f73v.20	1	ykeear	ee	2	2	yk	ar	ykar	0	19	0			NEOVERENO	Lz	L
+IT2a	A	A	f73v	f73v.22	4	chokeedam	ee	2	4	chok	dam	chokdam	0	0	0	oteolain	otody	NEOVERENO	Cc	C
+IT2a	B	A	f73v	f73v.22	4	chokeedam	ee	2	4	chok	dam	chokdam	0	0	0	oteolain	otody	NEOVERENO	Cc	C
+IT2a	A	A	f73v	f73v.22	17	chodaiin	ii	2	5	choda	n	chodan	0	0	0	otey	chey	NEOVERENO	Cc	C
+IT2a	B	A	f73v	f73v.22	17	chodaiin	ii	2	5	choda	n	chodan	0	0	0	otey	chey	NEOVERENO	Cc	C
+IT2a	A	A	f73v	f73v.29	1	ykeeo	ee	2	2	yk	o	yko	0	3	0			NEOVERENO	Lz	L
+IT2a	B	A	f73v	f73v.29	1	ykeeo	ee	2	2	yk	o	yko	0	3	0			NEOVERENO	Lz	L
+IT2a	A	A	f73v	f73v.33	6	okees	ee	2	2	ok	s	oks	0	2	0	lam	chory	NEOVERENO	Cc	C
+IT2a	B	A	f73v	f73v.33	6	okees	ee	2	2	ok	s	oks	0	2	0	lam	chory	NEOVERENO	Cc	C
+IT2a	A	B	f82r	f82r.44	1	olaiin	ii	2	3	ola	n	olan	1	0	0			NEOVERENO	Ln	L
+IT2a	B	B	f82r	f82r.44	1	olaiin	ii	2	3	ola	n	olan	1	0	0			NEOVERENO	Ln	L
+IT2a	A	B	f82r	f82r.45	1	okeeor	ee	2	2	ok	or	okor	0	8	0			NEOVERENO	Ln	L
+IT2a	B	B	f82r	f82r.45	1	okeeor	ee	2	2	ok	or	okor	0	8	0			NEOVERENO	Ln	L
+IT2a	A	B	f82v	f82v.3	1	daiin	ii	2	2	da	n	dan	0	0	1		oty	NEOVERENO	Lt	L
+IT2a	B	B	f82v	f82v.3	1	daiin	ii	2	2	da	n	dan	0	0	1		oty	NEOVERENO	Lt	L
+IT2a	A	B	f82v	f82v.39	1	olkeedy	ee	2	3	olk	dy	olkdy	0	8	0			NEOVERENO	Ln	L
+IT2a	B	B	f82v	f82v.39	1	olkeedy	ee	2	3	olk	dy	olkdy	0	8	0			NEOVERENO	Ln	L
+IT2a	A	B	f82v	f82v.42	1	okooky	oo	2	2	ok	ky	okky	0	1	0			NEOVERENO	Lt	L
+IT2a	B	B	f82v	f82v.42	1	okooky	oo	2	2	ok	ky	okky	0	1	0			NEOVERENO	Lt	L
+IT2a	A	B	f82v	f82v.48	1	oteedy	ee	2	2	ot	dy	otdy	0	8	0			NEOVERENO	Lt	L
+IT2a	B	B	f82v	f82v.48	1	oteedy	ee	2	2	ot	dy	otdy	0	8	0			NEOVERENO	Lt	L
+IT2a	A	B	f84r	f84r.6	1	doiis	ii	2	2	do	s	dos	0	2	0			NEOVERENO	Ln	L
+IT2a	B	B	f84r	f84r.6	1	doiis	ii	2	2	do	s	dos	0	2	0			NEOVERENO	Ln	L
