@@ -1,12 +1,17 @@
 {
  "test": "kody-ukonu-hodnoceni",
  "stav": "NÁVRH",
- "poznamka": "Návrh manifestu k posouzení (Dodatek B). Hodnoticí běh se nespustí, dokud není Dodatek B zamčen — viz dodatek_B.zamcena_verze (zatím prázdná). Intervaly null_star_validace jsou referenční intervaly z validačního běhu na 19 kalibračních foliích; podmínka NEPODPOŘENO používá vlastní vystředěný 95% permutační interval vypočtený v samotném hodnoticím běhu na 80 foliích.",
+ "revize": {
+  "cislo": 1,
+  "datum": "2026-12-29",
+  "duvod": "Zapracování technických bodů z Dášiny předběžné statické kontroly návrhu Dodatku B (komentář 8190668425, 29. 12. 2026): ověřené importy modulů, zámek jako první stráž, kontrola reprodukce a zmrazených kontrol před startem, úplná poziční diagnostika. Prahy, dělení, seedy ani zamčené funkce A–A.3 se nemění."
+ },
+ "poznamka": "Návrh manifestu k posouzení (Dodatek B), revize 1 z 29. 12. 2026. Hodnoticí běh se nespustí, dokud není Dodatek B zamčen — viz dodatek_B.zamcena_verze (zatím prázdná). Intervaly null_star_validace jsou referenční intervaly z validačního běhu na 19 kalibračních foliích; podmínka NEPODPOŘENO používá vlastní vystředěný 95% permutační interval vypočtený v samotném hodnoticím běhu na 80 foliích.",
  "dodatek_B": {
   "stav": "NÁVRH",
   "navrh_soubor": "test-kody-ukonu-kriteria-dodatek-B-navrh.md",
-  "navrh_sha256": "bb7283ba38ab7fa4a97fe7b4933e7522fdaa2e39419ebdf377bf11b79dfaa8b5",
-  "navrh_zdroj": "/tmp/dodatekB.md — soubor test-kody-ukonu-kriteria-dodatek-B-navrh.md v místní kopii repozitáře (ani v ~/workspace/voynich) zatím chybí; hash návrhu je spočítán z /tmp/dodatekB.md. Před zamčením je třeba návrh do repozitáře uložit a hash ověřit proti souboru v repozitáři.",
+  "navrh_sha256": "9b31f717de800a02b5b530dda240c1a7001237207f8e318d63e100d44d5855ea",
+  "navrh_zdroj": "test-kody-ukonu-kriteria-dodatek-B-navrh.md v repozitáři, revize 1 z 29. 12. 2026.",
   "zamcena_verze": {
    "soubor": null,
    "sha256": null,
@@ -39,10 +44,20 @@
   "soubor": "test_kody_ukonu_dodatekA.py",
   "sha256": "8b645f03b3fcde8e98b350e3fde913deec67adca343bd2c6d038c1cd99d22f17"
  },
+ "importovane_moduly": {
+  "test_karel_rl": {
+   "soubor": "test_karel_rl.py",
+   "sha256": "7cd780de5520b854a3b6b4a4cd68e89814af6546972366c177a97e61aa80cfe4"
+  },
+  "test_parser_oprava2": {
+   "soubor": "test_parser_oprava2.py",
+   "sha256": "c335cb00f2edb70b13e53e27a18f4aea09a4d6c882a595cd9381cf91fa84a288"
+  }
+ },
  "hodnotici_skript": {
   "soubor": "test_kody_ukonu_hodnoceni.py",
   "cesta": "hidden_files/dodatekB-priprava/test_kody_ukonu_hodnoceni.py",
-  "sha256": "48537698a58257982764638cf8d28eacf448beb0fa2ed201fb90d09fb3452a6f"
+  "sha256": "f2fa3497f3d41bd730d1206f9b6e94fab7d8f75e698391ec3492824722f08ec8"
  },
  "validacni_json": {
   "soubor": "test-kody-ukonu-dodatekA-validace.json",

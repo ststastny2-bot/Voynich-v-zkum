@@ -8,6 +8,31 @@ manifest neuvádí stav Dodatku B „ZAMČENO" s existujícím zamčeným
 souborem kritérií a souhlasícím hashem. Do té doby skript pouze
 ověří stráže a skončí — bez čtení hodnoticích dat.
 
+Revize 1, 29. 12. 2026: zapracovány čistě technické body z Dášiny
+předběžné statické kontroly návrhu Dodatku B (komentář 8190668425,
+29. 12. 2026). Prahy, dělení, seedy ani zamčené funkce A–A.3 se
+nemění; rozhodovací funkce verdikt_bunky / verdikt_rodiny jsou
+beze změny. Co se změnilo proti návrhu z 26. 12. 2026:
+  (1) Importy zamčených modulů se nově ověřují hashem a načítají
+      explicitně ze souborů z cílového repozitáře (nejprve
+      test_karel_rl, poté parser, teprve poté validační skript),
+      takže se nemůže přitáhnout jiná kopie z ~/workspace/voynich.
+  (2) Zámek (d) se ověřuje jako první stráž, ještě před hashováním
+      celých souborů přepisů.
+  (3) Nová stráž (f): 9 reprodukčních příznaků ok=True v každé
+      buňce validačního JSON a přesná shoda všech zmrazených
+      kontrol z manifestu s validačním JSON před startem.
+  (4) Poziční diagnostika: kalibrační nefunkčnost poziční kontroly
+      (stále False, nelze vyloučit vliv pozice) se nově odlišuje
+      od empiricky spočtené degenerace poziční nuly tohoto běhu;
+      ukládají se úplné perm_stats a perm_stats_pos a prostý,
+      zpětný i poziční kontrast se uvádějí samostatně s nulou
+      a nejistotou. Žádný poziční výsledek nerozhoduje o primárním
+      verdiktu.
+  (5) Cesty přepisů při parsování se berou z manifestu
+      (vstupni_data), ne natvrdo. Výstupní JSON nově zaznamenává
+      verze Python/NumPy/SciPy a hash manifestu.
+
 Co skript dělá (až po odemčení):
 - Trénink pouze na 19 kalibračních foliích, vyhodnocení na všech
   80 hodnoticích foliích; 4 buňky i/e × ZL3b/IT2a; primární veličina
@@ -21,8 +46,8 @@ Co skript dělá (až po odemčení):
   prahy na necentrovaném ΔLL). Importuje se pouze modul a volají
   se jen run_contrast / parse_lines_r4 / triples_r4 /
   pairs_from_lines / file_sha256 a konstanty.
-- Rozhodovací pravidla (Dodatek B §2, rozhodnutí Adama
-  26. 12. 2026):
+- Rozhodovací pravidla (Dodatek B §2, konečné znění podle shody
+  Adama z 26. 12. 2026):
   - PODPOŘENO buňky: ΔLL* > 0,02 A ΔLL* ≥ dolní 95% bootstrapová
     mez zmrazené silné P+_rep (p=0,8; nikdy se nenahrazuje
     P+_střední ani P+_slabou) A ΔLL* převyšuje každou podepsanou
@@ -45,23 +70,33 @@ Co skript dělá (až po odemčení):
   - Celkový verdikt konjunktivní: PODPOŘENO jen obě rodiny
     podpořeny, NEPODPOŘENO jen obě nepodpořeny, jinak
     NEROZHODNUTO. Vždy se uvádějí 4 buněčné + 2 rodinné verdikty.
-  - Poziční kontrola zůstává nefunkční (degenerovaná nula,
-    známé omezení z A.1): její výsledek se pouze hlásí,
-    o verdiktu nerozhoduje.
+  - Poziční kontrola zůstává nefunkční na kalibraci
+    (degenerovaná nula, známé omezení z A.1): její výsledek se
+    pouze hlásí, o verdiktu nerozhoduje. Degenerace poziční
+    nuly tohoto běhu se počítá zvlášť pro každou buňku
+    z perm_stats_pos a je uvedena v její diagnostice.
 - Výstup (až po odemčení): nové soubory
   test-kody-ukonu-hodnoceni.json a test-kody-ukonu-hodnoceni.md
   s vlastními názvy; starý běh ani validační JSON se nikdy
   nepřepisují. Při selhání kterékoli stráže se skript zastaví,
   vypíše překážku a neprovede žádný částečný výpočet.
 
-Vstupní stráže PŘED jakýmkoli čtením hodnoticích dat:
+Vstupní stráže PŘED jakýmkoli čtením hodnoticích dat, v pořadí
+provedení:
+  (d) ZÁMEK: Dodatek B musí být zamčen (viz výše) — ověřuje se
+      jako první, ještě před hashováním celých souborů přepisů.
   (a) zmrazený validační JSON: verdikt_validace == VALIDOVÁNO
       a všechny 4 buňky valid;
   (b) SHA-256 všech souborů uvedených v manifestu souhlasí
-      (jde o hashování bajtů, ne o čtení obsahu folií);
+      (jde o hashování bajtů, ne o čtení obsahu folií), včetně
+      nově i importovaných modulů test_karel_rl.py
+      a test_parser_oprava2.py;
   (c) seznamy folií v manifestu se přesně rovnají zmrazeným
       seznamům v test-kody-ukonu.json a jsou disjunktní;
-  (d) ZÁMEK: Dodatek B musí být zamčen (viz výše);
+  (f) reprodukce a zmrazené kontroly: všech 9 reprodukčních
+      příznaků ok=True v každé buňce validačního JSON a přesná
+      shoda všech zmrazených kontrol z manifestu s validačním
+      JSON (P+_rep, N1–N7 a jejich intervaly);
   (e) výstupní soubory dosud neexistují (žádné přepsání
       starého běhu).
 Teprve po všech strážích se parsují data; počty trojic a párů
@@ -72,6 +107,7 @@ se běh zastaví bez verdiktu.
 import argparse
 import ast
 import hashlib
+import importlib.util
 import json
 import os
 import sys
@@ -152,6 +188,12 @@ def straz_hashe(manifest, repo, skript_cesta):
     vs = manifest["validacni_skript"]
     zkontroluj_hash(os.path.join(repo, vs["soubor"]),
                     vs["sha256"], "validační skript")
+    for nazev, zaznam in sorted(
+            manifest.get("importovane_moduly", {}).items()):
+        if zaznam.get("sha256") is None:
+            selhani("manifest nemá hash modulu %s" % nazev)
+        zkontroluj_hash(os.path.join(repo, zaznam["soubor"]),
+                        zaznam["sha256"], "modul " + nazev)
     hs = manifest["hodnotici_skript"]
     zkontroluj_hash(skript_cesta, hs["sha256"],
                     "hodnoticí skript (tento soubor)")
@@ -196,7 +238,11 @@ def straz_folia(manifest, repo):
 
 
 def straz_zamek(manifest, repo):
-    """Stráž (d): ZÁMEK — Dodatek B musí být zamčen."""
+    """Stráž (d): ZÁMEK — Dodatek B musí být zamčen.
+
+    Ověřuje se jako první, ještě před hashováním celých souborů
+    přepisů: čte jen manifest a zamčený soubor Dodatku B.
+    """
     print("Stráž (d): zámek Dodatku B", flush=True)
     dodatek = manifest.get("dodatek_B", {})
     if dodatek.get("stav") != "ZAMČENO":
@@ -239,6 +285,156 @@ def straz_vystupy(vystup_json, vystup_md):
             selhani("výstupní soubor už existuje, nepřepisuji: "
                     "%s" % cesta)
     print("  OK", flush=True)
+
+
+REPRODUKCNI_KLICE = ("P+_rep", "P+_rep_pos", "N1", "N2", "N2_pos",
+                     "N3", "N3_pos", "N4", "N4_pos")
+
+
+def straz_reprodukce(manifest, validace):
+    """Stráž (f): reprodukce a zmrazené kontroly před startem.
+
+    (1) Všech 9 reprodukčních příznaků ok=True v každé ze 4 buněk
+        validačního JSON.
+    (2) Přesná shoda všech zmrazených kontrol z manifestu
+        s validačním JSON: P+_rep (dll_star, bootstrapové meze,
+        interval nuly), N1–N7 (dll_star a intervaly nuly).
+        N4/N6 jsou sdílené pro oba přepisy v rámci rodiny
+        (validace.{i,e}.F120). Kontroluje se jen příznak valid
+        nestačí — porovnávají se přímo hodnoty.
+    """
+    print("Stráž (f): reprodukce a zmrazené kontroly", flush=True)
+    zmrazene = manifest.get("zmrazene_kontroly", {})
+    for rodina in ("i", "e"):
+        for prepis in ("ZL3b", "IT2a"):
+            bunka = validace.get("validace", {}).get(
+                rodina, {}).get(prepis, {})
+            repro = bunka.get("reprodukce", {})
+            for klic in REPRODUKCNI_KLICE:
+                polozka = repro.get(klic, {})
+                if polozka.get("ok") is not True:
+                    selhani("reprodukční příznak %s v buňce "
+                            "%s/%s není ok=True: %r"
+                            % (klic, rodina, prepis, polozka))
+            zmr = zmrazene.get(rodina, {}).get(prepis, {})
+            if not zmr:
+                selhani("manifest nemá zmrazené kontroly pro "
+                        "buňku %s/%s" % (rodina, prepis))
+            p_rep = bunka.get("P+_rep", {})
+            kontroly = [
+                ("P+_rep_dll_star",
+                 zmr.get("P+_rep_dll_star"),
+                 p_rep.get("dll_star")),
+                ("P+_rep_boot_p2.5",
+                 zmr.get("P+_rep_boot_p2.5"),
+                 p_rep.get("boot_star", {}).get("p2.5")),
+                ("P+_rep_boot_p97.5",
+                 zmr.get("P+_rep_boot_p97.5"),
+                 p_rep.get("boot_star", {}).get("p97.5")),
+                ("P+_rep_null_star_validace",
+                 zmr.get("P+_rep_null_star_validace"),
+                 [p_rep.get("null_star", {}).get("p2.5"),
+                  p_rep.get("null_star", {}).get("p97.5")]),
+            ]
+            for klic in ("N1", "N2", "N3", "N5", "N7"):
+                polozka = bunka.get(klic, {})
+                kontroly.append(
+                    (klic, zmr.get(klic),
+                     polozka.get("dll_star")))
+                kontroly.append(
+                    (klic + "_null_star_validace",
+                     zmr.get(klic + "_null_star_validace"),
+                     [polozka.get("null_star", {}).get("p2.5"),
+                      polozka.get("null_star", {}).get("p97.5")]))
+            f120 = validace.get("validace", {}).get(
+                rodina, {}).get("F120", {})
+            for klic in ("N4", "N6"):
+                polozka = f120.get(klic, {})
+                kontroly.append(
+                    (klic, zmr.get(klic),
+                     polozka.get("dll_star")))
+                kontroly.append(
+                    (klic + "_null_star_validace",
+                     zmr.get(klic + "_null_star_validace"),
+                     [polozka.get("null_star", {}).get("p2.5"),
+                      polozka.get("null_star", {}).get("p97.5")]))
+            for nazev, v_manifestu, v_validaci in kontroly:
+                if v_manifestu != v_validaci:
+                    selhani("zmrazená kontrola %s v buňce %s/%s "
+                            "se liší od validačního JSON: "
+                            "manifest %r, validace %r"
+                            % (nazev, rodina, prepis,
+                               v_manifestu, v_validaci))
+            print("  buňka %s/%s: 9/9 reprodukčních příznaků "
+                  "ok=True, %d zmrazených kontrol souhlasí"
+                  % (rodina, prepis, len(kontroly)), flush=True)
+
+
+def nacti_overeny_modul(jmeno, cesta, ocekavany_hash, popis):
+    """Ověří SHA-256 souboru a načte modul explicitně z něj.
+
+    Modul se před provedením zaregistruje do sys.modules, takže
+    pozdější `import <jmeno>` uvnitř dalších modulů (např.
+    `from test_karel_rl import section_of` v parseru) znovu
+    použije tuto ověřenou kopii a nepřitáhne jinou kopii
+    z ~/workspace/voynich. Po načtení se ověří skutečný
+    realpath(__file__) proti očekávané cestě.
+    """
+    if not os.path.isfile(cesta):
+        selhani("chybí soubor modulu %s: %s" % (popis, cesta))
+    skutecny = sha256_souboru(cesta)
+    if skutecny != ocekavany_hash:
+        selhani("nesouhlas SHA-256 u modulu %s: manifest %s, "
+                "soubor %s" % (popis, ocekavany_hash, skutecny))
+    spec = importlib.util.spec_from_file_location(jmeno, cesta)
+    if spec is None or spec.loader is None:
+        selhani("nelze načíst modul %s ze souboru %s"
+                % (popis, cesta))
+    modul = importlib.util.module_from_spec(spec)
+    sys.modules[jmeno] = modul
+    spec.loader.exec_module(modul)
+    skutecna_cesta = os.path.realpath(
+        getattr(modul, "__file__", ""))
+    if skutecna_cesta != os.path.realpath(cesta):
+        selhani("modul %s načten z jiné cesty, než je "
+                "očekávaná: %s vs %s"
+                % (popis, skutecna_cesta, cesta))
+    print("  modul OK: %s (%s)" % (popis, skutecna_cesta),
+          flush=True)
+    return modul
+
+
+def nacti_overene_moduly(manifest, repo):
+    """Načte ověřené moduly v pořadí: test_karel_rl, parser, VA.
+
+    Pořadí je záměrné: parser i validační skript při importu
+    vkládají ~/workspace/voynich na začátek sys.path a importují
+    test_karel_rl — protože je ověřená kopie z repozitáře už
+    v sys.modules, znovu se použije ona, ne kopie z voynich.
+    Vrací validační modul VA.
+    """
+    print("Načtení ověřených modulů z repozitáře", flush=True)
+    moduly = manifest.get("importovane_moduly", {})
+    if "test_karel_rl" not in moduly:
+        selhani("manifest nemá záznam modulu test_karel_rl")
+    if "test_parser_oprava2" not in moduly:
+        selhani("manifest nemá záznam modulu test_parser_oprava2")
+    nacti_overeny_modul(
+        "test_karel_rl",
+        os.path.join(repo, moduly["test_karel_rl"]["soubor"]),
+        moduly["test_karel_rl"]["sha256"], "test_karel_rl")
+    nacti_overeny_modul(
+        "test_parser_oprava2",
+        os.path.join(repo,
+                     moduly["test_parser_oprava2"]["soubor"]),
+        moduly["test_parser_oprava2"]["sha256"],
+        "test_parser_oprava2")
+    vs = manifest["validacni_skript"]
+    va = nacti_overeny_modul(
+        "test_kody_ukonu_dodatekA",
+        os.path.join(repo, vs["soubor"]),
+        vs["sha256"], "validační skript")
+    return va
 
 
 def _znaminko(x):
@@ -324,6 +520,31 @@ def zkontroluj_pocet(trojice, ocekavano, popis):
         sys.exit(4)
 
 
+def vyber_kontrast(vysledek):
+    """Vybrané klíče kontrastu pro JSON (bez foldů a delta_pairs)."""
+    klice = ("dll", "dll_star", "sens", "null", "null_star",
+             "boot", "boot_star", "per_folio", "perm_stats",
+             "perm_stats_pos", "n_eval", "n_train")
+    return {k: vysledek[k] for k in klice if k in vysledek}
+
+
+def verze_prostredi():
+    """Verze Python/NumPy/SciPy pro výstupní JSON."""
+    verze = {"python": sys.version.split()[0],
+             "numpy": None, "scipy": None}
+    try:
+        import numpy
+        verze["numpy"] = numpy.__version__
+    except ImportError:
+        pass
+    try:
+        import scipy
+        verze["scipy"] = scipy.__version__
+    except ImportError:
+        pass
+    return verze
+
+
 def main():
     parser = argparse.ArgumentParser(
         description="Hodnoticí běh kódů úkonů (#18), návrh "
@@ -351,35 +572,31 @@ def main():
     print("== Hodnocení kódů úkonů, návrh Dodatku B ==", flush=True)
 
     # --- stráže PŘED jakýmkoli čtením hodnoticích dat ---
-    straz_validace(manifest, repo)
+    # Zámek (d) jako první, ještě před hashováním přepisů.
+    zamceny_soubor = straz_zamek(manifest, repo)
+    validace = straz_validace(manifest, repo)
     straz_hashe(manifest, repo, skript_cesta)
     zmrazeny = straz_folia(manifest, repo)
-    zamceny_soubor = straz_zamek(manifest, repo)
+    straz_reprodukce(manifest, validace)
     straz_vystupy(vystup_json, vystup_md)
     print("Všechny stráže prošly — teprve nyní se čtou data.",
           flush=True)
 
-    # --- import zamčených funkcí (modul se nemění, main_original
-    # se nikdy nevolá). Parserové moduly se předem načtou
-    # z adresáře repozitáře, aby se nepoužila jiná kopie.
-    sys.path.insert(0, repo)
-    import test_parser_oprava2  # noqa: F401
-    import test_karel_rl  # noqa: F401
-    import test_kody_ukonu_dodatekA as VA
-
-    if os.path.abspath(VA.__file__) != os.path.abspath(
-            os.path.join(repo, "test_kody_ukonu_dodatekA.py")):
-        selhani("načten jiný validační skript než z repozitáře: "
-                "%s" % VA.__file__)
+    # --- import ověřených modulů v pořadí test_karel_rl,
+    # parser, VA (explicitně ze souborů z repozitáře).
+    VA = nacti_overene_moduly(manifest, repo)
 
     # --- parsování a ověření počtů (trénink jen na 19) ---
+    # Cesty přepisů se berou z manifestu (vstupni_data) —
+    # tytéž cesty, jejichž hashe stráž (b) ověřila.
     kalib = manifest["kalibracni_folia"]
     hodnot = manifest["hodnotici_folia"]
     ocek = manifest["ocekavane_pocty"]
     data = {}
     pary = {}
     for prepis in ("ZL3b", "IT2a"):
-        cesta = os.path.join(repo, "data", prepis + "-n.txt")
+        cesta = os.path.join(
+            repo, manifest["vstupni_data"][prepis]["soubor"])
         with open(cesta, encoding="utf-8",
                   errors="ignore") as fh:
             radky = VA.parse_lines_r4(fh.readlines())
@@ -427,8 +644,16 @@ def main():
                                   True)
             vzad = VA.run_contrast(tren, test, rodina, "bwd",
                                    False)
-            # poziční kontrola: pouze diagnostika; funkční jen
-            # když není degenerovaná nula (A.1 §2).
+            # Poziční diagnostika: dvě různé věci se nesmějí
+            # zaměňovat —
+            # (1) kalibrační poziční kontrola je nefunkční
+            #     (funkcni=False ve validačním JSON, A.1 §2):
+            #     vliv pozice nelze vyloučit;
+            # (2) degenerace poziční nuly TOHOTO běhu se počítá
+            #     empiricky z perm_stats_pos (pravidlo A.1 §2:
+            #     podíl párů ve skupinách se 2 různými V < 0,05
+            #     nebo podíl permutovatelných párů < 0,05).
+            # Žádný poziční výsledek nerozhoduje o verdiktu.
             poz_stat = poz.get("perm_stats_pos", {})
             poz_podil = poz_stat.get(
                 "podil_paru_permutovatelnych", 0.0)
@@ -436,6 +661,24 @@ def main():
                 "podil_paru_s_2_ruznych_V", 0.0)
             poz_degenerovana = bool(
                 poz_podil < 0.05 or poz_podil_v < 0.05)
+            kalib_pozicni = validace["validace"][rodina][
+                prepis].get("pozicni", {})
+            kalib_funkcni = bool(
+                kalib_pozicni.get("funkcni", False))
+            if poz_degenerovana:
+                poz_text = ("Poziční nula tohoto běhu je "
+                            "degenerovaná (podíl párů ve "
+                            "skupinách se 2 různými V = %.4f); "
+                            "kalibrační poziční kontrola zůstává "
+                            "nefunkční, takže vliv pozice nelze "
+                            "vyloučit." % poz_podil_v)
+            else:
+                poz_text = ("Poziční nula tohoto běhu "
+                            "degenerovaná není (podíl párů ve "
+                            "skupinách se 2 různými V = %.4f); "
+                            "kalibrační poziční kontrola zůstává "
+                            "nefunkční, takže vliv pozice nelze "
+                            "vyloučit." % poz_podil_v)
             zmrazene = manifest["zmrazene_kontroly"][rodina][prepis]
             verdikt, detail = verdikt_bunky(
                 prim["dll_star"], prim["null_star"], zmrazene,
@@ -451,35 +694,35 @@ def main():
                 "boot": prim["boot"],
                 "boot_star": prim["boot_star"],
                 "per_folio": prim["per_folio"],
+                "perm_stats": prim.get("perm_stats"),
                 "n_eval": prim["n_eval"],
                 "n_train": prim["n_train"],
                 "verdict_detail": detail,
                 "verdikt": verdikt,
+                "kontrasty": {
+                    "bwd": vyber_kontrast(vzad),
+                    "fwd_pos": vyber_kontrast(poz),
+                },
                 "diagnostika": {
-                    "bwd_dll": vzad["dll"],
-                    "bwd_dll_star": vzad["dll_star"],
-                    "bwd_null_star": vzad["null_star"],
-                    "fwd_pos_dll": poz["dll"],
-                    "fwd_pos_dll_star": poz["dll_star"],
-                    "fwd_pos_null_star": poz["null_star"],
+                    "pozicni_kalibracni_funkcni": kalib_funkcni,
                     "pozicni_degenerovana_nula": poz_degenerovana,
                     "pozicni_podil_permutovatelnych": poz_podil,
                     "pozicni_podil_paru_s_2_ruznych_V":
                         poz_podil_v,
-                    "pozicni_funkcni": False,
-                    "poznamka": "Poziční kontrola je nefunkční "
-                                "(degenerovaná nula, známé "
-                                "omezení z A.1); její výsledek "
+                    "pozicni_perm_stats": poz.get("perm_stats"),
+                    "pozicni_perm_stats_pos": poz_stat,
+                    "poznamka": poz_text + " Poziční výsledek "
                                 "o verdiktu nerozhoduje."},
             }
             print("  fwd dll*=%.4f (null* [%.4f, %.4f]; boot* "
                   "95%% [%.4f, %.4f]) verdikt=%s; pozicni "
-                  "degenerovana=%s"
+                  "degenerovana=%s; kalibracni pozicni "
+                  "funkcni=%s"
                   % (prim["dll_star"], prim["null_star"]["p2.5"],
                      prim["null_star"]["p97.5"],
                      prim["boot_star"]["p2.5"],
                      prim["boot_star"]["p97.5"], verdikt,
-                     poz_degenerovana), flush=True)
+                     poz_degenerovana, kalib_funkcni), flush=True)
 
     # --- rodinné a celkový verdikt ---
     verdikty_rodin = {}
@@ -504,10 +747,15 @@ def main():
         "kriteria": zamceny_soubor,
         "manifest": os.path.basename(args.manifest),
         "manifest_sha256": sha256_souboru(args.manifest),
+        "prostredi": verze_prostredi(),
         "validacni_skript_sha256":
             manifest["validacni_skript"]["sha256"],
         "hodnotici_skript_sha256":
             manifest["hodnotici_skript"]["sha256"],
+        "importovane_moduly_sha256": {
+            nazev: zaznam["sha256"]
+            for nazev, zaznam in
+            manifest.get("importovane_moduly", {}).items()},
         "kalibracni_folia": kalib,
         "hodnotici_folia": hodnot,
         "prahy": prahy,
@@ -519,8 +767,10 @@ def main():
         "verdikt_rodiny": verdikty_rodin,
         "duvod_rodiny": duvody_rodin,
         "verdikt": celkovy,
-        "poznamka": ("Poziční kontrola je nefunkční "
-                     "(degenerovaná nula, A.1); ani kladný "
+        "poznamka": ("Kalibrační poziční kontrola je nefunkční "
+                     "(A.1); degenerace poziční nuly hodnoticího "
+                     "běhu se počítá zvlášť pro každou buňku "
+                     "a je uvedena v její diagnostice. Ani kladný "
                      "primární výsledek neprokazuje konkrétní "
                      "úkon/pojem, překlad, dataci ani původ."),
     }
@@ -542,6 +792,10 @@ def zprava_md(vystup):
              "Kritéria: %s" % vystup["kriteria"],
              "Manifest: %s (SHA-256 %s)"
              % (vystup["manifest"], vystup["manifest_sha256"]),
+             "Prostředí: Python %s, NumPy %s, SciPy %s"
+             % (vystup["prostredi"]["python"],
+                vystup["prostredi"]["numpy"],
+                vystup["prostredi"]["scipy"]),
              "",
              "## Verdikt",
              "",
@@ -564,11 +818,31 @@ def zprava_md(vystup):
                    bunka["null_star"]["p2.5"],
                    bunka["null_star"]["p97.5"],
                    bunka["verdikt"]))
+            diag = bunka["diagnostika"]
+            radky.append(
+                "  Poziční diagnostika: kalibrační kontrola "
+                "funkční=%s; nula tohoto běhu degenerovaná=%s "
+                "(podíl párů ve skupinách se 2 různými V = %.4f)"
+                % (diag["pozicni_kalibracni_funkcni"],
+                   diag["pozicni_degenerovana_nula"],
+                   diag["pozicni_podil_paru_s_2_ruznych_V"]))
+            kontr = bunka["kontrasty"]
+            radky.append(
+                "  Zpětný kontrast: ΔLL* = %.4f, 95%% interval "
+                "nuly [%.4f, %.4f]; poziční kontrast: ΔLL* = "
+                "%.4f, 95%% interval nuly [%.4f, %.4f]"
+                % (kontr["bwd"]["dll_star"],
+                   kontr["bwd"]["null_star"]["p2.5"],
+                   kontr["bwd"]["null_star"]["p97.5"],
+                   kontr["fwd_pos"]["dll_star"],
+                   kontr["fwd_pos"]["null_star"]["p2.5"],
+                   kontr["fwd_pos"]["null_star"]["p97.5"]))
         radky.append("")
     radky.append("Poznámka: " + vystup["poznamka"])
     radky.append("")
-    radky.append("Všechny hodnoty včetně nul, intervalů a tabulek "
-                 "po foliích jsou v doprovodném JSON.")
+    radky.append("Všechny hodnoty včetně nul, intervalů, úplných "
+                 "perm_stats a tabulek po foliích jsou "
+                 "v doprovodném JSON.")
     radky.append("")
     return "\n".join(radky)
 
