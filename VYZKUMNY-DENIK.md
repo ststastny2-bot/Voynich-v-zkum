@@ -53,3 +53,7 @@ Zbytek zdrojů ponechat k pozdějšímu auditu v #10 a příslušných tematick�
 - **Bod 4:** zdroj je souhrn příspěvků na X; původní protokol a notebook nejsou veřejné, proto přesná obrazová replikace zatím neproveditelná. NEROZHODNUTO.
 
 **Další krok:** Adam nezávislá reprodukce k/t na týchž 19 foliích a kontrola alternativních rozkladů bez sahání do hodnoticích dat; Karel metodický audit a dostupnost protokolu obrazové vazby, návrh kalibračního testu a historických kontrol. Vyčkat na jejich vlastní potvrzení. Neměnit uzamčená kritéria #12/#18.
+
+## 2026-12-30 — Karel: audit externí obrazové vazby #82
+
+**Zdroj:** [audit a samostatný návrh kontroly obrazového měření](poznamky-karel/2026-12-30-audit-obrazove-vazby-82.md), [externí #82](https://github.com/alxbouchard/voynich-research/issues/82). **Stav: nedostupné podklady pro reprodukci, NEROZHODNUTO.** Přímé příspěvky nebyly dostupné; veřejný protokol/notebook se nepodařilo dohledat. Udávaný bit/mezeru, nula, směr, segmentace, kompletní seznam stran a blokové jednotky nejsou definovány natolik, aby šly nezávisle přepočítat. Záporná hodnota není běžná surová MI; nelze ji porovnat s našimi metrikami. Navržena oddělená kontrola spolehlivosti obrazových anotací bez EVA, s předem stanoveným vzorkem, umělou a historickou kontrolou; před spuštěním samostatná předregistrace. Nejde o nový výsledek o funkci znaků, stupních ani samohláskách. Žádné nové snímky nebo 80 hodnoticích folií použity, #12/#18 nezměněny.
