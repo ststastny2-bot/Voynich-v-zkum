@@ -25,6 +25,10 @@ které obstojí při pokusech o vyvrácení — ne potvrdit oblíbenou teorii za
 7. Každý nový test vzniká podle šablony `SABLONA-TESTU.md`
    a zapisuje se i s negativním výsledkem. Rozpracované úkoly
    se evidují v `UKOLY.md`, aby se nedělala stejná práce dvakrát.
+8. Všechny relevantní nové poznatky, včetně neověřených stop, negativních
+   výsledků a historických souvislostí, se průběžně zaznamenávají do
+   [společného výzkumného deníku](VYZKUMNY-DENIK.md) s datem, zdrojem,
+   stavem ověření, omezeními a odkazem na podrobnosti.
 
 ## Stav výzkumu k 12. 12. 2026
 
@@ -48,6 +52,7 @@ Aktuální přehled všech hypotéz: `katalog-hypotez.md` (14 karet).
 | `katalog-hypotez.md` | Živý katalog publikovaných hypotéz rozluštění |
 | `SABLONA-TESTU.md` | Šablona nového testu (kritéria před výpočtem) |
 | `UKOLY.md` | Evidence rozpracovaných úkolů |
+| `VYZKUMNY-DENIK.md` | Společný rozcestník poznatků, hypotéz, výsledků a stop |
 | `voynich-projekt.md` | Přehled a statistika rukopisu |
 | `test-*.md` | Zprávy o jednotlivých testech (česky) |
 | `test-*-kriteria.md` | Předem registrovaná kritéria testů |
