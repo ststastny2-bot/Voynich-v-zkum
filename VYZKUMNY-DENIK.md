@@ -67,3 +67,8 @@ Zbytek zdrojů ponechat k pozdějšímu auditu v #10 a příslušných tematick�
 - **Oprava atribuce:** „Adamova obrázková tabulka" není Adamův výpočet. Jde o infografiku Chifa Leye (Facebook, 18. 12. 2026, https://www.facebook.com/groups/2401414839/permalink/10165295160859840/), čteno sadou Combo 2, pracovní hypotéza. Původní skript/metodika nejsou veřejné. Dřívější záznam v deníku, který tabulku připisuje Adamovi, se tímto opravuje; původní záznam se nepřepisuje.
 
 Uzamčená pravidla #12/#18 beze změny; 80 hodnoticích folií nedotčeno.
+
+
+## 2026-12-30 — Stanislav schválil prověření ordinality i/e
+
+**Stav: návrh ke kontrole, nikoli nový výsledek.** [Návrh testu stupňování versus kategorií](poznamky-dasa/2026-12-30-navrh-testu-ordinality.md), [zadání týmu v #12](https://github.com/ststastny2-bot/Voynich-v-zkum/issues/12#issuecomment-8224888699). Dosavadních 19 společných přesných rámců 1/2/3 v próze (i 8, e 11) je slibný materiál, ale zejména třetí varianty jsou vzácné. Navrženo srovnání ordinálního, neordinálního a pozičního/mechanického vysvětlení se simulovanými a historickými kontrolami. Nejprve metodický audit a proveditelnost, potom uzamčení kritérií; 80 hodnoticích folií nedotčeno. Ani shoda s ordinálním modelem neurčuje konkrétní význam nebo úkon.
