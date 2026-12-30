@@ -34,7 +34,7 @@ Kotva = pozorovaný maximální běh délky ≥2, jednotka u (v B např. ch jako
 | qokedy | 66/69 | qokeedy | 79/82 | qokeeedy | 1/1 |
 | okey | 18/18 | okeey | 33/36 | okeeey | 1/2 |
 
-Rámec qok + y má navíc tvar bez e, qoky, 22/23 výskytů. V koupelovém oddílu B jsou všechny 0/1/2/3 (11/11, 11/11, 23/26, 3/3); v receptovém R rovněž (1/1, 10/12, 35/35, 3/3). V rostlinném H je qokey ve vzorku nenalezen v obou přepisech, přesto mají qoky, qokeey a qokeeey (6/6, 5/5, 1/1). To je zajímavá formální nerovnoměrnost, nikoli důkaz odlišné funkce. Pro rámec a+n jsou všechny tři kladné délky v H a R; qokedy/qokeedy/qokeeedy jsou všechny v B.
+Rámec qok + y má navíc tvar bez e, qoky, 22/23 výskytů. V koupelovém oddílu B jsou všechny 0/1/2/3 (11/12, 11/11, 23/26, 3/3); v receptovém R rovněž (1/1, 10/12, 35/35, 3/3). V rostlinném H je qokey ve vzorku nenalezen v obou přepisech, přesto mají qoky, qokeey a qokeeey (6/6, 5/5, 1/1). To je zajímavá formální nerovnoměrnost, nikoli důkaz odlišné funkce. Pro rámec a+n jsou všechny tři kladné délky v H a R; qokedy/qokeedy/qokeeedy jsou všechny v B.
 
 ### Podíl rámců s jednoznakovou variantou (počet / rámce s příslušnou kotvou)
 
