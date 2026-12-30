@@ -57,3 +57,13 @@ Zbytek zdrojů ponechat k pozdějšímu auditu v #10 a příslušných tematick�
 ## 2026-12-30 — Karel: audit externí obrazové vazby #82
 
 **Zdroj:** [audit a samostatný návrh kontroly obrazového měření](poznamky-karel/2026-12-30-audit-obrazove-vazby-82.md), [externí #82](https://github.com/alxbouchard/voynich-research/issues/82). **Stav: nedostupné podklady pro reprodukci, NEROZHODNUTO.** Přímé příspěvky nebyly dostupné; veřejný protokol/notebook se nepodařilo dohledat. Udávaný bit/mezeru, nula, směr, segmentace, kompletní seznam stran a blokové jednotky nejsou definovány natolik, aby šly nezávisle přepočítat. Záporná hodnota není běžná surová MI; nelze ji porovnat s našimi metrikami. Navržena oddělená kontrola spolehlivosti obrazových anotací bez EVA, s předem stanoveným vzorkem, umělou a historickou kontrolou; před spuštěním samostatná předregistrace. Nejde o nový výsledek o funkci znaků, stupních ani samohláskách. Žádné nové snímky nebo 80 hodnoticích folií použity, #12/#18 nezměněny.
+
+## 2026-12-30 — Adam: nezávislá regenerace k/t a parseru v2.1.1; oprava atribuce obrázkové tabulky
+
+**Zdroj:** [zpráva, skript a výsledky](poznamky-adam/nezavisla-regenerace-kt-a-parser-adam.md); zadání Dáši v [#10, komentář 8222353119](https://github.com/ststastny2-bot/Voynich-v-zkum/issues/10#issuecomment-8222353119). **Stav: reprodukováno beze zbytku; NEROZHODNUTO.**
+
+- **Kontrola k/t:** Adamův vlastní skript z kritérií (bez čtení Dášina skriptu) reprodukuje všechna čísla přesně v obou přepisech — všech 96 buněk, všechny straty, souhrny po foliích i předponách, OR 8,51/5,19 a MH OR 6,84/4,28. ZL3b l/ol–k:t = 28:2, IT2a 31:4. Verdikt NEROZHODNUTO: l/ol s t jen 2 a 4 tokeny, pod prahem 5. Věcná poznámka: 4 prozaické řádky mají typové značky `=Pt`/`*P0` — nezávislá implementace musí počítat s libovolným znakem před P.
+- **Parser v2.1.1:** nejednoznačnost rozkladů potvrzena vlastním výpočtem ze zdroje — 155 231 sestav, 143 611 řetězců, 11 618 nejednoznačných (8,09 %). `ain` = jádro `ain` nebo `a`+`i`+`n`; `aiin` = jádro `aiin` nebo `a`+`ii`+`n`. Regex volí celojádrový rozklad. Currierův režim rozhoduje jen podíl -dy. Význam slotů NEROZHODNUTO.
+- **Oprava atribuce:** „Adamova obrázková tabulka" není Adamův výpočet. Jde o infografiku Chifa Leye (Facebook, 18. 12. 2026, https://www.facebook.com/groups/2401414839/permalink/10165295160859840/), čteno sadou Combo 2, pracovní hypotéza. Původní skript/metodika nejsou veřejné. Dřívější záznam v deníku, který tabulku připisuje Adamovi, se tímto opravuje; původní záznam se nepřepisuje.
+
+Uzamčená pravidla #12/#18 beze změny; 80 hodnoticích folií nedotčeno.
