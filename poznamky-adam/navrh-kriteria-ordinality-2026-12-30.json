@@ -1,0 +1,82 @@
+{
+ "seed": 20261230,
+ "reps": 150,
+ "perms": 99,
+ "alpha": 0.05,
+ "i": {
+  "H-0": {
+   "fire_pool": 0.07333333333333333,
+   "fire_strat": 0.09333333333333334,
+   "median_T_pool": 0.0026899429073342085,
+   "median_T_strat": 0.0006898365954585502
+  },
+  "H-O silny": {
+   "fire_pool": 0.5466666666666666,
+   "fire_strat": 0.44,
+   "median_T_pool": 0.09903381642512082,
+   "median_T_strat": 0.06564298110869714
+  },
+  "H-O stredni": {
+   "fire_pool": 0.35333333333333333,
+   "fire_strat": 0.31333333333333335,
+   "median_T_pool": 0.05270092226613965,
+   "median_T_strat": 0.041991856648785984
+  },
+  "H-O slaby": {
+   "fire_pool": 0.1,
+   "fire_strat": 0.09333333333333334,
+   "median_T_pool": 0.016304347826086946,
+   "median_T_strat": 0.000983602062105351
+  },
+  "H-C": {
+   "fire_pool": 0.1,
+   "fire_strat": 0.09333333333333334,
+   "median_T_pool": -0.15096618357487923,
+   "median_T_strat": -0.11935923794578807
+  },
+  "H-P": {
+   "fire_pool": 0.98,
+   "fire_strat": 0.02,
+   "median_T_pool": 0.2550505050505051,
+   "median_T_strat": 0.0
+  }
+ },
+ "e": {
+  "H-0": {
+   "fire_pool": 0.04666666666666667,
+   "fire_strat": 0.02666666666666667,
+   "median_T_pool": -0.009152999614610524,
+   "median_T_strat": -0.013454257766116574
+  },
+  "H-O silny": {
+   "fire_pool": 0.7933333333333333,
+   "fire_strat": 0.66,
+   "median_T_pool": 0.11538726882579922,
+   "median_T_strat": 0.08777977495444766
+  },
+  "H-O stredni": {
+   "fire_pool": 0.46,
+   "fire_strat": 0.3333333333333333,
+   "median_T_pool": 0.05345137669678415,
+   "median_T_strat": 0.033945751842992415
+  },
+  "H-O slaby": {
+   "fire_pool": 0.11333333333333333,
+   "fire_strat": 0.08,
+   "median_T_pool": -0.0002783368303858613,
+   "median_T_strat": -0.0065230080998412675
+  },
+  "H-C": {
+   "fire_pool": 0.02,
+   "fire_strat": 0.02666666666666667,
+   "median_T_pool": -0.14049586776859502,
+   "median_T_strat": -0.1352610818496474
+  },
+  "H-P": {
+   "fire_pool": 1.0,
+   "fire_strat": 0.05333333333333334,
+   "median_T_pool": 0.2907763456515223,
+   "median_T_strat": 0.0
+  }
+ }
+}
