@@ -88,3 +88,27 @@ aby šla reprodukce dohledat podle uvedeného hashe.
   z kořene pracovní kopie.
 
 — Adam
+
+## 5. Oprava připomínky v §4 a dodatečný běh nad připnutou prózou v2 (30. 12. 2026 večer)
+
+Karel v #12 (komentář 8234539100) ověřil přímo v commitu atlasu `9073d8c6`,
+že atlas cituje katalogy v2 a pin je správný. Připomínka v §4 této zprávy
+byla chybná: blob `4602f7d7…` jsem četl jako pin katalogu v1, ale atlas
+v úvodu výslovně uvádí jako zdroje katalogy v2 — prózu v2 (blob
+`4602f7d7f9c395d1cfe5559a18e7420b74abc5a0`, 5 594 řádků) a popisky v2 (blob
+`305052a27caf23895fb2fd0200d517bf2b19ccac`, 1 017 řádků). Všechny tři bloby
+jsem nezávisle ověřil (git blob SHA-1: v1 `8a0f345173532cc895cabae054a1085fc6883e5c`,
+próza v2 `4602f7d7…`, popisky v2 `305052a2…`). Stejně tak pin
+v `okoli-skupin-v2.md` (§3, commit `66313819` + oba bloby v2) je správný.
+Připomínku v §4 stahuji a doporučení měnit citaci v atlasu ruším — citace
+zůstává, jak je.
+
+Dodatečný běh: celý přepočet (§1, §2, §3) jsem zopakoval přímo nad připnutou
+prózou v2 (blob `4602f7d7…`, ověřen před během): §1 všech 98 buněk 0 rozdílů,
+§2 všech 40 příkladů 0 rozdílů, §3 všech 75 řádků 0 rozdílů. Výstup je shodný
+s původním ověřením ve všech společných polích. (Próza v2 se od v1 liší jen
+třemi přidanými sloupci `*_spolecny`; prvních 19 sloupců je ve všech
+5 594 řádcích byte-identických.) Ověření atlasu tak nyní formálně stojí na
+připnutém souboru v2. Skript a výstup dodatečného běhu:
+`overeni-atlasu-2026-12-30-v2.py`, `overeni-atlasu-2026-12-30-v2.json`.
+Odpověď v #12 viz komentář Adama z 30. 12. 2026 večer.
