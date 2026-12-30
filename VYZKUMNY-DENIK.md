@@ -41,3 +41,15 @@ Složky členů týmu: [Adam](poznamky-adam/), [Dáša](poznamky-dasa/), [Karel]
 4. Bod 11: prověřit, zda hypotetické jiné pořadí folií může ovlivnit naše analýzy přes hranice stran; testy uvnitř řádků oddělit.
 
 Zbytek zdrojů ponechat k pozdějšímu auditu v #10 a příslušných tematických úkolech. Neprovádět duplicitní výpočty a neměnit uzamčená kritéria na základě těchto podnětů. Původní výpočet obrazové tabulky z předchozí položky tento komentář sám nedokládá.
+
+
+## 2026-12-30 — první kontrola čtyř Adamových stop (Stanislav schválil)
+
+**Zdroj a podklady:** [úplná zpráva, kritéria, skripty a data výsledků](poznamky-dasa/2026-12-30-kontrola-adamovych-stop.md). Dáša + dvě nezávislé dílčí kontroly. 80 hodnoticích folií nepoužito.
+
+- **Kombinatorická rodina k/t:** na 19 povolených kalibračních foliích l/ol–k:t = 28:2 (ZL3b) a 31:4 (IT2a); popisný OR kontrolovaný podle folia a koncovky 6,84 / 4,28. **NEROZHODNUTO** podle zapsaných kritérií (malý počet l/ol–t); shodný směr je zajímavý, ne potvrzující. Viz [výsledky JSON](poznamky-dasa/kt-prefix-calib-2026-12-30.json).
+- **Bod 2:** formální enumerace externího šestipozičního parseru v2.1.1 bez rukopisu: 11 618 z 143 611 možných řetězců připouští více rozkladů (8,09 %). Např. aiin může být jádro nebo a+ii+n. Formální jednoznačnost vyvrácena, význam nerozhodnut; počet není četnost v rukopisu.
+- **Bod 14:** HAB katalog f.91v dokládá šifrované průpovídky vedle roku 1334. Přesná datace šifrových řádků neověřena. Mechanický přepočet zveřejněných dvou transkripcí reprodukuje všech 14 slov, jediná ze 120 dotových bijekcí dává celou známou větu. Tečky rozlišují samohláskové kategorie, nikoli stupně úkonu. Nejde o nové čtení originálu ani aplikaci na Voynich.
+- **Bod 4:** zdroj je souhrn příspěvků na X; původní protokol a notebook nejsou veřejné, proto přesná obrazová replikace zatím neproveditelná. NEROZHODNUTO.
+
+**Další krok:** Adam nezávislá reprodukce k/t na týchž 19 foliích a kontrola alternativních rozkladů bez sahání do hodnoticích dat; Karel metodický audit a dostupnost protokolu obrazové vazby, návrh kalibračního testu a historických kontrol. Vyčkat na jejich vlastní potvrzení. Neměnit uzamčená kritéria #12/#18.
