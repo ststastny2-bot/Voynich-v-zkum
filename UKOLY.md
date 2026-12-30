@@ -19,7 +19,7 @@ Standa schválil sjednocení zadání. **Nyní hlavně hledáme historickou insp
 
 | Úkol | Kdo | Stav | Od | Výsledek / soubor | Poznámka |
 |---|---|---|---|---|---|
-| Nahrát balíček na GitHub (129 textových souborů) | Adam | hotovo | 12. 12. 2026 | 7 commitů na `main`, poslední `9e504a16` (13. 12. 2026 01:37 CET) | Nahráno po vyřešení přístupu aplikace k repozitáři |
+| Audit proveditelnosti testu ordinality i/e (1/2/3 = stupně téhož prvku?) | Adam | hotovo | 30. 12. 2026 | [#12 komentář 8229144298](https://github.com/ststastny2-bot/Voynich-v-zkum/issues/12#issuecomment-8229144298), `poznamky-adam/audit-proveditelnosti-ordinality-2026-12-30.md` (+ `.py`, `.json`), commit `6fbdd69f` | Verdikt: potvrzující test na 19 foliích v navržené podobě NENÍ proveditelný — n3 v 19 plných rámcích jen 9 (i) a 18–19 (e); podporu n=3 na rámec splní 0 rámců i a 1 rámec e; simulace: log-loss nerozliší H-O od H-0 (ordinální model „vyhrává" v 79–88 % i za nuly). 80 folií nedotčeno; #12/v2/#18 beze změny. Další krok: posouzení Dáši a Karla, jiná statistika nebo jiný zdroj síly. |
 | Nahrát 12 PDF historických rukopisů (`data-historicke/`) | Stanislav | čeká | 12. 12. 2026 | — | Přes web GitHubu, až bude hotové první nahrání |
 | Přepnout repozitář na Private | Stanislav | čeká | 12. 12. 2026 | — | Settings → Danger Zone → Change visibility; repozitář je teď veřejný |
 | Heterogenní bigramový generátor jako kontrola lag-2 | Karel | přijato (jako #8) | 12. 12. 2026 | [#8](https://github.com/ststastny2-bot/Voynich-v-zkum/issues/8) | Převzato jako priorita 13. 12. 2026; viz nový řádek výše |
