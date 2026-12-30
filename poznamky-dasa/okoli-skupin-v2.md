@@ -18,7 +18,7 @@ Běhy počítány samostatně pro každý přepis, segmentaci A/B a textovou vrs
 | eee | 31/43; 38/56 | 44/45; 57/58 | 26/46; 30/59 |
 | eeee | 1/1; 1/1 | 1/1; 1/1 | 1/1; 1/1 |
 
-Předešlé souhrnné počty z katalogu byly potvrzeny. Nové délkové rozdělení: u ii ve ZL3b (IT2a) je LR nalezen u 50/52 (79/82) zbytků délky 2, 157/193 (179/220) délky 3, 14/140 (44/154) délky 4, 2/120 (2/130) délky 5 a 0/100 (0/103) délky 6+. U ee je pravý zbytek často samostatný i po stratifikaci na délku 1 (278/283; 301/307), 2 (267/269; 286/289), 3 (39/44; 48/51). Pro ii je krátký pravý zbytek délky 1 nalezen jen 18/590; 28/675. Srovnáváme popis různých zbytků, není to důkaz odlišné funkce; frekvence konkrétního koncového tvaru a písařské konvence mohou rozdíl vysvětlovat.
+Předešlé souhrnné počty z katalogu byly potvrzeny. Délková stratifikace LR (shodná s katalogem) a doplněná stratifikace L/R: u ii ve ZL3b (IT2a) je LR nalezen u 50/52 (79/82) zbytků délky 2, 157/193 (179/220) délky 3, 14/140 (44/154) délky 4, 2/120 (2/130) délky 5 a 0/100 (0/103) délky 6+. U ee je pravý zbytek často samostatný i po stratifikaci na délku 1 (278/283; 301/307), 2 (267/269; 286/289), 3 (39/44; 48/51). Pro ii je krátký pravý zbytek délky 1 nalezen jen 18/590; 28/675. Srovnáváme popis různých zbytků, není to důkaz odlišné funkce; frekvence konkrétního koncového tvaru a písařské konvence mohou rozdíl vysvětlovat.
 
 **Nová mapa přesných rámců:** V próze 9 ZL3b a 12 IT2a různých rámců s ii i iii; společných 9. Pro ee i eee: 17 a 20, společných 17. V popiscích 2 a 0 (společných 0) pro ii/iii; 6 a 6 (společné 4) pro ee/eee. Kromě nich výstup zahrnuje i všechny ostatní doložené varianty. Vzácné případy nelze zobecňovat. Příklady (počet běhů varianty 2 / varianty 3):
 
