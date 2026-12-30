@@ -1,0 +1,20 @@
+text	segmentace	jednotka	tvar1	tvar2	Z1	Z2	I1	I2	spolecne_lokusy_1	spolecne_lokusy_2	stejny_oddil
+P	A	l	lchey	llchey	10	1	8	1	f82r.13,f82r.32,f82v.14,f82v.16,f84v.39,f106r.25,f106v.13,f108v.25	f108v.52	R
+P	A	l	ol	oll	49	2	73	2	f3r.9,f15v.8,f17v.8,f17v.9,f17v.12,f17v.18,f22r.2,f22r.5,f22r.7,f24r.13,f24r.15,f34r.5,f34v.3,f48v.6,f58r.13,f82r.16,f82r.31,f82v.30,f84r.14,f84r.22,f84r.23,f84r.28,f84r.34,f84v.11,f84v.14,f84v.15,f84v.16,f84v.18,f84v.26,f84v.30,f84v.34,f84v.35,f84v.36,f84v.38,f87v.11,f96r.12,f106r.28,f106v.46,f108r.6,f108r.22,f108r.25,f108v.3,f108v.10,f108v.18,f108v.24,f108v.25,f108v.31	f34r.6,f82v.23	H,B
+P	A	o	cholkeey	choolkeey	1	1	1	1	f58r.7	f48v.2	
+P	A	o	cthor	cthoor	14	1	13	1	f5v.2,f5v.4,f10r.10,f10v.1,f15v.3,f15v.12,f17v.17,f17v.19,f22r.2,f29r.3,f36r.6,f36v.4,f82v.35	f10r.2	H
+P	A	o	qor	qoor	5	1	5	1	f17r.4,f24r.14,f29r.9,f36r.5,f58r.5	f46r.2	H
+P	A	o	qos	qoos	1	1	1	1	f87v.15	f29r.4	H
+P	A	o	shor	shoor	17	1	21	1	f3r.15,f10r.1,f10r.9,f15r.12,f17r.5,f29r.6,f29r.8,f29v.1,f36r.2,f46r.3,f84v.35,f106r.6,f106r.30,f106v.20,f108r.14	f106v.27	R
+P	A	o	ycheol	ycheool	5	1	4	1	f17v.9,f24v.7,f106r.33,f108r.34	f106r.39	R
+P	A	s	shey	sshey	30	1	32	1	f3r.11,f15r.1,f29v.3,f46r.12,f48v.1,f58v.10,f82r.1,f82v.9,f82v.14,f82v.22,f82v.26,f82v.28,f82v.36,f84r.24,f84r.33,f84r.36,f84v.16,f84v.22,f84v.32,f84v.36,f84v.37,f87v.6,f106v.22,f108v.22,f108v.37,f108v.44	f24r.17	H
+P	B	ch	choty	chchoty	6	1	6	1	f15v.6,f29r.2,f29r.7,f58r.3,f106v.28,f106v.41	f29r.2	H
+P	B	ch	dchy	dchchy	3	1	3	1	f10r.7,f15r.6,f36r.4	f17r.8	H
+P	B	l	lchey	llchey	10	1	8	1	f82r.13,f82r.32,f82v.14,f82v.16,f84v.39,f106r.25,f106v.13,f108v.25	f108v.52	R
+P	B	l	ol	oll	49	2	73	2	f3r.9,f15v.8,f17v.8,f17v.9,f17v.12,f17v.18,f22r.2,f22r.5,f22r.7,f24r.13,f24r.15,f34r.5,f34v.3,f48v.6,f58r.13,f82r.16,f82r.31,f82v.30,f84r.14,f84r.22,f84r.23,f84r.28,f84r.34,f84v.11,f84v.14,f84v.15,f84v.16,f84v.18,f84v.26,f84v.30,f84v.34,f84v.35,f84v.36,f84v.38,f87v.11,f96r.12,f106r.28,f106v.46,f108r.6,f108r.22,f108r.25,f108v.3,f108v.10,f108v.18,f108v.24,f108v.25,f108v.31	f34r.6,f82v.23	H,B
+P	B	o	cholkeey	choolkeey	1	1	1	1	f58r.7	f48v.2	
+P	B	o	cthor	cthoor	14	1	13	1	f5v.2,f5v.4,f10r.10,f10v.1,f15v.3,f15v.12,f17v.17,f17v.19,f22r.2,f29r.3,f36r.6,f36v.4,f82v.35	f10r.2	H
+P	B	o	qor	qoor	5	1	5	1	f17r.4,f24r.14,f29r.9,f36r.5,f58r.5	f46r.2	H
+P	B	o	qos	qoos	1	1	1	1	f87v.15	f29r.4	H
+P	B	o	shor	shoor	17	1	21	1	f3r.15,f10r.1,f10r.9,f15r.12,f17r.5,f29r.6,f29r.8,f29v.1,f36r.2,f46r.3,f84v.35,f106r.6,f106r.30,f106v.20,f108r.14	f106v.27	R
+P	B	o	ycheol	ycheool	5	1	4	1	f17v.9,f24v.7,f106r.33,f108r.34	f106r.39	R
