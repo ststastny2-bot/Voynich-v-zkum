@@ -80,3 +80,16 @@ Uzamčená pravidla #12/#18 beze změny; 80 hodnoticích folií nedotčeno.
 ## 2026-12-30 — Karel: návrh zaslepeného druhého obrazového čtení atlasu #12
 
 **Stav: připravený návrh, bez nového obrazového čtení.** [Podrobný postup](poznamky-karel/2026-12-30-navrh-zaslepeneho-cteni-atlasu.md) k [atlasu](poznamky-dasa/atlas-opakovanych-skupin-okoli-sekce-2026-12-30.md): oddělit správce výběru od čtenáře, předem zmrazit manifest, anonymní výřezy vzácných sporných hh/ss/aa/dd/mm/rr a trojitých i/e s maskovacími kontrolami; nejprve bez EVA, pak širší obraz s řádkem a pozicí vůči ilustraci; původní anotace uzamknout před odhalením kandidátů. Počítat fyzické lokusy, ne duplicity přepisů. Karel dřívější sporné výřezy zná, není na nich skutečně slepý. Konkretizaci rolí a výběr provést až po schválení; bez nového výpočtu, bez 80 folií, bez přiřazení významu.
+
+
+## 2026-12-31 — Dáša: oprava pravidel syntetické kontroly i/e, revize 2
+
+**Podnět a schválení:** Stanislav požádal o opravu společného směru a chybějící podpory a výslovně schválil zveřejnění v pracovně a informování týmu. **Stav: implementováno a funkčně ověřeno; statistická validace čeká.** [Pravidla revize 2](poznamky-dasa/2026-12-31-ordinalita-oprava-pravidel.md), [implementace](poznamky-dasa/ordinalita-pravidla-v2.py), [19 regresních kontrol](poznamky-dasa/test-ordinalita-pravidla-v2.py), [výstup umělé demonstrace](poznamky-dasa/ordinalita-pravidla-v2-demonstrace.json).
+
+- Jeden společný směr je vyžadován v začátku, vnitřku i konci řádku; opačné směry již nemohou získat kladné společné skóre.
+- Neúplná podpora v některé pozici, nemožnost informativního přeskupení či degenerovaná permutační nula se vykazují jako NEROZHODNUTO s důvodem, nikoli jako nulový efekt.
+- Sjednoceno 999 permutací a práh p ≤ 0,01; oba přepisy se posuzují odděleně a pro společnou podporu musí mít shodný směr. P-hodnoty se neslučují a přepisy se nepovažují za nezávislé rukopisy.
+- Všech 19 funkčních kontrol prošlo. Ve vyváženém umělém příkladu má společný rostoucí trend T = 0,5 a p = 0,001; opačný směr prostřední pozice T = −0,5 a NEROZHODNUTO; chybějící trojitá forma vrací chybějící statistiku i p. Nejde o nové měření rukopisu ani odhad síly.
+- Původní pilot z 30. 12. je zachován; jeho čísla 44 % / 66 % nelze vydávat za sílu opraveného postupu. Opravena také zastaralá poznámka v UKOLY.md: výhrada k pinu v2 byla stažena, viz commit 06d84d98; citace atlasu se nemění.
+
+**Omezení a další krok:** nová konzervativní statistika musí projít vlastní předem navrženou syntetickou validací síly a falešné pozitivity na příslušných designech, včetně foliového shlukování. Konkrétní kontextový rys rukopisu, obrazové/historické kontroly a nezávislost případných hodnoticích dat zůstávají k posouzení. Pravidla ani výsledek #18 a zámky dat se nemění; nový potvrzující test nebyl spuštěn. Tato zpráva nepřiděluje kolegům nový úkol; týmový souhrn bude v #12.

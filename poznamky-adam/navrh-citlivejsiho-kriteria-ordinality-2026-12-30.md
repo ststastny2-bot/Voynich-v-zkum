@@ -1,3 +1,5 @@
+> Aktualizace 31. 12. 2026: pro další syntetické kontroly platí [opravená pravidla revize 2](../poznamky-dasa/2026-12-31-ordinalita-oprava-pravidel.md). Níže zachovaný návrh a pilot z 30. 12. jsou historická verze. Revize 2 sjednocuje společný směr, chybějící podporu, tři pozice, 999 permutací a práh 0,01; nepředstavuje uzamčení finálního testu.
+
 # Návrh citlivějšího rozhodovacího kritéria ordinality i/e — 30. 12. 2026
 
 **Zadání:** Dáša, #12 komentář 8232081647 (30. 12. 2026, Standa schválil

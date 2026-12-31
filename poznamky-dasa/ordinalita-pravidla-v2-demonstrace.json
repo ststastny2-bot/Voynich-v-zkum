@@ -1,0 +1,146 @@
+{
+  "scope": "balanced deterministic synthetic demonstration; no power estimate",
+  "config": {
+    "permutations": 999,
+    "alpha": 0.01,
+    "seed": 20261231
+  },
+  "increasing": {
+    "counts": {
+      "0": [
+        40,
+        40,
+        40
+      ],
+      "1": [
+        40,
+        40,
+        40
+      ],
+      "2": [
+        40,
+        40,
+        40
+      ]
+    },
+    "proportions": {
+      "0": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "1": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "2": [
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    "missing_positions": [],
+    "statistic": 0.5,
+    "direction": 1,
+    "reason": "CANDIDATE_SUPPORT",
+    "p_value": 0.001,
+    "verdict": "PODPORA_SPOLECNEHO_TRENDU",
+    "excluded_single_token_rows": 0,
+    "included_n": 360,
+    "alpha": 0.01,
+    "permutations": 999,
+    "exchangeable_cells": 3,
+    "permutation_range": [
+      -0.32499999999999996,
+      0.025000000000000022
+    ]
+  },
+  "opposite_middle": {
+    "counts": {
+      "0": [
+        40,
+        40,
+        40
+      ],
+      "1": [
+        40,
+        40,
+        40
+      ],
+      "2": [
+        40,
+        40,
+        40
+      ]
+    },
+    "proportions": {
+      "0": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "1": [
+        1.0,
+        0.5,
+        0.0
+      ],
+      "2": [
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    "missing_positions": [],
+    "statistic": -0.5,
+    "direction": 0,
+    "reason": "NO_COMMON_STRICT_TREND",
+    "p_value": 1.0,
+    "verdict": "NEROZHODNUTO",
+    "excluded_single_token_rows": 0,
+    "included_n": 360,
+    "alpha": 0.01,
+    "permutations": 999,
+    "exchangeable_cells": 3,
+    "permutation_range": [
+      -0.32499999999999996,
+      0.04999999999999999
+    ]
+  },
+  "missing_support": {
+    "counts": {
+      "0": [
+        40,
+        40,
+        0
+      ],
+      "1": [
+        40,
+        40,
+        0
+      ],
+      "2": [
+        40,
+        40,
+        0
+      ]
+    },
+    "proportions": {},
+    "missing_positions": [
+      0,
+      1,
+      2
+    ],
+    "statistic": null,
+    "direction": null,
+    "reason": "MISSING_SUPPORT",
+    "p_value": null,
+    "verdict": "NEROZHODNUTO",
+    "excluded_single_token_rows": 0,
+    "included_n": 240,
+    "alpha": 0.01,
+    "permutations": 999,
+    "exchangeable_cells": 0,
+    "permutation_range": null
+  }
+}
