@@ -1,0 +1,163 @@
+{
+ "IT2a": {
+  "behy": {
+   "ch2": {
+    "H": 2
+   },
+   "d2": {
+    "H": 1
+   },
+   "e2": {
+    "B": 154,
+    "H": 131,
+    "R": 359,
+    "S58": 40
+   },
+   "e3": {
+    "B": 8,
+    "H": 17,
+    "R": 30,
+    "S58": 4
+   },
+   "e4": {
+    "H": 1
+   },
+   "i2": {
+    "B": 81,
+    "H": 311,
+    "R": 227,
+    "S58": 70
+   },
+   "i3": {
+    "B": 4,
+    "H": 9,
+    "R": 3
+   },
+   "l2": {
+    "B": 1,
+    "H": 1,
+    "R": 3
+   },
+   "m2": {
+    "H": 1
+   },
+   "o2": {
+    "H": 7,
+    "R": 4
+   },
+   "s2": {
+    "H": 1
+   }
+  },
+  "jiste_tokeny": 6292,
+  "m_cele_tokeny": 4,
+  "m_na_konci_mimo_cely_token": 238,
+  "m_na_konci_vcetne_celeho": 242,
+  "m_vyskyty": 251,
+  "o_cele_tokeny": 7,
+  "prepis": "IT2a",
+  "q_cele_tokeny": 0,
+  "qo_cele_tokeny": 3,
+  "qo_na_zacatku_mimo_cely_token": 967,
+  "qo_na_zacatku_vcetne_celeho": 970,
+  "qo_tokeny_obsahujici": 979,
+  "qo_tokeny_s_dvojim_vyskytem": [
+   [
+    "f82v.12",
+    "qoteytyqoky",
+    2
+   ]
+  ],
+  "qo_vyskyty": 980,
+  "radky_prozy": 752,
+  "ramce_123_e": 13,
+  "ramce_123_i": 10,
+  "tokeny_podle_oddilu": {
+   "B": 1166,
+   "H": 2470,
+   "R": 1927,
+   "S58": 729
+  },
+  "typy": 2242,
+  "vyrazene_segmenty": 6
+ },
+ "ZL3b": {
+  "behy": {
+   "a2": {
+    "R": 1
+   },
+   "ch2": {
+    "H": 2
+   },
+   "e2": {
+    "B": 143,
+    "H": 122,
+    "R": 333,
+    "S58": 36
+   },
+   "e3": {
+    "B": 5,
+    "H": 14,
+    "R": 25,
+    "S58": 2
+   },
+   "e4": {
+    "H": 1
+   },
+   "i2": {
+    "B": 74,
+    "H": 279,
+    "R": 194,
+    "S58": 58
+   },
+   "i3": {
+    "B": 2,
+    "H": 7,
+    "R": 3
+   },
+   "l2": {
+    "B": 1,
+    "H": 1,
+    "R": 2
+   },
+   "o2": {
+    "H": 6,
+    "R": 5
+   },
+   "s2": {
+    "H": 1
+   }
+  },
+  "jiste_tokeny": 5412,
+  "m_cele_tokeny": 3,
+  "m_na_konci_mimo_cely_token": 193,
+  "m_na_konci_vcetne_celeho": 196,
+  "m_vyskyty": 200,
+  "o_cele_tokeny": 7,
+  "prepis": "ZL3b",
+  "q_cele_tokeny": 0,
+  "qo_cele_tokeny": 2,
+  "qo_na_zacatku_mimo_cely_token": 913,
+  "qo_na_zacatku_vcetne_celeho": 915,
+  "qo_tokeny_obsahujici": 921,
+  "qo_tokeny_s_dvojim_vyskytem": [
+   [
+    "f82v.12",
+    "qoteytyqoky",
+    2
+   ]
+  ],
+  "qo_vyskyty": 922,
+  "radky_prozy": 753,
+  "ramce_123_e": 11,
+  "ramce_123_i": 8,
+  "tokeny_podle_oddilu": {
+   "B": 1011,
+   "H": 2146,
+   "R": 1648,
+   "S58": 607
+  },
+  "typy": 1971,
+  "vyrazene_segmenty": 552
+ }
+}
